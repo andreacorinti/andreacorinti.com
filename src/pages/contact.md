@@ -7,10 +7,12 @@ title: Contact
 
 <p class="contact-intro">Scrivimi pure, in italiano o in inglese: rispondo appena posso! <span lang="en">Feel free to write in English too!</span></p>
 
+<noscript><p class="contact-intro">Il modulo funziona solo con JavaScript attivo (è il suo antispam): in alternativa scrivimi <a href="https://mastodon.social/@Xabacadabra">su Mastodon</a> o <a href="https://bsky.app/profile/andreacorinti.com">su Bluesky</a>. <span lang="en">The form needs JavaScript (it's how it keeps spam out): otherwise, message me on Mastodon or Bluesky.</span></p></noscript>
+
 <form class="contact-form" name="contact" method="POST" netlify-honeypot="bot-field" data-netlify="true">
   <input type="hidden" name="form-name" value="contact">
   <p class="contact-form__trap" aria-hidden="true">
-    <label>Non compilare questo campo <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+    <label>Non compilare questo campo <input name="bot-field" value="robot" tabindex="-1" autocomplete="off"></label>
   </p>
   <p class="contact-form__field">
     <label for="cf-name">Nome <span lang="en">/ Name</span></label>
@@ -28,6 +30,7 @@ title: Contact
     <button class="contact-form__send" type="submit"><span>Invia <span lang="en">/ Send</span></span> <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 21 3l-8.5 18-2.2-7.3z"/><path d="M10.3 13.7 21 3"/></svg></button>
   </p>
 </form>
+<script src="/js/contact-guard.js" defer></script>
 
 <div class="freelance-box">
   <p class="freelance-box__label">🇮🇹 Freelance</p>
