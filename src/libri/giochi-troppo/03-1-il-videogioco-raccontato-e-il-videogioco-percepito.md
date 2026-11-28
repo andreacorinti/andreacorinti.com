@@ -52,7 +52,7 @@ Allo stesso modo, il criterio prodotto infantile/puerile = immaturo e superficia
 
 svariati videogame non sono pensati con un target di ragazzini in mente ma anzi, vengono specificatamente classificati per le età più appropriate.
 
-![Windows Phone 8 utilizzerà la classificazione PEGI per le app! - Plaffo](/img/libri/giochi-troppo/file2.png)
+![Un telefono che mostra un sistema di classificazione per età delle app](/img/libri/giochi-troppo/file2.png)
 
 > Sembrerà scontata, eppure molti genitori continuano ad ignorare la classificazione europea PEGI (https://pegi.info/)
 

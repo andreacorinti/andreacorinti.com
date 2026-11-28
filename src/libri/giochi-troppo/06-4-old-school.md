@@ -112,7 +112,7 @@ Del resto, prima della digitalizzazione, l’intrattenimento viveva tempi meno f
 
 Molte *nostalgie radicali* derivano proprio da questo aspetto: non è che le “cose di una volta” fossero necessariamente più belle, semplicemente essendoci meno scelta c’era poco da fare gli schizzinosi, quindi spenderci sopra molto tempo per poterle apprezzare e sviscerare a dovere era perfettamente naturale.
 
-![Scaffali vuoti, pure Como dice addio ai film di Blockbuster - CiaoComo](/img/libri/giochi-troppo/file19.png)
+![Scaffali vuoti in una videoteca che chiude](/img/libri/giochi-troppo/file19.png)
 
 Come detto, questo criterio si può tranquillamente applicare a musica, cinema, televisione e un sacco di altre faccende, ma per forza di cose in questa sede lo limiteremo ai videogiochi:
 

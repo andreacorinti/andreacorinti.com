@@ -34,7 +34,7 @@ Qui ho scoperto un’intera comunità dedicata all’astinenza di videogiochi:
 
 **r/StopGaming/**
 
-![Living the dream : r/pcmasterrace](/img/libri/giochi-troppo/file10.png)
+![Un meme sul sogno di giocare su PC](/img/libri/giochi-troppo/file10.png)
 
 Non è stata una sorpresa, su Reddit l’astinenza va piuttosto di moda. Possiamo trovare intere comunità dedicate a:
 
@@ -91,7 +91,7 @@ Tornando alle mie ricerche, da Reddit sono ben presto approdato sul sito GameQui
 
 In un certo senso, la logica del clan che ho appena descritto si applica perfettamente anche a questa realtà anti-videogioco:
 
-![Game Quitters Logo - Graphic Design - 1501x372 PNG Download - PNGkit](/img/libri/giochi-troppo/file11.png)
+![Il logo di GameQuitters](/img/libri/giochi-troppo/file11.png)
 
 Adair, partendo dalla sua storia personale, ha di fatto costruito un business composto da forum, TED Talk, video YouTube, conferenze universitarie, collaborazioni di tutto rispetto e soprattutto un *“Respawn Program”* a pagamento.
 
