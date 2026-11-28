@@ -1,5 +1,8 @@
-<nav aria-label="Menu principale" class="tdbc-sitenav">
-  <a class="tdbc-skip-link" href="#main-content">Vai al contenuto</a>
+{#- testi dell'interfaccia nella lingua della pagina (WCAG 3.1.2): le pagine
+    inglesi (post, /en/about/, /books/) non devono leggere italiano #}
+{%- set navEn = lang and lang.startsWith('en') %}
+<nav aria-label="{% if navEn %}Main menu{% else %}Menu principale{% endif %}" class="tdbc-sitenav">
+  <a class="tdbc-skip-link" href="#main-content">{% if navEn %}Skip to content{% else %}Vai al contenuto{% endif %}</a>
   <div class="tdbc-sitenav__container">
     <div class="tdbc-sitenav__brand">
       <!--<a id="tdbc-siteid" href="/">{{ meta.siteName }}</a>-->
@@ -20,12 +23,12 @@
       </ul>
     </div>
     <div class="search-container" role="search">
-      <label for="search-input" class="tdbc-visually-hidden">Cerca nel sito</label>
+      <label for="search-input" class="tdbc-visually-hidden">{% if navEn %}Search the site{% else %}Cerca nel sito{% endif %}</label>
       <input type="text" id="search-input" placeholder="Search..." />
       <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
       <ul id="search-results"></ul>
     </div>
-    <button type="button" id="theme-toggle" class="tdbc-icon-button" aria-label="Attiva tema chiaro">
+    <button type="button" id="theme-toggle" class="tdbc-icon-button" aria-label="{% if navEn %}Switch to light theme{% else %}Attiva tema chiaro{% endif %}">
       <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" aria-hidden="true">
         <circle cx="12" cy="12" r="4.5" fill="currentColor"/>
         <g fill="currentColor">

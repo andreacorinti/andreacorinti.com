@@ -7,10 +7,15 @@
     return document.documentElement.getAttribute("data-theme") === "light";
   }
 
+  // nella lingua della pagina, come il resto di sitenav.njk
+  var en = (document.documentElement.lang || "").toLowerCase().indexOf("en") === 0;
+
   function updateLabel() {
     toggle.setAttribute(
       "aria-label",
-      isLight() ? "Attiva tema scuro" : "Attiva tema chiaro"
+      en
+        ? (isLight() ? "Switch to dark theme" : "Switch to light theme")
+        : (isLight() ? "Attiva tema scuro" : "Attiva tema chiaro")
     );
   }
 
