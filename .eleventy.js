@@ -272,6 +272,33 @@ module.exports = function (eleventyConfig) {
     return content;
   });
 
+  // Accessibilità (verifica WCAG 2.2 AA, novembre 2026): ritocchi all'HTML
+  // finale che varrebbero per centinaia di post vecchi, fatti qui una volta
+  // per tutte invece che file per file. Lingua dei testi: quella di <html>.
+  const titoliIframe = [
+    [/youtube(-nocookie)?\.com|youtu\.be/, "Video YouTube", "YouTube video"],
+    [/spotify\.com/, "Brano su Spotify", "Spotify player"],
+    [/bandcamp\.com/, "Player di Bandcamp", "Bandcamp player"],
+    [/misskey/, "Post su Misskey", "Misskey post"],
+    [/facebook\.com/, "Post su Facebook", "Facebook post"],
+    [/amazon-adsystem\.com/, "Box di Amazon", "Amazon box"],
+    [/livellosegreto\.it|mastodon|social\.librem\.one|\/@[^/]+\/\d+\/embed/, "Post Mastodon", "Mastodon post"],
+  ];
+  eleventyConfig.addTransform("accessibilita", function (content) {
+    if (!(this.page.outputPath || "").endsWith(".html")) return content;
+    const en = /<html lang="en/.test(content);
+    // Iframe senza title (4.1.2): un titolo in base al sito d'origine.
+    content = content.replace(/<iframe\b(?![^>]*\stitle=)([^>]*)>/g, (tag, attrs) => {
+      const src = (attrs.match(/\ssrc="([^"]*)"/) || [])[1] || "";
+      const hit = titoliIframe.find(([re]) => re.test(src));
+      let host = "";
+      try { host = new URL(src, "https://www.andreacorinti.com").hostname.replace(/^www\./, ""); } catch (e) {}
+      const title = hit ? hit[en ? 2 : 1] : (en ? "Embedded content from " : "Contenuto incorporato da ") + host;
+      return `<iframe title="${title}"${attrs}>`;
+    });
+    return content;
+  });
+
   // Miniatura delle card del blog (archivi + home). Le immagini locali
   // diventano webp/jpeg da 480/800px (una card non supera ~400px di
   // larghezza), le esterne restano così ma in lazy-load: il riquadro a
