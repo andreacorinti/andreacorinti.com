@@ -11,8 +11,8 @@ immagine: /img/cv/avatar.jpg
 | <span class="tdbc-visually-hidden">Item</span> | <span class="tdbc-visually-hidden">Details</span> |
 |---------------------|------------------------------------|
 | <span class="emoji">🏠</span> Address (Italian) | Via Roscio 28<br>Albavilla (CO)<br>22031 |
-| <span class="emoji">✉</span> Mail              | corinti@gmx.com                    |
-| <span class="emoji">☎️</span> Phone (Italian)  | +39 348 865 4953                   |
+| <span class="emoji">✉</span> Mail              | On request: [get in touch](/contact/) |
+| <span class="emoji">☎️</span> Phone (Italian)  | On request: [get in touch](/contact/) |
 | <span class="emoji">🌐</span> Website           | andreacorinti.com                  |
 | <span class="emoji">📱</span> Google Play        | [Developer profile](https://play.google.com/store/apps/dev?id=4741208109915095861) |
 | <span class="emoji">🧾</span> VAT Number (P.IVA) | 04319490134                       |

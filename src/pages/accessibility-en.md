@@ -58,7 +58,7 @@ Some things come from outside and don't depend on me:
 
 ## Reporting a problem
 
-If something doesn't work with your screen reader, with the keyboard or in any other way, write me at **[corinti@gmx.com](mailto:corinti@gmx.com)** or use the [contact form](/contact/): tell me which page and what happens, and I'll fix it as soon as I can.
+If something doesn't work with your screen reader, with the keyboard or in any other way, write me through the [contact form](/contact/), or send me a message [on Mastodon](https://mastodon.social/@Xabacadabra) or [on Bluesky](https://bsky.app/profile/andreacorinti.com): tell me which page and what happens, and I'll fix it as soon as I can.
 
 ## Dates
 
