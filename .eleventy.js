@@ -505,7 +505,9 @@ module.exports = function (eleventyConfig) {
       return self.renderToken(tokens, idx, options);
     };
   markdownLibrary.renderer.rules.image = function (tokens, idx, options, env, self) {
-    tokens[idx].attrSet("loading", "lazy");
+    // nel curriculum no: in stampa/PDF le immagini in lazy-load sotto la
+    // piega (le certificazioni) rischiano di non essere caricate
+    if (!(env && env.layout === "resume")) tokens[idx].attrSet("loading", "lazy");
     tokens[idx].attrSet("decoding", "async");
     return defaultImageRender(tokens, idx, options, env, self);
   };

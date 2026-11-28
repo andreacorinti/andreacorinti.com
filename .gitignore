@@ -21,3 +21,6 @@ _cache
 
 # cache locale del plugin IndexNow (su Netlify vive nella cache di build)
 .indexnow-cache/
+
+# PDF del curriculum con mail, telefono e indirizzo completi: solo in locale, mai nel repo né sul sito
+cv-privato/

@@ -149,8 +149,23 @@
 // and once split by the resumeSection filter into two contiguous,
 // independent groups, which is what the rules below actually lay out.
 @media print {
+  // Margini della pagina a zero: è nei margini che il browser stampa URL,
+  // titolo e data, e senza spazio non li mette. Il bianco intorno al foglio
+  // lo dà il padding di body qui sotto.
   @page {
-    margin: 1cm;
+    size: A4;
+    margin: 0;
+  }
+
+  // body del sito è alto almeno 100vh (flex a colonna): in stampa 100vh è
+  // una pagina intera, e con il padding qui sotto sforava su un secondo foglio
+  body.resume-page,
+  .resume-page {
+    min-height: 0;
+  }
+
+  body.resume-page {
+    padding: 12mm 14mm;
   }
 
   .resume-page {
