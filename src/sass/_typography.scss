@@ -140,3 +140,32 @@ time {
   color: var(--tdbc-muted);
   padding: 2vh;
 }
+// GIF animate nei post, dentro <details open class="gif-toggle"> (transform
+// "accessibilita" in .eleventy.js): si possono nascondere e rimostrare senza
+// JavaScript. Il testo del <summary> cambia col solo [open].
+.gif-toggle {
+  margin: 0 0 1rem;
+
+  > summary {
+    width: fit-content;
+    margin-bottom: 0.25rem;
+    color: var(--tdbc-muted);
+    font-size: 0.85rem;
+    cursor: pointer;
+
+    &:focus-visible {
+      outline: 3px solid var(--tdbc-text);
+      outline-offset: 2px;
+    }
+  }
+
+  &[open] .gif-toggle__show,
+  &:not([open]) .gif-toggle__hide {
+    display: none;
+  }
+
+  img {
+    margin-right: auto;
+    margin-left: auto;
+  }
+}

@@ -299,6 +299,27 @@ module.exports = function (eleventyConfig) {
     // Blocchi di codice (2.1.1): con le righe lunghe scorrono in orizzontale,
     // e senza tabindex chi usa solo la tastiera non arriva a leggerne la fine.
     content = content.replace(/<pre\b(?![^>]*\stabindex=)/g, '<pre tabindex="0"');
+    // GIF animate nei post (2.2.2): girano all'infinito e senza JavaScript non
+    // si possono fermare, ma si possono nascondere. Ogni GIF va in un
+    // <details open>: si vede come prima, e il <summary> la chiude e la
+    // riapre. Il testo "Nascondi/Mostra" lo scambia il CSS (_typography.scss).
+    // Solo nel testo del post (da class="e-content" ai commenti / correlati),
+    // non nelle card dei post correlati in fondo, che hanno la loro copertina.
+    const inizio = content.indexOf('class="e-content');
+    const fine = (() => { const m = content.slice(inizio).search(/<(mastodon|bluesky|fediverse|misskey)-comments|class="related|<\/article>/); return m < 0 ? content.length : inizio + m; })();
+    if (/^\/posts\//.test(this.page.url) && inizio >= 0) {
+      const prima = content.slice(0, inizio), dopo = content.slice(fine);
+      content = content.slice(inizio, fine);
+      const gif = '<img\\b[^>]*\\ssrc="[^"]*\\.gif[^"]*"[^>]*>';
+      const box = (x) =>
+        `<details open class="gif-toggle"><summary><span class="gif-toggle__hide">${en ? "Hide the GIF" : "Nascondi la GIF"}</span><span class="gif-toggle__show">${en ? "Show the GIF" : "Mostra la GIF"}</span></summary>${x}</details>`;
+      // la GIF (o il link che la contiene) da sola in un paragrafo: il
+      // <details> prende il posto del <p>, che non può contenerlo
+      content = content.replace(new RegExp(`<p>\\s*((?:<a\\b[^>]*>\\s*)?${gif}(?:\\s*</a>)?)\\s*</p>`, "gi"), (m, x) => box(x));
+      // GIF in mezzo ad altro testo: si avvolge solo l'immagine
+      content = content.replace(new RegExp(`(<details open class="gif-toggle">[\\s\\S]*?</details>)|(${gif})`, "gi"), (m, done, img) => done || box(img));
+      content = prima + content + dopo;
+    }
     return content;
   });
 
