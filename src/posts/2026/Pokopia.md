@@ -17,7 +17,7 @@ Però beh, avete letto il titolo no?
 
 Visto che ciclicamente mi sale lo sghiribizzo pokemonoso e tutto il mondo non faceva che tesserne le lodi, nelle ultime settimane mi sono buttato a capofitto pure su Pokémon Pokopia (alternandolo al buon vecchio Pokémon Rosso Fuoco che resta meraviglioso in barba agli anni).
 
-### Animal Crossing / Minecraft e compagnia cantante
+## Animal Crossing / Minecraft e compagnia cantante
 
 ![Pokémon Pokopia](https://pokopia.pokemon.com/assets/en-us/pages/index/pokopia-jumprope-169.png)
 
@@ -33,7 +33,7 @@ costruire casette colorate a pucciosi Pokémon di tutte le specie è appagante e
 
 Dopo qualche tempo, però, l'entusiasmo si è un po' spento. Non che le cose da fare manchino, intendiamoci, soprattutto dal punto di vista creativo, ma spesso l'impressione di finire in uno dei tre-quattro loop prestabiliti è fin troppo evidente.
 
-### Conclusione
+## Conclusione
 
 Un bellissimo gioco relax e un ottimo spinoff di una serie che ultimamente non se la passa benissimo, ma personalmente credo fin troppo osannato per quello che offre:
 

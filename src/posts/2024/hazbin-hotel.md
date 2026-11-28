@@ -15,13 +15,13 @@ In realtà volevo limitarmi a un post su Livello Segreto ([#cartoneSegreto](http
 
 beh, i 500 caratteri li sforerò sicuro, visto che in realtà ci rialacciamo al discorso che facevo a proposito del solito [Palworld](/posts/palworld).
 
-### Vivienne Medrano
+## Vivienne Medrano
 
 L'autrice, animatrice, illustratrice (_un sacco di trice_) di Hazbin fece partire il progetto nel 2019 tramite il pilota che potete trovare ancora su [YouTube](https://www.youtube.com/watch?v=Zlmswo0S0e0).
 
 Parliamo di un progetto essenzialmente [DIY](https://it.wikipedia.org/wiki/Etica_DIY), o grassroots, insomma partito dal basso e arrivato al successo grazie al sostegno di un numero spropositato di fan.
 
-### Entering Bezos
+## Entering Bezos
 
 Siccome Amazon è brutto e cattivo ma la gente che ci lavora non per questo è necessariamente stronza, chi si occupa di Prime Video ha fiutato il potenziale e messo Medrano _sotto fottuto contratto_: 
 
@@ -29,7 +29,7 @@ da qualche settimana potete infatti trovare [la prima stagione di Hazbin Hotel](
 
 Nel frattempo, sempre su YouTube, da qualche anno Vivienne ha lanciato [_Helluva Boss_](https://www.youtube.com/watch?v=el_PChGfJN8&list=PL-uopgYBi65HwiiDR9Y23lomAkGr9mm-S), spinoff che condivide la stessa ambientazione infernale di Hazbin con altri protagonisti e toni/temi abbastanza diversi.
 
-### Hazbin Hotel in breve
+## Hazbin Hotel in breve
 
 * Cast vocale, animazioni ed estetica eccezionali 
 * una cura per canzoni e particolari che denota quanto la Medrano debba essersi mangiata un bel po' di Burton e Disney per colazione 
@@ -45,7 +45,7 @@ Personalmente, ho adorato tutto (il finale di stagione in particolare ha toccato
 
 Il punto comunque è un altro.
 
-### Ovvero?
+## Ovvero?
 
 **Ovvero che al momento il mainstream non aveva ancora offerto niente di simile.**
 

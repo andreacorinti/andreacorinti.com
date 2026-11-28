@@ -9,14 +9,14 @@ date: 2025-07-21
 lang: it-IT
 ---
 
-### Solite premesse 
+## Solite premesse 
 
 tutto ciò che scriverò nei seguenti paragrafi è soggettivo: 
 
 - non conosco come funzionino certe realtà nel dettaglio 
 - è possibile che io mi stia pigliando cantonate giganti 
 
-### Recuperoni con GoToSocial
+## Recuperoni con GoToSocial
 
 Dunque, un mese dopo le mie varie migrazioni, ho recuperato tutti i follower smarriti e il mio ego strafatto di _pseudo-sublime matematico_ si è sentito appagato, lo confesso, anche se l'ho mandato al diavolo subito dopo (mi dava più che altro fastidio che la procedura desse problemi a livello tecnico).
 
@@ -32,7 +32,7 @@ il che, dopo l'immancabile _buongiornissimo kaffè?!?!111_, mi ha fatto ripensar
 
 Il che mi porta a chiedermi...
 
-### Il punto del post
+## Il punto del post
 
 **Ma chi è sul Fediverso _solo_ per postare i propri lavori o iniziative...Non è che è qui solo perché vuole fare l'influencer con una spruzzata di _Ethics washing_?** 
 
@@ -58,7 +58,7 @@ Ma allora non è meglio [_farsi direttamente il bottanone?_](https://www.hughrun
 
 [^bot]: scusate, alle stronzate non resisto
 
-### Si ma che palle, che male c'è? Ignora certi account e basta, a tanta gente invece _mancano_ content creator da seguire nel Fediverso.
+## Si ma che palle, che male c'è? Ignora certi account e basta, a tanta gente invece _mancano_ content creator da seguire nel Fediverso.
 
 Eh lo so, sono un cagacazzi e questo discorso è vero e sacrosanto. 
 
@@ -70,7 +70,7 @@ oltre all'interfaccia, la maggiore longevità dei post/topic eccetera credo che 
 
 Poi oh, pure sui forum c'era gente che postava esclusivamente nel topic _"Le creazioni di Genoveffo83"_, ma in media non era un comportamento preso benissimo.
 
-### Pasolini
+## Pasolini
 
 Una cosa a cui ripenso spesso è l'uso progressivamente più _televisivo_ del web, televisivo nel senso [analizzato da Pasolini nel '71](https://www.youtube.com/watch?v=MxT12xgsKJ0).
 
@@ -80,7 +80,7 @@ Sia ben chiaro:
 
 Ma forse esiste nel modello da cui lo stesso è mutuato, ovvero quello dei social commerciali.
 
-### Ok, ma allora cosa suggerisci? Che la gente posti forzatamente commenti casuali solo per mostrarsi partecipe come su Instagram?
+## Ok, ma allora cosa suggerisci? Che la gente posti forzatamente commenti casuali solo per mostrarsi partecipe come su Instagram?
 
 Eh cavolo, è vero pure quello!
 
