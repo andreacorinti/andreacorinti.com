@@ -169,3 +169,20 @@ time {
     margin-left: auto;
   }
 }
+
+// Immagine con didascalia nei post (prima erano tabelle a una colonna,
+// importate da Medium: vedi paper-please-europe). Stesso aspetto: centrate.
+.post-figure {
+  margin: 0 0 1.5rem;
+  text-align: center;
+
+  img {
+    margin-right: auto;
+    margin-left: auto;
+  }
+
+  figcaption {
+    margin-top: 0.4rem;
+    font-size: 0.9rem;
+  }
+}

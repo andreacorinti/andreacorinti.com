@@ -15,9 +15,7 @@ medium: https://medium.com/@Xab/why-all-of-europe-should-play-paper-please-7d290
 
 Here in Italy it’s a constant matter of controversy, but more generally **we could say that is the phenomenon that fueled the growth of far-right politics across all Union**, as well as one of the main **Brexit** triggers.
 
-| ![IOM map of Mediterranean migration, September 2015: 473,887 sea arrivals and 2,812 dead or missing](https://cdn-images-1.medium.com/max/800/0*LJ4EBxsu8cexv4qT.jpg)|
-|:--:|
-|[(_source_)](https://www.iom.int/news/iom-latest-data-europe-migrant-emergency) |
+<figure class="post-figure"><img src="https://cdn-images-1.medium.com/max/800/0*LJ4EBxsu8cexv4qT.jpg" alt="IOM map of Mediterranean migration, September 2015: 473,887 sea arrivals and 2,812 dead or missing" loading="lazy" decoding="async"><figcaption><a href="https://www.iom.int/news/iom-latest-data-europe-migrant-emergency">(<em>source</em>)</a></figcaption></figure>
 
 
 ## The Nerd Factor:
@@ -26,13 +24,9 @@ By looking at the situation in **Ventimiglia**, on the French-Italian border, I 
 
 **Paper Please.**
 
-| ![French police lined up next to their vans at the French-Italian border](https://cdn-images-1.medium.com/max/800/0*NGx1N_pk677QMAHn.jpg)|
-|:--:|
-| _France–Italy border, Ventimiglia. [(source)](https://www.lastampa.it/2015/06/12/italia/cronache/la-francia-blocca-gli-ingressi-dei-migranti-emergenza-anche-a-ventimiglia-nuHp4dqTMZJ4XLBymuQhYO/pagina.html)_ |
+<figure class="post-figure"><img src="https://cdn-images-1.medium.com/max/800/0*NGx1N_pk677QMAHn.jpg" alt="French police lined up next to their vans at the French-Italian border" loading="lazy" decoding="async"><figcaption><em>France–Italy border, Ventimiglia. <a href="https://www.lastampa.it/2015/06/12/italia/cronache/la-francia-blocca-gli-ingressi-dei-migranti-emergenza-anche-a-ventimiglia-nuHp4dqTMZJ4XLBymuQhYO/pagina.html">(source)</a></em></figcaption></figure>
 
-| ![Migrants waiting by the road at the border crossing, under the EU sign for France](https://cdn-images-1.medium.com/max/800/0*GvWAHq56N6pM5_lA.jpg)|
-|:--:|
-| _France–Italy border, Ventimiglia. [(source)](https://www.osservatoriorepressione.info/ventimiglia-lacrimogeni-sui-migranti-fuga-verso-la-francia/)_ |
+<figure class="post-figure"><img src="https://cdn-images-1.medium.com/max/800/0*GvWAHq56N6pM5_lA.jpg" alt="Migrants waiting by the road at the border crossing, under the EU sign for France" loading="lazy" decoding="async"><figcaption><em>France–Italy border, Ventimiglia. <a href="https://www.osservatoriorepressione.info/ventimiglia-lacrimogeni-sui-migranti-fuga-verso-la-francia/">(source)</a></em></figcaption></figure>
 
 While **Lucas Pope**’s game is set in a pseudo-Iron Curtain / Cold War context, the human aspects tied with Immigration remains the same.
 
@@ -62,6 +56,4 @@ _Paper Please_ put us in the role of an **immigration inspector** assigned to a 
 
 That’s really the point UE goverments are missing, often treating people like numbers, or worse: **a threat**.
 
-| ![Matteo Salvini speaking into a microphone, index finger raised](https://cdn-images-1.medium.com/max/800/0*O_FKTwBE6oJWXvXq)|
-|:--:|
-|_Matteo Salvini, current Deputy Prime Minister and Minister of the Interior of Italy_|
+<figure class="post-figure"><img src="https://cdn-images-1.medium.com/max/800/0*O_FKTwBE6oJWXvXq" alt="Matteo Salvini speaking into a microphone, index finger raised" loading="lazy" decoding="async"><figcaption><em>Matteo Salvini, current Deputy Prime Minister and Minister of the Interior of Italy</em></figcaption></figure>

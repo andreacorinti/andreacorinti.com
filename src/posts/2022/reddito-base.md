@@ -9,7 +9,7 @@ date: 2022-02-10
 lang: it-IT
 ---
 
-# [Firma la Proposta](https://eci.ec.europa.eu/014/public/#/screen/home)
+## [Firma la Proposta](https://eci.ec.europa.eu/014/public/#/screen/home)
 
 Partiamo da ciò a cui probabilmente state pensando:
 

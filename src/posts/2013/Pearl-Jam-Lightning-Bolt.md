@@ -51,7 +51,7 @@ Certo, Vedder rockeggia e il sound ogni tanto s'indurisce...ma non sono incazzat
 Sono contenti, **però col sorriso malinconico:** _Pendulum_ è un pezzo intimistico e cupo e me lo conferma
 
 ## Still got the blues 
-#### (citando Gary Moore, pace all'anima sua)
+_(citando Gary Moore, pace all'anima sua)_
 
 Non che questa cupezza trista e tremebonda sia una novità, per carità: parliamo della band di Jeremy, è tutto nella norma...
 
