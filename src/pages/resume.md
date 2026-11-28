@@ -85,7 +85,9 @@ translation: /curriculum/
 
 ### + Certifications
 
-<a href="/img/cv/google1.jpg">![Google Certification](/img/cv/google1.jpg)</a>
-<a href="/img/cv/freecodecamp1.png">![freeCodeCamp Certification](/img/cv/freecodecamp1.png)</a>
-<a href="/img/cv/mooc.jpg">![MOOC Certification](/img/cv/mooc.jpg)</a>
-<a href="/img/cv/salutesicurezza.jpg">![Salute Sicurezza Certification](/img/cv/salutesicurezza.jpg)</a>
+<div class="cv-certs">
+<figure class="cv-cert"><a href="/img/cv/google1.jpg"><img src="/img/cv/google1.jpg" alt="Google certificate “Eccellenze in Digitale” (digital skills, Google Digital Garage in Italy), 2017" decoding="async"></a><figcaption>Google, Eccellenze in Digitale (Google Digital Garage), 2017</figcaption></figure>
+<figure class="cv-cert"><a href="/img/cv/freecodecamp1.png"><img src="/img/cv/freecodecamp1.png" alt="freeCodeCamp Responsive Web Design certification, 2018" decoding="async"></a><figcaption>freeCodeCamp, Responsive Web Design, 2018 · <a href="https://www.freecodecamp.org/certification/xabacadabra/responsive-web-design">online certificate</a></figcaption></figure>
+<figure class="cv-cert"><a href="/img/cv/mooc.jpg"><img src="/img/cv/mooc.jpg" alt="University of Helsinki certificate, Object-Oriented Programming with Java, part I, 2020" decoding="async"></a><figcaption>University of Helsinki, Object-Oriented Programming with Java, part I, 2020 · <a href="https://tmc.mooc.fi/certificates/1907">online certificate</a></figcaption></figure>
+<figure class="cv-cert"><a href="/img/cv/salutesicurezza.jpg"><img src="/img/cv/salutesicurezza.jpg" alt="Certificate of attendance, Occupational health and safety (general training), Università degli Studi Guglielmo Marconi, 2021" decoding="async"></a><figcaption>Università degli Studi Guglielmo Marconi, Occupational health and safety (general training, 4 hours, e-learning), 2021</figcaption></figure>
+</div>

@@ -89,7 +89,9 @@ printMain: ["--esperienze-lavorative", "--pubblicazioni", "--progetti", "--forma
 
 ### + Certificazioni
 
-<a href="/img/cv/google1.jpg">![Certificazione Google](/img/cv/google1.jpg)</a>
-<a href="/img/cv/freecodecamp1.png">![Certificazione freeCodeCamp](/img/cv/freecodecamp1.png)</a>
-<a href="/img/cv/mooc.jpg">![Certificazione MOOC](/img/cv/mooc.jpg)</a>
-<a href="/img/cv/salutesicurezza.jpg">![Attestato salute e sicurezza sul lavoro](/img/cv/salutesicurezza.jpg)</a>
+<div class="cv-certs">
+<figure class="cv-cert"><a href="/img/cv/google1.jpg"><img src="/img/cv/google1.jpg" alt="Attestato Google «Eccellenze in Digitale» (competenze digitali, Google Digital Garage), 2017" decoding="async"></a><figcaption>Google, Eccellenze in Digitale (Google Digital Garage), 2017</figcaption></figure>
+<figure class="cv-cert"><a href="/img/cv/freecodecamp1.png"><img src="/img/cv/freecodecamp1.png" alt="Certificazione freeCodeCamp Responsive Web Design, 2018" decoding="async"></a><figcaption>freeCodeCamp, Responsive Web Design, 2018 · <a href="https://www.freecodecamp.org/certification/xabacadabra/responsive-web-design">attestato online</a></figcaption></figure>
+<figure class="cv-cert"><a href="/img/cv/mooc.jpg"><img src="/img/cv/mooc.jpg" alt="Attestato University of Helsinki, Object-Oriented Programming with Java, parte I, 2020" decoding="async"></a><figcaption>University of Helsinki, Object-Oriented Programming with Java, parte I, 2020 · <a href="https://tmc.mooc.fi/certificates/1907">attestato online</a></figcaption></figure>
+<figure class="cv-cert"><a href="/img/cv/salutesicurezza.jpg"><img src="/img/cv/salutesicurezza.jpg" alt="Attestato di frequenza, Salute e sicurezza nei luoghi di lavoro (formazione generale), Università degli Studi Guglielmo Marconi, 2021" decoding="async"></a><figcaption>Università degli Studi Guglielmo Marconi, Salute e sicurezza nei luoghi di lavoro (formazione generale, 4 ore in e-learning), 2021</figcaption></figure>
+</div>

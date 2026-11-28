@@ -84,15 +84,20 @@
     }
   }
 
-  // Certifications: lay the images out as a compact grid instead of
-  // one full-width image after another; each links to the full-size file
-  h3:last-of-type + p {
+  // Certificazioni: una griglia di figure, ognuna con l'immagine (link al
+  // file a grandezza piena) e la didascalia di testo sotto
+  .cv-certs {
     display: flex;
     flex-wrap: wrap;
-    gap: 1rem;
-    align-items: center;
+    gap: 1rem 1.5rem;
+    align-items: flex-start;
+  }
 
-    a {
+  .cv-cert {
+    max-width: 14rem;
+    margin: 0;
+
+    > a {
       display: inline-flex;
       transition: transform 150ms ease-in-out;
 
@@ -106,6 +111,12 @@
       width: auto;
       height: 90px;
       border-radius: 4px;
+    }
+
+    figcaption {
+      margin-top: 0.35rem;
+      font-size: 0.85rem;
+      line-height: 1.35;
     }
   }
 
@@ -282,11 +293,21 @@
       break-inside: avoid;
     }
 
-    h3:last-of-type + p {
-      gap: 0.4rem;
+    .cv-certs {
+      gap: 0.3rem 0.8rem;
+    }
+
+    .cv-cert {
+      max-width: 9.5rem;
 
       img {
         height: 38px;
+      }
+
+      figcaption {
+        margin-top: 0.1rem;
+        font-size: 0.6rem;
+        line-height: 1.2;
       }
     }
 
