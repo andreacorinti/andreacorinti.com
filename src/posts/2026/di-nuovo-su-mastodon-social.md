@@ -31,7 +31,7 @@ le funzioni esplora o la ricerca in questo senso portano risultati nettamente di
 
 _My Neighbor Mastodon (and Fediverse), disegno di David Revoy, CC BY-SA 4.0, via Wikimedia Commons_
 
-Ora, Mastodon a me ha cominciato a stare antipatico parecchio tempo fa ([qui](/posts/mastodon%20e%20fediverso/), [qui](/posts/mastodon-social/), [qui](/posts/back-on-mastodon/) e [pure qui](/posts/il-calo-del-fediverso/)), ma con ogni probabilità resta il software più robusto, diffuso e supportato della baracca, almeno attualmente.
+Ora, Mastodon a me ha cominciato a stare antipatico parecchio tempo fa ([Mastodon e fediverso](/posts/mastodon%20e%20fediverso/), [mastodon.social](/posts/mastodon-social/), [Back on Mastodon](/posts/back-on-mastodon/) e [pure il calo del fediverso](/posts/il-calo-del-fediverso/)), ma con ogni probabilità resta il software più robusto, diffuso e supportato della baracca, almeno attualmente.
 
 Incuriosito dalla recente versione 5.0, ho riattivato il mio vecchio solito account su mastodon.social per vedere l'effetto che fa, come l'ultimo degli Enzo Jannacci e, oh, ammetto che è stato bello: l'essenziale sobrietà dell'interfaccia, i rapidi tempi di risposta e soprattutto una ricerca che mi sembra nettamente migliorata mi hanno favorevolmente impressionato!
 
@@ -53,7 +53,7 @@ Un po' sì, lo ammetto, purché gestito senza sponsorizzazioni strane o vendite 
 
 ### Il caso Lucca
 
-Ieri [qui](https://misskey.social/notes/asz0ciy5z0) e [qua](https://mastodon.social/@Xabacadabra/117532530511514529) facevo l'esempio del Lucca Comics, per dire.
+Ieri [su Misskey](https://misskey.social/notes/asz0ciy5z0) e [su Mastodon](https://mastodon.social/@Xabacadabra/117532530511514529) facevo l'esempio del Lucca Comics, per dire.
 
 ![Folla con gli ombrelli in piazza durante il Lucca Comics](/img/di-nuovo-su-mastodon-social/folla-lucca-comics.jpg)
 

@@ -19,7 +19,7 @@ Stessa cosa ovviamente per storie e affini, anche se Meta furbescamente ci mette
 
 Ma non divaghiamo: 
 
-i post effimeri (ciao Efi!) hanno un loro valore, lo sappiamo dai tempi delle chat e lo vediamo ogni volta ci viene voglia di commentare a babbo qualche evento tipo boh, Sanremo (posto che benedico sempre gli hashtag che permettono di ritrovare [questo](https://livellosegreto.it/@xabacadabra/109825363271677794), di cui vado sempre fierissimo!)
+i post effimeri (ciao Efi!) hanno un loro valore, lo sappiamo dai tempi delle chat e lo vediamo ogni volta ci viene voglia di commentare a babbo qualche evento tipo boh, Sanremo (posto che benedico sempre gli hashtag che permettono di ritrovare [questo mio post su Sanremo](https://livellosegreto.it/@xabacadabra/109825363271677794), di cui vado sempre fierissimo!)
 
 Il problema è quando _tutto_ il discorso web si riduce a un buzz rapido e dimenticabile, che non a caso spesso risulta aggressivo e polarizzante.
 

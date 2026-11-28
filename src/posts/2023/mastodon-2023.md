@@ -21,7 +21,7 @@ Dico da subito che alla fine del post metterò il link a un toot dove chiunque p
 
 ## Antefatto: Il brandjacking di Mastodon.uno 
 
-Da quanto ho capito, tutto parte [da questo post di di @aural](https://livellosegreto.it/@aural/110583185788240432) che riporta un articolo del blog diorama ([questo](https://qua.name/diorama/astroturfing-the-italophone-fediverse))
+Da quanto ho capito, tutto parte [da questo post di di @aural](https://livellosegreto.it/@aural/110583185788240432) che riporta un articolo del blog diorama ([«Astroturfing the italophone fediverse»](https://qua.name/diorama/astroturfing-the-italophone-fediverse))
 
 I boost e la diffusione di questo articolo, considerato dall'amministrazione di mastodon.uno come diffamatorio, hanno portato al silenziamento di diversi account (se qualcuno può elencarmeli mi fa un piacere) tra cui quello della stessa @aural.
 

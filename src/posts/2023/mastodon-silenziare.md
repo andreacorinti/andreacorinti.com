@@ -27,7 +27,7 @@ _non solo_ avevo risposto a Caos, ma la conversazione è proseguita diventando u
 
 esempio pratico: 
 
-* Se cercate il thread da qui [https://mastodon.uno/search](https://mastodon.uno/search) (cercate xabacadabra, trovate il mio account e scorrete un po' di post fino ad arrivare al 13 Luglio) dovreste vedere [questo](https://livellosegreto.it/@xabacadabra/110708174321939635)
+* Se cercate il thread da qui [https://mastodon.uno/search](https://mastodon.uno/search) (cercate xabacadabra, trovate il mio account e scorrete un po' di post fino ad arrivare al 13 Luglio) dovreste vedere [il mio post del 13 luglio](https://livellosegreto.it/@xabacadabra/110708174321939635)
 
 * Qui invece lo stesso thread su LivelloSegreto: [https://livellosegreto.it/@xabacadabra/110707010542232435](https://livellosegreto.it/@xabacadabra/110707010542232435)
 

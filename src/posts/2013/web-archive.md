@@ -45,7 +45,7 @@ Una sorta di macchina del tempo internettiana, ma più indicativamente il cuore 
   
 E si, in questo momento dovete immaginarmi come se fossi una specie di **Indiana Jones Cyberpunk** (insomma, dei Blade Runner).
 
-Se vi sentite pronti, [cliccate qui](https://archive.org/web/)...
+Se vi sentite pronti, [cliccate qui per aprire la Wayback Machine](https://archive.org/web/)...
 
 <h3> Commenti Archiviati </h3>
 
