@@ -147,7 +147,7 @@
       {%- set footerEn = lang and lang.startsWith('en') %}
       <div class="tdbc-container">
         <div class="site-footer tdbc-ink--light">
-          <p class="site-footer__copy">&copy; 2018–{% year %} <a class="h-card u-url" rel="me author" href="https://www.andreacorinti.com/about">{{ meta.siteName }}</a> · {% packageVersion %}</p>
+          <p class="site-footer__copy">&copy; 2018–{% year %} <a class="h-card u-url" rel="me author" href="https://www.andreacorinti.com/about">{{ meta.siteName }}</a> · {% packageVersion %} · {% if footerEn %}<a href="/en/accessibility/">Accessibility</a>{% else %}<a href="/accessibilita/">Accessibilità</a>{% endif %}</p>
           <div class="site-footer__links">
             <span class="footer-social">
           <a rel="me" href="https://mastodon.social/@Xabacadabra" class="tdbc-icon-button tdbc-ink--light" aria-label="Mastodon">
