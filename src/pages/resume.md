@@ -80,7 +80,7 @@ immagine: /img/cv/avatar.jpg
 
 ### + Certifications
 
-<a href="/img/cv/google1.jpg" target="_blank" rel="noopener">![Google Certification](/img/cv/google1.jpg)</a>
-<a href="/img/cv/freecodecamp1.png" target="_blank" rel="noopener">![freeCodeCamp Certification](/img/cv/freecodecamp1.png)</a>
-<a href="/img/cv/mooc.jpg" target="_blank" rel="noopener">![MOOC Certification](/img/cv/mooc.jpg)</a>
-<a href="/img/cv/salutesicurezza.jpg" target="_blank" rel="noopener">![Salute Sicurezza Certification](/img/cv/salutesicurezza.jpg)</a>
+<a href="/img/cv/google1.jpg">![Google Certification](/img/cv/google1.jpg)</a>
+<a href="/img/cv/freecodecamp1.png">![freeCodeCamp Certification](/img/cv/freecodecamp1.png)</a>
+<a href="/img/cv/mooc.jpg">![MOOC Certification](/img/cv/mooc.jpg)</a>
+<a href="/img/cv/salutesicurezza.jpg">![Salute Sicurezza Certification](/img/cv/salutesicurezza.jpg)</a>

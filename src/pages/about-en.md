@@ -33,7 +33,7 @@ I'm not exactly a fan, but for work stuff I'm also on [LINKEDIN](https://www.lin
 
 Want to ask something in particular?
 
-[**Contact me here**](/contact/), or send me a post <a href="https://mastodon.social/@Xabacadabra" target="_blank" rel="me noopener">on the fediverse</a> or <a href="https://bsky.app/profile/andreacorinti.com" target="_blank" rel="me noopener">on Bluesky</a>.
+[**Contact me here**](/contact/), or send me a post <a href="https://mastodon.social/@Xabacadabra" rel="me">on the fediverse</a> or <a href="https://bsky.app/profile/andreacorinti.com" rel="me">on Bluesky</a>.
 
 And here you can find some of my favourite sites on the web: [**Xab's Bookmarks**](/bookmarks/).
 
@@ -43,8 +43,8 @@ If you enjoy what I write and feel like supporting me, you can [buy me a coffee 
 
 ## License & Tech
 
-Unless stated otherwise, the content on this site is published under a <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">Creative Commons Attribution license</a>.
+Unless stated otherwise, the content on this site is published under a <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution license</a>.
 
-Feel free to take a peek at the source code on <a href="https://github.com/andreacorinti/andreacorinti.com" target="_blank" rel="noopener">Github</a>.
+Feel free to take a peek at the source code on <a href="https://github.com/andreacorinti/andreacorinti.com">Github</a>.
 
-Built with <a href="https://www.11ty.io/" target="_blank" rel="noopener">11ty</a>, <a href="https://github.com/5t3ph/11ty-netlify-jumpstart" target="_blank" rel="noopener">11ty Jumpstart</a>, <a href="https://github.com/" target="_blank" rel="noopener">Github</a> and <a href="https://www.netlify.com/" target="_blank" rel="noopener">Netlify</a>. Optimized with <a href="https://claude.com/claude-code" target="_blank" rel="noopener">Claude Code</a>.
+Built with <a href="https://www.11ty.io/">11ty</a>, <a href="https://github.com/5t3ph/11ty-netlify-jumpstart">11ty Jumpstart</a>, <a href="https://github.com/">Github</a> and <a href="https://www.netlify.com/">Netlify</a>. Optimized with <a href="https://claude.com/claude-code">Claude Code</a>.
