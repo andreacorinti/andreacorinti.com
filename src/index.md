@@ -6,7 +6,7 @@ sommario: "La casa digitale di Andrea Corinti (Xab), freelance di contenuti e su
 lang: it-IT
 ---
 
-<picture class="home-banner"><source srcset="/img/gardenight2.webp" type="image/webp"><img src="/img/gardenight2.gif" alt="" width="760" height="223" decoding="async"></picture>
+<picture class="home-banner"><source srcset="/img/gardenight2-statica.webp" type="image/webp"><img src="/img/gardenight2-statica.jpg" alt="" width="760" height="223" decoding="async"></picture>
 
 Benvenuti nella mia casa digitale! Sono [Andrea Corinti](/about) e qui archivio quello che scrivo e combino in giro per la rete, come se fossimo nel 2003.
 
