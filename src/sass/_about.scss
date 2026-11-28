@@ -139,7 +139,8 @@
     display: block;
     width: 100%;
     filter: drop-shadow(2px 2px 0 rgb(0 0 0 / 55%));
-    animation: ff-cursor 0.9s steps(2, jump-none) infinite;
+    // 5 giri (4,5 s) e poi si ferma: WCAG 2.2.2
+    animation: ff-cursor 0.9s steps(2, jump-none) 5;
   }
 
   &__portrait {

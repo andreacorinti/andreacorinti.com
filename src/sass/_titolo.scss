@@ -1,5 +1,7 @@
 .titolo {
-  animation: glow 2500ms linear infinite 2000ms;
+  // un solo bagliore, finito entro 5 secondi (WCAG 2.2.2: niente animazioni
+  // infinite che non si possono fermare)
+  animation: glow 2500ms linear 1 2000ms;
 
   a:link {
     text-decoration: none;
