@@ -53,6 +53,8 @@ layout: base.njk
       | replace("{rss}", '<a href="' + t.rss + '">' + t.ctaRss + '</a>')
       | replace("{coffee}", '<a href="' + meta.liberapay + '">' + t.ctaCoffee + '</a>')
       | safe }}</p>
+    {#- secondo menu dei capitoli: un nome diverso dal primo (landmark distinti) #}
+    {%- set navFondo = true %}
     {% include 'libro-nav.njk' %}
   </article>
 </main>
