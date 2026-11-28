@@ -26,20 +26,18 @@ layout: base.njk
 </header>
 
 <main id="main-content" class="tdbc-container" style="color:black;">
-  <article class="tdbc-mx-auto no-print">
-    {{ content | safe }}
+  {#- Una sola copia del CV, già divisa in colonna laterale (contatti e
+      competenze) e colonna principale (tutto il resto): due colonne su
+      schermo largo e in stampa, una sola su mobile, sempre nello stesso
+      ordine dell'HTML. Le sezioni laterali: printSidebar nel front matter
+      (id dei titoli ###), altrimenti quelle del resume inglese. -#}
+  {%- set cv = content | resumeColumns(printSidebar or ["--contacts-and-personal-info", "--it-skills", "--other-skills"]) %}
+  <article class="resume-cv">
+    <div class="resume-cv__side">
+      {{ cv.side | safe }}
+    </div>
+    <div class="resume-cv__main">
+      {{ cv.main | safe }}
+    </div>
   </article>
-
-  <!-- Print-only duplicate: same content regrouped into a classic CV
-       sidebar + main column. Hidden on screen; see resumeSection in
-       .eleventy.js and the print rules in _resume.scss. -->
-  <div class="resume-print-columns print-only" aria-hidden="true">
-    <div class="resume-print-sidebar">
-      {#- id dei titoli ### della versione in uso (EN di default, IT con printSidebar/printMain nel front matter) #}
-      {{ content | resumeSection(printSidebar or ["--contacts-and-personal-info", "--it-skills", "--other-skills"]) | safe }}
-    </div>
-    <div class="resume-print-main">
-      {{ content | resumeSection(printMain or ["--work-experience", "--publications", "--projects", "--education", "--languages", "--certifications"]) | safe }}
-    </div>
-  </div>
 </main>

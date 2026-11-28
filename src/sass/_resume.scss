@@ -137,28 +137,46 @@
     }
   }
 
-  // Print-only duplicate (see resume.njk / the resumeSection filter):
-  // hidden on screen, shown only under @media print below.
-  .print-only {
-    display: none;
+  // Il CV è un solo <article> diviso in due gruppi (resume.njk, filtro
+  // resumeColumns): colonna laterale (contatti, competenze) e principale.
+  // Su mobile una colonna sola, nell'ordine dell'HTML; da 900px in su due
+  // colonne affiancate, come in stampa. Due contenitori flex indipendenti e
+  // non una griglia: con la griglia le righe delle due colonne si
+  // allineerebbero tra loro, lasciando buchi sotto la più corta.
+  .resume-cv__side > :first-child,
+  .resume-cv__main > :first-child {
+    margin-top: 1.5rem;
+  }
+
+  @media (width >= 900px) {
+    article.resume-cv {
+      display: flex;
+      align-items: flex-start;
+      max-width: none;
+      gap: 2.5rem;
+    }
+
+    .resume-cv__side {
+      flex: 0 0 32%;
+      min-width: 0;
+
+      // colonna stretta: le etichette vanno a capo invece di allargarla
+      td:first-child:not(:only-child) {
+        width: auto;
+        white-space: normal;
+      }
+    }
+
+    .resume-cv__main {
+      flex: 1 1 auto;
+      min-width: 0;
+    }
   }
 }
 
-// Printing / "save as PDF": a distinct, classic two-column CV layout —
-// sidebar (contacts/skills) + main column (experience/publications/
-// education/languages/certifications) — instead of the single-column
-// web page. The exact grouping lives in resume.njk's two resumeSection
-// calls, not here — this file only lays out whatever ends up in each.
-//
-// This can't be done by re-flowing the single-column article with CSS
-// alone: CSS Grid ties both columns' rows to a shared track height (gaps
-// under whichever column's row is shorter), and floats can't rise above
-// an earlier float regardless of side (so a later, opposite-side float
-// trails behind whatever came before it in source order) — both were
-// tried and both produced visibly broken pagination. Instead resume.njk
-// renders the same content twice: once as-is (hidden here via .no-print)
-// and once split by the resumeSection filter into two contiguous,
-// independent groups, which is what the rules below actually lay out.
+// Stampa / "salva come PDF": le stesse due colonne dello schermo largo
+// (colonna laterale + principale, divise in resume.njk), compattate per
+// stare in un foglio A4.
 @media print {
   // Margini della pagina a zero: è nei margini che il browser stampa URL,
   // titolo e data, e senza spazio non li mette. Il bianco intorno al foglio
@@ -231,31 +249,24 @@
       font-size: 0.9rem;
     }
 
-    .print-only {
-      display: block;
-    }
-
-    // Two genuinely independent columns: a flex row with exactly two
-    // children, each free to size to its own content with no row-by-row
-    // sync between them.
-    .resume-print-columns {
+    // Due colonne indipendenti anche in stampa, a qualunque larghezza
+    article.resume-cv {
       display: flex;
       align-items: flex-start;
+      max-width: none;
       gap: 1rem;
     }
 
-    .resume-print-sidebar {
+    .resume-cv__side {
       flex: 0 0 29%;
     }
 
-    .resume-print-main {
+    .resume-cv__main {
       flex: 1 1 auto;
     }
 
-    // The regrouped print duplicate's first item in each column shouldn't
-    // carry the top margin meant for a section that follows another one
-    .resume-print-sidebar > :first-child,
-    .resume-print-main > :first-child {
+    .resume-cv__side > :first-child,
+    .resume-cv__main > :first-child {
       margin-top: 0;
     }
 

@@ -407,28 +407,24 @@ module.exports = function (eleventyConfig) {
     }
   });
 
-  // Used only by the print layout of /resume: splits the rendered resume
-  // HTML (a flat run of <h3 id="...">...</h3> + <table>/<p> pairs) into
-  // groups by heading id, keeping only the requested ids and in the given
-  // order — regardless of their original order in the document. This lets
-  // the print stylesheet render "Contacts, Skills, Languages, Certifications"
-  // as one contiguous sidebar column and "Work Experience, Publications,
-  // Education" as a separate main column, each flowing independently, while
-  // the on-screen page keeps the original single-column reading order.
-  // Strips each section's id (only the print duplicate's copy) to avoid two
-  // elements sharing the same id in the final page.
-  eleventyConfig.addFilter("resumeSection", (html, ids) => {
-    if (!html || !Array.isArray(ids)) return "";
-
-    const sections = {};
-    html.split(/(?=<h3 id="[^"]*")/).forEach((chunk) => {
+  // Curriculum (resume.njk): il contenuto diviso in due gruppi, una sola
+  // volta nell'HTML. side = le sezioni (id dei titoli ###) della colonna
+  // laterale, nell'ordine dato; main = tutte le altre, nell'ordine del testo,
+  // così una sezione nuova non sparisce mai. Gli id restano: le ancore
+  // #--work-experience ecc. continuano a funzionare.
+  eleventyConfig.addFilter("resumeColumns", (html, sideIds) => {
+    const side = Array.isArray(sideIds) ? sideIds : [];
+    const sections = [];
+    let intro = "";
+    (html || "").split(/(?=<h3 id="[^"]*")/).forEach((chunk) => {
       const match = chunk.match(/^<h3 id="([^"]*)"/);
-      if (match) {
-        sections[match[1]] = chunk.replace(/ id="[^"]*"/, "");
-      }
+      if (match) sections.push({ id: match[1], html: chunk });
+      else intro += chunk;
     });
-
-    return ids.map((id) => sections[id] || "").join("\n");
+    return {
+      side: side.map((id) => (sections.find((x) => x.id === id) || {}).html || "").join("\n"),
+      main: intro + sections.filter((x) => !side.includes(x.id)).map((x) => x.html).join("\n"),
+    };
   });
 
   eleventyConfig.addFilter("slug", (str) => {

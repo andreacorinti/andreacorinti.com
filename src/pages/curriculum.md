@@ -7,9 +7,8 @@ immagine: /img/cv/avatar.jpg
 lang: it-IT
 translation: /resume/
 permalink: /curriculum/
-# sezioni della stampa a due colonne (resume.njk): gli id dei titoli ### qui sotto
+# sezioni della colonna laterale (resume.njk): gli id dei titoli ### qui sotto
 printSidebar: ["--contatti-e-dati-personali", "--competenze-informatiche", "--altre-competenze"]
-printMain: ["--esperienze-lavorative", "--pubblicazioni", "--progetti", "--formazione", "--lingue", "--certificazioni"]
 ---
 
 ### + Contatti e dati personali
