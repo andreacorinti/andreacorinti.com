@@ -479,6 +479,23 @@ module.exports = function (eleventyConfig) {
         .replace(/[().`,%·'"!?¿:@*]/g, ""),
   }).use(markdownItFootnote);
 
+  // Note a piè di pagina leggibili da un lettore di schermo (WCAG 2.4.4): il
+  // rimando a vista resta "[1]" e il ritorno "↩︎", ma con un nome che dice
+  // cosa sono. Lingua: `lang` della pagina, che Eleventy passa come env.
+  const testiNote = {
+    it: { ref: (n) => `Nota ${n}`, back: (n) => `Torna al testo (nota ${n})` },
+    en: { ref: (n) => `Note ${n}`, back: (n) => `Back to text (note ${n})` },
+    es: { ref: (n) => `Nota ${n}`, back: (n) => `Volver al texto (nota ${n})` },
+  };
+  const lingua = (env) => testiNote[String((env && env.lang) || "it").slice(0, 2)] || testiNote.it;
+  for (const [rule, key] of [["footnote_ref", "ref"], ["footnote_anchor", "back"]]) {
+    const base = markdownLibrary.renderer.rules[rule];
+    markdownLibrary.renderer.rules[rule] = function (tokens, idx, options, env, slf) {
+      const n = tokens[idx].meta.id + 1;
+      return base(tokens, idx, options, env, slf).replace("<a ", `<a aria-label="${lingua(env)[key](n)}" `);
+    };
+  }
+
   // Lazy-load images embedded in post content — they're below the fold by
   // definition (the hero image is rendered separately, outside markdown),
   // so deferring them cuts initial page weight without affecting LCP.
