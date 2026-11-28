@@ -17,7 +17,11 @@ layout: base.njk
       </h2>
     </div>
 
-    <button type="button" class="tdbc-button tdbc-button--small resume-print-btn no-print" onclick="window.print()">🖨️ Stampa / PDF</button>
+    {%- set cvEn = lang and lang.startsWith('en') %}
+    <button type="button" class="tdbc-button tdbc-button--small resume-print-btn no-print" onclick="window.print()">🖨️ {% if cvEn %}Print / PDF{% else %}Stampa / PDF{% endif %}</button>
+    {%- if translation %}
+    <p class="no-print resume-lang"><a href="{{ translation }}" hreflang="{% if cvEn %}it{% else %}en{% endif %}" lang="{% if cvEn %}it{% else %}en{% endif %}">{% if cvEn %}🇮🇹 Leggi in italiano{% else %}🇬🇧 Read in English{% endif %}</a></p>
+    {%- endif %}
   </div>
 </header>
 
@@ -31,10 +35,11 @@ layout: base.njk
        .eleventy.js and the print rules in _resume.scss. -->
   <div class="resume-print-columns print-only" aria-hidden="true">
     <div class="resume-print-sidebar">
-      {{ content | resumeSection(["--contacts-and-personal-info", "--it-skills", "--other-skills"]) | safe }}
+      {#- id dei titoli ### della versione in uso (EN di default, IT con printSidebar/printMain nel front matter) #}
+      {{ content | resumeSection(printSidebar or ["--contacts-and-personal-info", "--it-skills", "--other-skills"]) | safe }}
     </div>
     <div class="resume-print-main">
-      {{ content | resumeSection(["--work-experience", "--publications", "--projects", "--education", "--languages", "--certifications"]) | safe }}
+      {{ content | resumeSection(printMain or ["--work-experience", "--publications", "--projects", "--education", "--languages", "--certifications"]) | safe }}
     </div>
   </div>
 </main>

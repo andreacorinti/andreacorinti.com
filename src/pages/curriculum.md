@@ -1,0 +1,92 @@
+---
+title: "Andrea Corinti"
+seoTitle: "Curriculum"
+description: "Consulente per contenuti e supporto e-learning"
+layout: resume
+immagine: /img/cv/avatar.jpg
+lang: it-IT
+translation: /resume/
+permalink: /curriculum/
+# sezioni della stampa a due colonne (resume.njk): gli id dei titoli ### qui sotto
+printSidebar: ["--contatti-e-dati-personali", "--competenze-informatiche", "--altre-competenze"]
+printMain: ["--esperienze-lavorative", "--pubblicazioni", "--progetti", "--formazione", "--lingue", "--certificazioni"]
+---
+
+### + Contatti e dati personali
+
+| <span class="tdbc-visually-hidden">Voce</span> | <span class="tdbc-visually-hidden">Dettaglio</span> |
+|---------------------|------------------------------------|
+| <span class="emoji">🏠</span> Indirizzo | Albavilla (CO), Italia |
+| <span class="emoji">✉</span> Mail | Su richiesta: [scrivimi](/contact/) |
+| <span class="emoji">☎️</span> Telefono | Su richiesta: [scrivimi](/contact/) |
+| <span class="emoji">🌐</span> Sito | andreacorinti.com |
+| <span class="emoji">📱</span> Google Play | [Profilo sviluppatore](https://play.google.com/store/apps/dev?id=4741208109915095861) |
+| <span class="emoji">🧾</span> Partita IVA | 04319490134 |
+| Nazionalità | Italiana <span class="emoji">🇮🇹</span> |
+| Data di nascita | 17/06/1989 |
+
+### + Esperienze lavorative
+
+| Periodo | Azienda | Ruolo |
+|---------------------|------------------------------------|--------------------------------------------|
+| 10.2026 – oggi | EDIZIONI EDILINGUA (collaborazione da freelance) | Coordinamento di contenuti, pannello di amministrazione e supporto tecnico della piattaforma e-learning I-D-E-E, come consulente esterno |
+| 11.2020 – 09.2026 | EDIZIONI EDILINGUA | Coordinatore di contenuti e piattaforma (dipendente): creazione dei corsi, gestione del pannello di amministrazione, supporto a utenti e clienti, raccordo con il team grafico e di sviluppo |
+| 6.2020 – 11.2020 | WEBHELP HELLAS | Consulente customer care in italiano, progetto Travel |
+| 7.2019 – 5.2020 | TELEPERFORMANCE HELLAS | Senior IT Support e customer care in ambito finanziario |
+| 1.2019 – 6.2019 | ISOFTSTONE | Analista della qualità del parlato per IA conversazionale |
+| 9.2017 – 9.2018 | APPEN | Consulente |
+| 2.2013 – 6.2017 | WEB DEVELOPER | Ideatore e amministratore di xabacadabra.com |
+
+### + Pubblicazioni
+
+| Anno | Titolo |
+|---------------------|------------------------------------|
+| 2022 | [Giochi Troppo!: Spegni il computer e vai a dormire!](/libri/giochi-troppo/) |
+| 2025 | [Troppo Social](/libri/troppo-social/) |
+
+### + Progetti
+
+| Anno | Progetto |
+|---------------------|------------------------------------|
+| 2026 | [AldusRSS](https://andreacorinti.com/projects/aldusrss/): lettore RSS open source per Android, impaginato come un giornale |
+
+### + Formazione
+
+| Anno | Titolo |
+|---------------------|------------------------------------|
+| 2020 | [University of Helsinki, Object-Oriented Programming with Java, parte I](https://tmc.mooc.fi/certificates/1907) |
+| 2018 | [Certificazione freeCodeCamp Responsive Web Design](https://www.freecodecamp.org/certification/xabacadabra/responsive-web-design) |
+| 2017 | Certificazione Google Digital Garage |
+| 2008 | Diploma di ragioniere e perito commerciale, istituto tecnico commerciale |
+
+### + Competenze informatiche
+
+| Categoria | Competenze |
+|---------------------|------------------------------------|
+| Sistemi operativi | Windows, Android, iOS, macOS, Linux (Arch, Debian/Ubuntu, Mint) |
+| Sviluppo web | HTML5, CSS3, JavaScript, 11ty, Netlify, WordPress, Jekyll, Bootstrap, GitHub Pages, Google Analytics, Google Ads, Google Search Console |
+| Software di produzione | Visual Studio Code, Microsoft Office, IntelliJ IDEA, Adobe Suite, LibreOffice e molti altri |
+| IA | Claude, Claude Code, Gemini, ChatGPT, Qwen |
+| Grafica | Adobe Photoshop, Adobe Illustrator, Krita, GIMP |
+
+### + Altre competenze
+
+| Competenze |
+|--------------------|
+| Mentoring |
+| Customer care |
+| Team building |
+
+### + Lingue
+
+| Tipo | Lingua |
+|---------------------|------------------------------------|
+| Madrelingua | **Italiano** |
+| Lingue straniere | - **Inglese** (ottima conoscenza in ambito lavorativo, anche nel linguaggio tecnico dell'IT e del customer care; buono sia lo scritto che il parlato)<br>- **Spagnolo** (buono il parlato, discreto lo scritto per il customer care) |
+
+### + Certificazioni
+
+<a href="/img/cv/google1.jpg">![Certificazione Google](/img/cv/google1.jpg)</a>
+<a href="/img/cv/freecodecamp1.png">![Certificazione freeCodeCamp](/img/cv/freecodecamp1.png)</a>
+<a href="/img/cv/mooc.jpg">![Certificazione MOOC](/img/cv/mooc.jpg)</a>
+<a href="/img/cv/salutesicurezza.jpg">![Attestato salute e sicurezza sul lavoro](/img/cv/salutesicurezza.jpg)</a>

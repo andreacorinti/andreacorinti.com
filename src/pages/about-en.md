@@ -27,7 +27,7 @@ This blog is written mostly in Italian, but you'll find everything I write in En
 
 ## Resume
 
-Here's my online [**professional resume**](/resume).
+Here's my online [**professional resume**](/resume/).
 
 I'm not exactly a fan, but for work stuff I'm also on [LINKEDIN](https://www.linkedin.com/in/andrea-corinti/) and on my [Google Play developer profile](https://play.google.com/store/apps/dev?id=4741208109915095861).
 

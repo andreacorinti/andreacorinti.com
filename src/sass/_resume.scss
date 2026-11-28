@@ -285,3 +285,15 @@
     display: none !important;
   }
 }
+
+// Link alla versione nell'altra lingua (resume.njk), nell'intestazione: fuori
+// da main, quindi va colorato a parte per stare sul fondo bianco della pagina.
+.resume-page .resume-lang {
+  flex-basis: 100%;
+  margin: 0;
+  font-size: 0.95rem;
+
+  a {
+    color: #1a4fd6;
+  }
+}

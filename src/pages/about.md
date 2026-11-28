@@ -24,7 +24,7 @@ Realizzo anche piccoli siti statici con 11ty: [**lavora con me**](/lavora-con-me
 
 ## Curriculum
 
-Qui trovate il mio [**curriculum professionale**](/resume) online.
+Qui trovate il mio [**curriculum professionale**](/curriculum/) online.
 
 Non mi fa impazzire, ma per le cose di lavoro sono anche su [LINKEDIN](https://www.linkedin.com/in/andrea-corinti/) e sul mio [profilo sviluppatore di Google Play](https://play.google.com/store/apps/dev?id=4741208109915095861).
 

@@ -4,13 +4,15 @@ seoTitle: "Resume"
 description: "E-Learning Content & Support Consultant"
 layout: resume
 immagine: /img/cv/avatar.jpg
+lang: en-US
+translation: /curriculum/
 ---
 
 ### + Contacts and Personal Info
 
 | <span class="tdbc-visually-hidden">Item</span> | <span class="tdbc-visually-hidden">Details</span> |
 |---------------------|------------------------------------|
-| <span class="emoji">🏠</span> Address (Italian) | Via Roscio 28<br>Albavilla (CO)<br>22031 |
+| <span class="emoji">🏠</span> Address | Albavilla (CO), Italy |
 | <span class="emoji">✉</span> Mail              | On request: [get in touch](/contact/) |
 | <span class="emoji">☎️</span> Phone (Italian)  | On request: [get in touch](/contact/) |
 | <span class="emoji">🌐</span> Website           | andreacorinti.com                  |
