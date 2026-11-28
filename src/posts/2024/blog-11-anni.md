@@ -19,7 +19,7 @@ Credo che i miei primi esperimenti con i blog risalgano al 2004 o giù di lì:
 
 gli anni di splinder, blogspot, wordpress...
 
-<small>(se state canticchiando [questa](https://www.youtube.com/watch?v=gVx2hMLuY_4), sappiate che non siete soli)</small>
+<small>(se state canticchiando [Gli anni degli 883](https://www.youtube.com/watch?v=gVx2hMLuY_4), sappiate che non siete soli)</small>
 
 Insomma, se come me eravate adolescenti parecchio digitalizzati, dovreste ricordare bene.
 

@@ -61,7 +61,7 @@ Non ci ho ancora messo mano, ma se si vuole recuperare il look&feel dell'origina
 
 Tuttavia il design pupazzoso di questa versione 3D a me piace un sacco e credo che avrebbe meritato più fortuna - anche se forse era giustamente più figlio del mondo Nintendo DS e Nintendo in generale.
 
-Nota di demerito: non mi risulta si possa scegliere il doppiaggio giapponese e quello inglese è abbastanza raccapricciante (senza nemmeno momenti memorabili come [questo](https://www.youtube.com/watch?v=H47ow4_Cmk0)).
+Nota di demerito: non mi risulta si possa scegliere il doppiaggio giapponese e quello inglese è abbastanza raccapricciante (senza nemmeno momenti memorabili come [la risata di Tidus](https://www.youtube.com/watch?v=H47ow4_Cmk0)).
 
 ### Conclusioni
 
