@@ -171,9 +171,12 @@ $tdbc-libro-serif: "Iowan Old Style", "Palatino Linotype", palatino, "Book Antiq
       line-height: 1.6;
     }
 
+    // sottolineati: in tema chiaro il colore da solo non li distingueva
+    // dal testo (2.1:1, WCAG 1.4.1)
     .footnote-ref a,
     .footnote-backref {
-      text-decoration: none;
+      text-decoration: underline;
+      text-underline-offset: 0.15em;
     }
   }
 

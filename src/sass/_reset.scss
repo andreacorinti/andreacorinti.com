@@ -35,7 +35,8 @@
   --tdbc-body-text: #2b2822;
   --tdbc-muted: #5c5949;
   --tdbc-hover-bg: #e7e4da;
-  --tdbc-focus-ring: rgba(23, 20, 15, 0.35);
+  // 0.46 e non 0.35: sul crema l'anello deve arrivare a 3:1 (WCAG 1.4.11)
+  --tdbc-focus-ring: rgba(23, 20, 15, 0.46);
   --tdbc-border-subtle: #cfc9ba;
   // Il giallo brillante di --tdbc-link-hover in scuro non è abbastanza
   // leggibile su sfondo chiaro (contrasto ~1.6:1) — questo ambra scuro
@@ -46,9 +47,11 @@
   --tdbc-code-text: #4a4a4a;
   --tdbc-code-border: #d6d6de;
   // il giallo del tema scuro sul crema quasi spariva (~1.1:1): ambra, stessa
-  // famiglia, ~1.9:1 sul fondo e 8.8:1 col testo scuro sopra la pennellata
-  --tdbc-nav-mark: #f0a202;
-  --tdbc-nav-mark-press: #d18b00;
+  // famiglia. È anche l'indicatore di focus del menu e della ricerca, quindi
+  // deve arrivare a 3:1 sul fondo (WCAG 1.4.11): #bf8102 fa 3.0:1, e il testo
+  // scuro sopra la pennellata resta a 5.6:1. (Prima #f0a202, 1.9:1.)
+  --tdbc-nav-mark: #bf8102;
+  --tdbc-nav-mark-press: #a56f02;
 }
 
 /* Box sizing rules */
