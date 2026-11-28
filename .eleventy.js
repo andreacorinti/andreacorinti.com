@@ -296,6 +296,9 @@ module.exports = function (eleventyConfig) {
       const title = hit ? hit[en ? 2 : 1] : (en ? "Embedded content from " : "Contenuto incorporato da ") + host;
       return `<iframe title="${title}"${attrs}>`;
     });
+    // Blocchi di codice (2.1.1): con le righe lunghe scorrono in orizzontale,
+    // e senza tabindex chi usa solo la tastiera non arriva a leggerne la fine.
+    content = content.replace(/<pre\b(?![^>]*\stabindex=)/g, '<pre tabindex="0"');
     return content;
   });
 

@@ -38,6 +38,13 @@
  pre[class*="language-"] {
    background: #2d2d2d;
  }
+
+ /* Raggiungibili da tastiera (tabindex="0" messo dal transform
+    "accessibilita" in .eleventy.js): il focus deve vedersi */
+ pre[tabindex]:focus-visible {
+   outline: 3px solid var(--tdbc-text);
+   outline-offset: 2px;
+ }
  
  /* Inline code */
  :not(pre) > code[class*="language-"] {
