@@ -93,6 +93,6 @@ Allo stato attuale, **è difficile poter fare a meno di Mastodon, soprattutto pe
 
 È il software più diffuso, uno dei più solidi, più ricchi di _knowledge base_ e con più garanzie di supporto per il futuro.
 
-Ma **ritengo sia bene tenersi pronti a metterlo in discussione**, specie considerando i problemi di comunicabilità già insiti nello "spiegare" il Fediverso ([ne scrivevo qui](https://social.andreacorinti.com/@xabacadabra/statuses/01JYP4ZNE52B1RCDK06D22VHJF)) che giocoforza il più delle volte tende a risolversi con un comprensibile (e preoccupante): 
+Ma **ritengo sia bene tenersi pronti a metterlo in discussione**, specie considerando i problemi di comunicabilità già insiti nello "spiegare" il Fediverso ([ne scrivevo qui](/about/)) che giocoforza il più delle volte tende a risolversi con un comprensibile (e preoccupante): 
 
 _"vieni su Mastodon!"_

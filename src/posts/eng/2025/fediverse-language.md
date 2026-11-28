@@ -9,7 +9,7 @@ date: 2025-07-15
 lang: en-US
 ---
 
-This is an old obsession of mine, which [resurfaced today](https://social.andreacorinti.com/@xabacadabra/statuses/01K07C2VMXDA714JWHWXFGR08D) also following [Ed's interesting post](https://livellosegreto.it/@ed/114856492989069707) about the indie web and blogging in general.
+This is an old obsession of mine, which [resurfaced today](/en/about/) also following [Ed's interesting post](https://livellosegreto.it/@ed/114856492989069707) about the indie web and blogging in general.
 
 I've kept a personal blog for twelve years (not counting previous experiments and my experiences in webzines), I've almost always written in Italian and mainly for myself:
 

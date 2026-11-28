@@ -15,7 +15,7 @@ Bene, se vi interessano le definizioni oggettive potete fermarvi qui, perché tu
 
 Anzi, forse è anche per questo che non ho mai provato a scrivere questo post.
 
-Poi vabbè, è morto Ozzy, tra i miei vari deliri [ho scritto questo](https://social.andreacorinti.com/@xabacadabra/statuses/01K0TWZDK2M5BE6SDBAMK20BRR) e ho tentato di rifletterci un attimo.
+Poi vabbè, è morto Ozzy, tra i miei vari deliri [ho scritto questo](/about/) e ho tentato di rifletterci un attimo.
 
 ### Tribù
 

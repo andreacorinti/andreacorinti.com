@@ -62,7 +62,7 @@ E qui entra in gioco l'interessante discorso di [MatteoCaronna](https://livellos
 
 ![Il logo di GoToSocial: la faccia di un bradipo sorridente](https://gotosocial.org/assets/logo.png)
 
-Viste le mie remore nei confronti di Mastodon come software e la conclamata consapevolezza dei problemi che si porta appresso mastodon.social, ho finalmente fatto il grande salto **e mi sono creato [la mia istanzina personale!](https://social.andreacorinti.com/@xabacadabra)**
+Viste le mie remore nei confronti di Mastodon come software e la conclamata consapevolezza dei problemi che si porta appresso mastodon.social, ho finalmente fatto il grande salto **e mi sono creato [la mia istanzina personale!](/about/)**
 
 Seguendo l'esempio di [TiTiNoNero](https://goto.77nn.it/@77nn), ringraziando un sacco per i consigli [Lorenzo](https://snac.bobadin.icu/lorenzo) e [Cuche](https://cuche.cc/users/mike), ho iniziato a smanettare con [**GoToSocial**](https://gotosocial.org/): 
 
@@ -74,7 +74,7 @@ in fin dei conti, corrisponderebbe al tipo di utilizzo che sto facendo di mastod
 
 Nei prossimi giorni prenderò bene le misure valutando la migrazione definitiva:
 
-l'unico problema (oltre alla gestione dello spazio) è legato **alla gestione dei commenti di questo blog**, che con mastodon funziona benissimo ma invece con GTS porta a svariati mal di testa (se siete curiosi, se ne parlava [qui](https://social.andreacorinti.com/@xabacadabra/statuses/01JY2AT8VPVNT8EC2G9JTWMRMQ))
+l'unico problema (oltre alla gestione dello spazio) è legato **alla gestione dei commenti di questo blog**, che con mastodon funziona benissimo ma invece con GTS porta a svariati mal di testa (se siete curiosi, se ne parlava [qui](/about/))
 
 ### In definitiva, consiglieresti mastodon.social?
 

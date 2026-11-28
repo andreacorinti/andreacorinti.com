@@ -65,7 +65,7 @@ L'ispirazione sarebbe la Grettir''s Saga islandese, ma strumenti, accordi e atmo
 
 ![Patriarchs in Black - Home](https://www.angrymetalguy.com/wp-content/uploads/2025/08/PatriarchsInBlack-Home01-768x768.jpg.webp)
 
-vabbè, linko [qua](https://social.andreacorinti.com/@xabacadabra/statuses/01K31K4ACH3Q2ZR45VHWJS83V7) che facciamo prima 
+vabbè, linko [qua](/about/) che facciamo prima 
 
 alcune canzoni mi sono piaciute tanto, altre per nulla, ma mi ha completamente spiazzato nel bene e nel male!
 
