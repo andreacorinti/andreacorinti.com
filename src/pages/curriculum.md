@@ -17,13 +17,12 @@ printMain: ["--esperienze-lavorative", "--pubblicazioni", "--progetti", "--forma
 | <span class="tdbc-visually-hidden">Voce</span> | <span class="tdbc-visually-hidden">Dettaglio</span> |
 |---------------------|------------------------------------|
 | <span class="emoji">🏠</span> Indirizzo | Albavilla (CO), Italia |
-| <span class="emoji">✉</span> Mail | Su richiesta: [scrivimi](/contact/) |
-| <span class="emoji">☎️</span> Telefono | Su richiesta: [scrivimi](/contact/) |
+| <span class="emoji">✉</span> Mail | Indirizzo email su richiesta: [scrivimi](/contact/) |
+| <span class="emoji">☎️</span> Telefono | Numero su richiesta: [scrivimi](/contact/) |
 | <span class="emoji">🌐</span> Sito | andreacorinti.com |
 | <span class="emoji">📱</span> Google Play | [Profilo sviluppatore](https://play.google.com/store/apps/dev?id=4741208109915095861) |
 | <span class="emoji">🧾</span> Partita IVA | 04319490134 |
 | Nazionalità | Italiana <span class="emoji">🇮🇹</span> |
-| Data di nascita | 17/06/1989 |
 
 ### + Esperienze lavorative
 
@@ -35,14 +34,16 @@ printMain: ["--esperienze-lavorative", "--pubblicazioni", "--progetti", "--forma
 | 7.2019 – 5.2020 | TELEPERFORMANCE HELLAS | Senior IT Support e customer care in ambito finanziario |
 | 1.2019 – 6.2019 | ISOFTSTONE | Analista della qualità del parlato per IA conversazionale |
 | 9.2017 – 9.2018 | APPEN | Consulente |
-| 2.2013 – 6.2017 | WEB DEVELOPER | Ideatore e amministratore di xabacadabra.com |
+| 2.2013 – 6.2017 | Freelance | Web developer: ideatore e amministratore di xabacadabra.com |
 
 ### + Pubblicazioni
 
 | Anno | Titolo |
 |---------------------|------------------------------------|
-| 2022 | [Giochi Troppo!: Spegni il computer e vai a dormire!](/libri/giochi-troppo/) |
+| 2025 | [Too Much Gaming!: Turn off the computer and go to sleep!](/books/too-much-gaming/) (edizione inglese di Giochi Troppo!) |
+| 2025 | [Too Social](/books/too-social/) (edizione inglese di Troppo Social) |
 | 2025 | [Troppo Social](/libri/troppo-social/) |
+| 2022 | [Giochi Troppo!: Spegni il computer e vai a dormire!](/libri/giochi-troppo/) |
 
 ### + Progetti
 
@@ -54,6 +55,8 @@ printMain: ["--esperienze-lavorative", "--pubblicazioni", "--progetti", "--forma
 
 | Anno | Titolo |
 |---------------------|------------------------------------|
+| 2026 | Diploma di scuola superiore, Excel High School (Minnetonka, MN, USA), online, in lingua inglese |
+| 2026 | Sophia Learning: 7 corsi di livello universitario (con raccomandazione di crediti ACE) |
 | 2020 | [University of Helsinki, Object-Oriented Programming with Java, parte I](https://tmc.mooc.fi/certificates/1907) |
 | 2018 | [Certificazione freeCodeCamp Responsive Web Design](https://www.freecodecamp.org/certification/xabacadabra/responsive-web-design) |
 | 2017 | Certificazione Google Digital Garage |

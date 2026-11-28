@@ -13,13 +13,12 @@ translation: /curriculum/
 | <span class="tdbc-visually-hidden">Item</span> | <span class="tdbc-visually-hidden">Details</span> |
 |---------------------|------------------------------------|
 | <span class="emoji">🏠</span> Address | Albavilla (CO), Italy |
-| <span class="emoji">✉</span> Mail              | On request: [get in touch](/contact/) |
-| <span class="emoji">☎️</span> Phone (Italian)  | On request: [get in touch](/contact/) |
+| <span class="emoji">✉</span> Mail              | Email address on request: [get in touch](/contact/) |
+| <span class="emoji">☎️</span> Phone (Italian)  | Phone number on request: [get in touch](/contact/) |
 | <span class="emoji">🌐</span> Website           | andreacorinti.com                  |
 | <span class="emoji">📱</span> Google Play        | [Developer profile](https://play.google.com/store/apps/dev?id=4741208109915095861) |
 | <span class="emoji">🧾</span> VAT Number (P.IVA) | 04319490134                       |
 | Nationality         | Italian <span class="emoji">🇮🇹</span>                       |
-| Date of Birth       | 17/06/1989                         |
 
 ### + Work Experience
 
@@ -29,16 +28,18 @@ translation: /curriculum/
 | 11.2020 – 09.2026   | EDIZIONI EDILINGUA                  | Content & platform coordinator (employee): course creation, admin panel management, user/client support, liaising with graphic and development team |
 | 6.2020 – 11.2020    | WEBHELP HELLAS                     | Italian Customer Care Advisor - Travel Project |
 | 7.2019 – 5.2020     | TELEPERFORMANCE HELLAS             | Senior IT Support & Financial Customer Care Advisor |
-| 1.2019 – 6.2019     | ISOFTSTONE                          | IA Conversational Speech Quality Analizer |
+| 1.2019 – 6.2019     | ISOFTSTONE                          | AI Conversational Speech Quality Analyzer |
 | 9.2017 – 9.2018     | APPEN                              | Consultant                                 |
-| 2.2013 – 6.2017     | WEB DEVELOPER                        | Designer and administrator of xabacadabra.com |
+| 2.2013 – 6.2017     | Freelance                          | Web developer: designer and administrator of xabacadabra.com |
 
 ### + Publications
 
 | Year                | Title                              |
 |---------------------|------------------------------------|
-| 2022                | [Giochi Troppo!: Spegni il computer e vai a dormire!](/libri/giochi-troppo/) |
-| 2025                | [Troppo Social](/libri/troppo-social/) |
+| 2025                | [Too Much Gaming!: Turn off the computer and go to sleep!](/books/too-much-gaming/) (English edition of Giochi Troppo!) |
+| 2025                | [Too Social](/books/too-social/) (English edition of Troppo Social) |
+| 2025                | [Troppo Social](/libri/troppo-social/) (Italian) |
+| 2022                | [Giochi Troppo!: Spegni il computer e vai a dormire!](/books/too-much-gaming/) (Italian) |
 
 ### + Projects
 
@@ -50,17 +51,19 @@ translation: /curriculum/
 
 | Year                | Title                              |
 |---------------------|------------------------------------|
+| 2026                | High School Diploma, Excel High School (Minnetonka, MN, USA), online, English-medium |
+| 2026                | Sophia Learning: 7 college-level courses (ACE credit recommended) |
 | 2020                | [University of Helsinki Object-Oriented Programming with Java, part I.](https://tmc.mooc.fi/certificates/1907) |
 | 2018                | [freeCodeCamp Responsive Web Design Certificate.](https://www.freecodecamp.org/certification/xabacadabra/responsive-web-design) |
 | 2017                | Google Digital Garage Certificate.  |
-| 2008                | Diploma as Accountant and Bookeeper, Business High School |
+| 2008                | Diploma as Accountant and Bookkeeper, Business High School |
 
 ### + IT Skills
 
 | Category            | Skills                             |
 |---------------------|------------------------------------|
 | Operating Systems   | Windows, Android, iOS, macOS, Linux (Arch, Debian/Ubuntu, Mint) |
-| Web Development     | HTML5, CCS3, Javascript, 11ty, Netlify, Wordpress, Jekyll, Bootstrap, Github Pages, Google Analytics, Google Ads, Google Search Console |
+| Web Development     | HTML5, CSS3, JavaScript, 11ty, Netlify, WordPress, Jekyll, Bootstrap, GitHub Pages, Google Analytics, Google Ads, Google Search Console |
 | Production Software | Visual Studio Code, Microsoft Office Suite, IntelliJ IDEA, Adobe Suite, LibreOffice, many others |
 | AI | Claude, Claude Code, Gemini, ChatGPT, Qwen |
 | Design Software      | Adobe Photoshop, Adobe Illustrator, Krita, GIMP |
@@ -70,7 +73,7 @@ translation: /curriculum/
 | Skills              |
 |--------------------|
 | Mentoring          |
-| Customer Caring    |
+| Customer Care      |
 | Team Building      |
 
 ### + Languages
@@ -78,7 +81,7 @@ translation: /curriculum/
 | Type               | Language                           |
 |---------------------|------------------------------------|
 | Mother Tongue      | **Italian**                        |
-| Foreign languages  | - **English** (very good working knowledge in IT technical terms, customer caring; good in both written and spoken)<br>- **Spanish** (good spoken, average in writing for customer caring) |
+| Foreign languages  | - **English** (very good working knowledge in IT technical terms and customer care; good in both written and spoken)<br>- **Spanish** (good spoken, average in writing for customer care) |
 
 ### + Certifications
 
