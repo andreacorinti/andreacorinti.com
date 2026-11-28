@@ -3,6 +3,7 @@ title: Bookmarks
 subtitle: A directory with some of my favorite websites
 sommario: A directory with some of Andrea Corinti's favorite websites
 layout: bookmarks
+lang: en-US
 ---
 
 Just a list with a few sites that I like and recommend for various reasons!
