@@ -32,4 +32,4 @@ E tu? Cosa c’entri tu? Ma come… andiamo… ci siamo! È questa la tua occasi
 
 “Giochi troppo!”.
 
-![](/img/libri/giochi-troppo/file1.png)
+![Schermo nero con la scritta in caratteri pixellati «Spegni il computer e vai a dormire!»](/img/libri/giochi-troppo/file1.png)

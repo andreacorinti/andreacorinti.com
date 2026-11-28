@@ -8,7 +8,7 @@ permalink: "/libri/giochi-troppo/sull-autore/"
 translation: "/books/too-much-gaming/about-the-author/"
 ---
 
-![](/img/libri/giochi-troppo/file20.png)
+![Andrea Corinti, con barba e occhiali scuri](/img/libri/giochi-troppo/file20.png)
 
 Andrea Corinti, in arte Xab, è un autoproclamato “Italian Web World Citizen”.
 

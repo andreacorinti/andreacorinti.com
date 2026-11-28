@@ -30,4 +30,4 @@ And you? What does this have to do with you? Oh, come on... here we go... we're 
 
 "You play too much!"
 
-![](/img/libri/too-much-gaming/file1.png)
+![Black screen with the pixelated message “Spegni il computer e vai a dormire!” (“Turn off the computer and go to sleep!”)](/img/libri/too-much-gaming/file1.png)

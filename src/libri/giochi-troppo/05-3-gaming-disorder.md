@@ -208,9 +208,9 @@ questo sistema al limite del gioco d’azzardo spesso rappresenta la principale 
 
 Riallacciandoci al solito discorso tempo, è interessante notare quanto quest’ultimo incida enormemente per alcune tipologie di microtransazioni tipiche dei videogiochi per smartphone:
 
-![](/img/libri/giochi-troppo/file12.png)
+![Vorresti avere 100 monete d'oro? Non c'è problema! Per una moneta d'oro basta uccidere 583 maiali mannari… tanto i combattimenti durano solo 2 minuti, che sarà mai!](/img/libri/giochi-troppo/file12.png)
 
-> ![](/img/libri/giochi-troppo/file13.png)
+> ![Certo, tra un combattimento e l'altro ci sono 30 secondi di pubblicità… Ma se hai fretta, tranquillo! Puoi sempre acquistare subito ben 20 monete d'oro al modico prezzo di 4,99 €!](/img/libri/giochi-troppo/file13.png)
 
 In buona sostanza, *il gioco spinge a pagare per risparmiare tempo* che andrebbe buttato in situazioni tediose.
 
@@ -262,7 +262,7 @@ Come già detto non è questa la sede per analizzare la sostanza liberticida del
 
 Un altro dato del World Economic Forum che balza immediatamente all’occhio è ancora una volta legato al tempo: mediamente, in Cina si gioca 12.39 ore la settimana, parecchio sopra la media globale.
 
-![](/img/libri/giochi-troppo/file14.png)
+![Tabella delle ore settimanali passate a giocare in nove paesi: la media mondiale è 7,11 ore; la più alta è la Germania con 7,98, poi gli Stati Uniti con 7,61; l'Italia è a 6,79 e la Corea del Sud, la più bassa, a 6,69](/img/libri/giochi-troppo/file14.png)
 
 Dati Limelight.com
 
@@ -290,7 +290,7 @@ nel bene o nel male, i cinesi il videogioco lo prendono molto sul serio.
 
 *Nota: poco dopo il completamento di questo capitolo (Novembre 2021) la Cina ha chiuso i server di Fortnite.*
 
-![Immagine](/img/libri/giochi-troppo/file15.jpg)
+![Illustrazione in bianco e nero: una ragazza seduta per terra in una stanza buia, col controller in mano, davanti a scaffali pieni di videogiochi e schermi accesi](/img/libri/giochi-troppo/file15.jpg)
 
 ## 3.3 Il fenomeno Fortnite
 
@@ -490,7 +490,7 @@ In particolare, identifico molto inquietante quel *“gli estranei semplicemente
 
 Ed è facile comprenderne la fascinazione, soprattutto quando solo lo sei.
 
-![Immagine](/img/libri/giochi-troppo/file16.jpg)
+![Illustrazione in bianco e nero di un vecchio soldato con la bandana e la barba grigia](/img/libri/giochi-troppo/file16.jpg)
 
 [^24]: I nati tra il 1966 e il 1979 (Generazione X) e quelli tra il 1980 e il 1996 (Generazione Y) – quest’ultimi noti anche come *millennial.*
 

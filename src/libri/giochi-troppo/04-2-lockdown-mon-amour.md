@@ -58,7 +58,7 @@ Preso nella sua versione più estrema, è un sentimento profondo che, partendo d
 
 Il rendersi conto di come, mentre gli altri vanno avanti, noi siamo rimasti prigionieri di un’immutabile crisalide fatta d’ansie, abbeverati da una conigliera ludica in una sorta di eterna adolescenza fuori tempo massimo.
 
-![](/img/libri/giochi-troppo/file7.png)
+![Meme in due parti. «I miei genitori a 30 anni»: una coppia davanti a una seconda casa con garage. «Io a 30 anni»: una ragazza accanto a un peluche a forma di pecorella, con la scritta «Non mi riprenderò mai economicamente da questo acquisto»](/img/libri/giochi-troppo/file7.png)
 
 In casi come questo, è come se i videogiochi rappresentassero la fuga dal tempo come la Fortezza Bastiani nel *Deserto dei Tartari* di Dino Buzzati:
 
@@ -96,7 +96,7 @@ Bene: i videogiochi, in quanto medium d'intrattenimento più vasto e variopinto 
 
 Non solo: anche quando hanno una conclusione, spesso si portano dietro un vago senso di confortevole rifugio dove tornare, talvolta incentivato dallo sviluppatore stesso con modalità come *new game +*.
 
-![](/img/libri/giochi-troppo/file8.png)
+![Grafico a torta di una giornata lavorativa: lavoro 8 ore, sonno 8 ore, tempo libero 6 ore, viaggio casa-lavoro 2 ore](/img/libri/giochi-troppo/file8.png)
 
 > Ipotetica giornata feriale di un lavoratore in ore.
 
@@ -143,7 +143,7 @@ Mi spiace per Morpheus, ma tutto sommato le argomentazioni di Cypher mi sembrano
 
 E quindi posso comprendere chi tende a trovarsi più a suo agio in un mondo virtuale che in quello reale.
 
-![Immagine](/img/libri/giochi-troppo/file21.jpg)
+![Meme: «È questo che vogliamo?» sopra una griglia della stessa persona sempre alla scrivania davanti al computer, per fare la spesa, la scuola, il lavoro, le riunioni, le notizie, l'arte, il sesso, i film, le bollette, le chat. Sotto, un uomo barbuto risponde «Sì.»](/img/libri/giochi-troppo/file21.jpg)
 
 [^18]: Con il termine *hikikomori* s’identifica un’estrema forma di asocialità e isolamento (vedi Glossario), in Giappone è un vero e proprio problema sociale.
 

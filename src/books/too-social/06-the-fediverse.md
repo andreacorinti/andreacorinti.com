@@ -51,7 +51,7 @@ The situation changes radically.
 
 Sure, the risk of addiction doesn't vanish, but at least it's not being cynically incentivized by companies interested in using us as batteries.
 
-![](/img/libri/too-social/file6.jpg)
+![Morpheus from The Matrix holding up an AA battery](/img/libri/too-social/file6.jpg)
 
 ## But come on, nobody does anything for nothing. I don't believe that somewhere in this whole Fediverse there's not someone raking in money!
 

@@ -208,9 +208,9 @@ this system, which borders on gambling, is often the main source of revenue for 
 
 Coming back to the whole time discussion, it's interesting to note how much this factors into certain kinds of microtransactions typical of mobile games:
 
-![](/img/libri/too-much-gaming/file12.png)
+![Want 100 gold coins? No problem! For one gold coin you just need to kill 583 werepigs… fights only last 2 minutes anyway, what's the big deal!](/img/libri/too-much-gaming/file12.png)
 
-> ![](/img/libri/too-much-gaming/file13.png)
+> ![Sure, there are 30 seconds of ads between fights… But if you're in a hurry, don't worry! You can always buy 20 gold coins right now for just €4.99!](/img/libri/too-much-gaming/file13.png)
 
 Basically, *the game pushes you to pay in order to save time* that would otherwise be spent on tedious tasks.
 
@@ -262,7 +262,7 @@ As already noted, this isn't the place to unpack the freedom-limiting substance 
 
 Another striking figure from the World Economic Forum is, once again, tied to time: on average, people in China play 12.39 hours a week, well above the global average.
 
-![](/img/libri/too-much-gaming/file14.png)
+![Table of weekly hours spent gaming in nine countries: the global average is 7.11 hours; Germany is highest at 7.98, then the United States at 7.61; Italy is at 6.79 and South Korea, the lowest, at 6.69](/img/libri/too-much-gaming/file14.png)
 
 Data from Limelight.com
 
@@ -290,7 +290,7 @@ for better or worse, the Chinese take gaming very seriously.
 
 *Note: shortly after finishing this chapter (November 2021), China shut down Fortnite's local servers.*
 
-![Image](/img/libri/too-much-gaming/file15.jpg)
+![Black-and-white illustration: a girl sitting on the floor of a dark room, controller in hand, facing shelves full of video games and glowing screens](/img/libri/too-much-gaming/file15.jpg)
 
 ## 3.3 The Fortnite Phenomenon
 
@@ -490,7 +490,7 @@ It's an alibi anyone can use to justify toxic behavior, maybe legitimizing it wi
 
 And it's easy to see the appeal, especially when you actually are.
 
-![Image](/img/libri/too-much-gaming/file16.jpg)
+![Black-and-white illustration of an old soldier with a bandana and a grey beard](/img/libri/too-much-gaming/file16.jpg)
 
 [^20]: People born between 1966 and 1979 (Generation X) and those born between 1980 and 1996 (Generation Y) — the latter also known as *millennials.*
 

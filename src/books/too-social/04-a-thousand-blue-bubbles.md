@@ -14,7 +14,7 @@ Do you know what's meant by an *echo chamber*?
 
 In short, yeah, that's about it: [^12]
 
-![](/img/libri/too-social/file4.jpg)
+![Cone diagram of disinformation (Diaz Ruiz and Nilsson, 2022): first seeding, with deception and obfuscation of sources; then echoing inside an echo chamber, through controversy, argumentation and identity work, until the disinformation circulates as an identity-driven culture war](/img/libri/too-social/file4.jpg)
 
 In practice, an echo chamber is a context in which people are exposed to information, and to other people, that tend to think the way they do, which reinforces their beliefs and generates a kind of tribal aggression when, for whatever reason, **they run into someone from another social bubble with different beliefs** (in other words, from another echo chamber).
 

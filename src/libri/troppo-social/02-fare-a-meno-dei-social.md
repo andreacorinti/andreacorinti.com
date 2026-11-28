@@ -108,7 +108,7 @@ Una piattaforma come Facebook, Twitter, Instagram, YouTube o TikTok può tranqui
 
 in buona sostanza, *se il contenuto funziona è roba loro, se crea problemi è roba tua.*
 
-![](/img/libri/troppo-social/file0.jpg)
+![Gigi Proietti in un film, col cappello nero e un gran sorriso](/img/libri/troppo-social/file0.jpg)
 
 > “Posso fà na domanda avvocà? Ma quando dovemo ‘nculà semo sempre ndue e quando me se ‘nculano so’ sempre solo? No pe sapé eh… che me regolo!” - Gigi Proietti
 

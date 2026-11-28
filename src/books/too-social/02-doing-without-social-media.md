@@ -108,7 +108,7 @@ A platform like Facebook, Twitter, Instagram, YouTube, or TikTok can freely deci
 
 basically, *if the content works, it's theirs; if it causes problems, it's yours.*
 
-![](/img/libri/too-social/file0.jpg)
+![Gigi Proietti in a film, wearing a black hat and a big grin](/img/libri/too-social/file0.jpg)
 
 > "Can I ask you something, counselor? When we're the ones doing the screwing, we're always in pairs, but when we're the ones getting screwed, we're always alone! Just asking, you know... so I know how to behave!" - Gigi Proietti
 

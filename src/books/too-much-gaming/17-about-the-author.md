@@ -8,7 +8,7 @@ permalink: "/books/too-much-gaming/about-the-author/"
 translation: "/libri/giochi-troppo/sull-autore/"
 ---
 
-![](/img/libri/too-much-gaming/file20.png)
+![Andrea Corinti, with a beard and dark glasses](/img/libri/too-much-gaming/file20.png)
 
 Andrea Corinti, aka Xab, is a self-proclaimed “Italian Web World Citizen”.
 

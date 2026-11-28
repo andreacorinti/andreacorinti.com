@@ -72,7 +72,7 @@ Prendiamo per esempio questo stralcio della bella intervista di Marco Cappelli a
 
 In buona sostanza, l’assunto erroneo parte dal ritenere i media dedicati a bambini e ragazzi prodotti di scarso valore: si veda ad esempio il classico bias della politica nei confronti di *Topolino*.
 
-![](/img/libri/giochi-troppo/file3.png)
+![Titolo di giornale: «'Topolino' risponde ai politici: Smettetela di usarci come esempio di ignoranza», con la foto di una bambina che legge Topolino](/img/libri/giochi-troppo/file3.png)
 
 La Repubblica, 22 Marzo 2019
 
@@ -116,13 +116,13 @@ Uno degli esempi di questo derby è balzato fuori il 16 novembre 2021, frutto de
 
 Le parole di D’Amore (a suo dire travisate [^9]) hanno generato il proverbiale polverone social con varie reazioni di videogiocatori e testate videoludiche, a loro volta seguite da repliche più o meno scomposte da parte dei fan dell’attore.
 
-![](/img/libri/giochi-troppo/file4.png)
+![Grafico a barre dei ricavi mondiali dei videogiochi dal 1970 al 2022: un primo picco nei primi anni '80, un crollo a metà decennio, poi una crescita quasi continua fino a circa 190 miliardi di dollari nel 2022](/img/libri/giochi-troppo/file4.png)
 
 > Crescita del fatturato dell’industria videoludica nel corso del tempo – ricerca GamingScan.com con dati Pelham Smithers e Bloomberg
 
 Appare chiaro che, fino a quando *la principale industria d’intrattenimento a livello mondiale* [^10] verrà trattata alla stregua di uno yo-yo quando va bene e come un capro espiatorio quando va male, il derby continuerà ciclicamente a riproporsi.
 
-![](/img/libri/giochi-troppo/file5.png)
+![Pagina di economia di un quotidiano, 19 gennaio 2022, col titolo «Microsoft si dà ai videogame. 75 miliardi per Activision»](/img/libri/giochi-troppo/file5.png)
 
 > Il 19 Gennaio 2022 Repubblica titola *“Microsoft si dà ai videogame”*. Parliamo dell’azienda che lanciò Xbox nel 2000, più di vent’anni fa.
 

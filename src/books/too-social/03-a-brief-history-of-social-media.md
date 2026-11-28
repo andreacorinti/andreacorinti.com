@@ -43,7 +43,7 @@ Do you know Tom?
 
 If that's your answer, I'm guessing you don't know / remember **MySpace**!
 
-![](/img/libri/too-social/file1.jpg)
+![Tom Anderson in his famous MySpace profile picture: white T-shirt, turning to smile in front of a whiteboard](/img/libri/too-social/file1.jpg)
 
 Tom Anderson, aka *"MySpace Tom,"* was among the founders of what we might call the first mainstream social network on an international scale, as well as the default first "friend" for anyone who signed up.
 
@@ -199,13 +199,13 @@ Maybe too powerful, if you consider its actual usage.
 
 Time to pull out a very important chart:
 
-![](/img/libri/too-social/file2.png)
+![StatCounter chart of worldwide social media share, March 2009 to January 2024: Facebook 74.4%, Pinterest 7.95%, Twitter 6.7%, StumbleUpon 2.96%, YouTube 2.9%, Instagram 1.54%, Tumblr 1.39%, other 2.17%](/img/libri/too-social/file2.png)
 
 As you can see from this data covering the 2019-2024 period [^10], **Twitter matters more in terms of perception than in terms of actual numbers.**
 
 If we zoom in on a single recent month (October 2023), the picture shows how Meta sets the pace, and compared to the competition, **X / Twitter's user base turns out to be a tiny bubble**. [^11]
 
-![](/img/libri/too-social/file3.png)
+![Chart of active users in millions, October 2023: Facebook 3,030, YouTube 2,491, WhatsApp and Instagram 2,000, WeChat 1,327, TikTok 1,218, Messenger 1,036, Telegram 800… X/Twitter is only twelfth, with 666](/img/libri/too-social/file3.png)
 
 ## Ok, this list also has messaging apps and YouTube in it… can we really call all of that social media?
 

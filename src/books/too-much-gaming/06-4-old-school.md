@@ -82,7 +82,7 @@ This is also why some standards and preconceptions from the recent past deserve 
 
 Specifically, I think there's a kind of original sin that I and my whole generation of gamers are guilty of: the myth of *Longevity*.
 
-![](/img/libri/too-much-gaming/file17.png)
+![Review of Slave Zero in an Italian gaming magazine, March 2000: final score 6 out of 10, longevity 6](/img/libri/too-much-gaming/file17.png)
 
 > A vintage magazine review of an obscure PC game from a well-known computer gaming magazine (March 2000)
 
@@ -98,7 +98,7 @@ I think this mindset is still fairly deep-rooted today, when we think about how 
 
 It's an obvious point, but massive bundles of dozens of games for the price of a handful of euros put an entire back catalog within reach that's far vaster than anything available in the analog past, where even a single used title could cost a pretty penny.
 
-![](/img/libri/too-much-gaming/file18.png)
+![Magazine box titled “A long time ago, in a galaxy far, far away…”: the first two Monkey Island games are back on sale at a budget price](/img/libri/too-much-gaming/file18.png)
 
 > A vintage gaming magazine ad, December 1997
 

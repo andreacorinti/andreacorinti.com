@@ -38,7 +38,7 @@ A tal proposito, consiglio questo bellissimo articolo di From Jason: [Where have
 
 Nell’articolo viene riportato anche questo tweet di *cutestgoth*, divenuto virale durante l’inverno del 2023:
 
-![](/img/libri/troppo-social/file5.jpg)
+![Tweet di @cutestgoth del 22 novembre 2023, 11,5 milioni di visualizzazioni: «it feels like there are no websites anymore. there used to be so many websites you could go on. where did all the websites go»](/img/libri/troppo-social/file5.jpg)
 
 come ben spiega il buon Jason, **il web è diventato sempre più un luogo di consumo passivo**.
 

@@ -51,7 +51,7 @@ La situazione cambia radicalmente.
 
 Certo, il rischio dipendenza non svanisce, ma se non altro evita di essere biecamente incentivato da aziende interessate ad utilizzarci come batterie.
 
-![](/img/libri/troppo-social/file6.jpg)
+![Morpheus di Matrix che mostra una pila stilo](/img/libri/troppo-social/file6.jpg)
 
 ## Però dai, nessuno fa niente per niente. Non ci credo che in tutto questo Fediverso non ci sia qualcuno che macina soldi!
 

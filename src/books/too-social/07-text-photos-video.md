@@ -52,7 +52,7 @@ It's not for nothing that for years now we've seen constant friction between old
 
 It's a dynamic we've also seen at newsstands, but the social media context has taken it to an extreme:
 
-![](/img/libri/too-social/file7.jpg) ![](/img/libri/too-social/file8.jpg)
+![Pew Research Center chart: where U.S. adults prefer to get news, 2020 to 2023. Digital devices from 52 to 58%, television from 35 to 27%, radio from 7 to 6%, print steady at 5%](/img/libri/too-social/file7.jpg) ![Pew Research Center chart: share of U.S. adults who regularly get news on each social media site. Facebook 30%, YouTube 26%, Instagram 16%, TikTok 14%, X 12%, Reddit 8%, Nextdoor and LinkedIn 5%, Snapchat 4%, WhatsApp 3%, Twitch 1%](/img/libri/too-social/file8.jpg)
 
 Source: [Where Americans get their news: New data from Pew Research](https://www.prdaily.com/where-americans-get-their-news-new-data-from-pew-research/)
 

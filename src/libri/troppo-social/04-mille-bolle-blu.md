@@ -14,7 +14,7 @@ Hai presente cosa s’intende con *Camera dell’eco* o *echo chamber*?
 
 In soldoni, è proprio così: [^12]
 
-![](/img/libri/troppo-social/file4.jpg)
+![Schema a cono sulla disinformazione (Diaz Ruiz e Nilsson, 2022): prima la semina, con inganno e offuscamento delle fonti; poi l'eco dentro una camera dell'eco, tra controversie, discussioni e identità, finché la disinformazione circola come guerra culturale](/img/libri/troppo-social/file4.jpg)
 
 In pratica, una camera dell’eco è un contesto in cui le persone sono esposte a informazioni e gente che tende a pensarla come loro, radicandone le convinzioni e generando una sorta di aggressività tribale quando, per qualche motivo, **incontrano un esponente di un’altra bolla sociale con convinzioni diverse** (ovvero, di un’altra camera d’eco).
 

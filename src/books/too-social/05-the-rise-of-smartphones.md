@@ -38,7 +38,7 @@ On this note, I recommend this great article by From Jason: [Where have all the 
 
 The article also references this tweet by *cutestgoth*, which went viral in the winter of 2023:
 
-![](/img/libri/too-social/file5.jpg)
+![Tweet by @cutestgoth, 22 November 2023, 11.5 million views: “it feels like there are no websites anymore. there used to be so many websites you could go on. where did all the websites go”](/img/libri/too-social/file5.jpg)
 
 as Jason explains nicely, **the web has increasingly become a place of passive consumption**.
 

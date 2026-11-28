@@ -58,7 +58,7 @@ Taken to its most extreme form, it's a deep feeling that, starting from ordinary
 
 Realizing how, while everyone else moves forward, we've stayed trapped inside an unchanging cocoon made of anxieties, sedated by a warren of games in a kind of eternal, overtime adolescence.
 
-![](/img/libri/too-much-gaming/file7.png)
+![Two-panel meme. “My parents in their 30s”: a couple in front of a second home with a garage. “Me in my 30s”: a young woman next to a fluffy sheep plush, captioned “I'll never financially recover from this purchase”](/img/libri/too-much-gaming/file7.png)
 
 In cases like this, it's as if video games represented an escape from time itself, not unlike the remote mountain fortress in Dino Buzzati's classic novel *The Tartar Steppe*:
 
@@ -96,7 +96,7 @@ Well: video games, being the broadest and most varied entertainment medium in th
 
 Not only that: even when they do have an ending, they often carry a vague sense of being a comfortable refuge you can always return to, sometimes actively encouraged by the developer itself through features like *new game +*.
 
-![](/img/libri/too-much-gaming/file8.png)
+![Pie chart of a working day: work 8 hours, sleep 8 hours, free time 6 hours, commute 2 hours](/img/libri/too-much-gaming/file8.png)
 
 > A hypothetical workday for someone with a job, broken down by hours.
 
@@ -143,7 +143,7 @@ Sorry, Morpheus, but Cypher's argument strikes me as fairly convincing, and I co
 
 And so I can understand people who tend to feel more at home in a virtual world than in the real one.
 
-![Image](/img/libri/too-much-gaming/file21.jpg)
+![Meme: “Is this what we want?” above a grid of the same person always at a desk in front of a computer, for shopping, school, work, meetings, news, art, sex, movies, bills and chat. Below, a bearded man answers “Yes.”](/img/libri/too-much-gaming/file21.jpg)
 
 [^14]: The term *hikikomori* identifies an extreme form of asociality and isolation (see Glossary); in Japan, it's a genuine social issue.
 

@@ -72,7 +72,7 @@ Take, for instance, this excerpt from a lovely interview with a historian discus
 
 Basically, the flawed assumption starts from treating media aimed at children and teenagers as inherently low-value products: think of the classic bias politicians have shown toward beloved children's comic characters over the decades.
 
-![](/img/libri/too-much-gaming/file3.png)
+![Newspaper headline: “'Topolino' answers the politicians: Stop using us as an example of ignorance”, with a photo of a little girl reading Topolino, the Italian Mickey Mouse weekly](/img/libri/too-much-gaming/file3.png)
 
 National newspaper headline, March 2019
 
@@ -114,13 +114,13 @@ One example of this back-and-forth surfaced when a well-known actor, in an inter
 
 The actor's comments (which he later claimed were taken out of context[^5]) sparked the usual social media firestorm, with gamers and gaming outlets reacting, followed by more or less measured responses from the actor's own fans.
 
-![](/img/libri/too-much-gaming/file4.png)
+![Bar chart of global video game revenue from 1970 to 2022: an early peak in the early '80s, a crash in the middle of the decade, then almost constant growth up to about 190 billion dollars in 2022](/img/libri/too-much-gaming/file4.png)
 
 > Growth of the video game industry's revenue over time — research by GamingScan.com, using data from Pelham Smithers and Bloomberg
 
 It seems clear that, as long as *the world's leading entertainment industry*[^6] keeps getting treated like a yo-yo when things go well and a scapegoat when they don't, this same back-and-forth will just keep repeating itself.
 
-![](/img/libri/too-much-gaming/file5.png)
+![Business page of an Italian newspaper, 19 January 2022, headlined “Microsoft gets into video games: 75 billion for Activision”](/img/libri/too-much-gaming/file5.png)
 
 > A major national newspaper ran the headline *"Microsoft is getting into video games"* in early 2022 — referring to the company that launched the Xbox back in 2000, more than twenty years earlier.
 

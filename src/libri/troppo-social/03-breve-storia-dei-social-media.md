@@ -43,7 +43,7 @@ Conosci Tom?
 
 Se hai risposto così, mi sa che non conosci / ricordi **MySpace**!
 
-![](/img/libri/troppo-social/file1.jpg)
+![Tom Anderson nella sua celebre foto profilo di MySpace: maglietta bianca, si gira sorridendo davanti a una lavagna](/img/libri/troppo-social/file1.jpg)
 
 Tom Anderson, aka *“MySpace Tom”*, fu tra i fondatori di quello che forse potremmo definire il primo social network mainstream a livello internazionale, nonché primo “amico” di default per chiunque si fosse iscritto.
 
@@ -201,13 +201,13 @@ Forse troppo potente, se si considera il suo effettivo utilizzo.
 
 Urge tirare fuori un grafico molto importante:
 
-![](/img/libri/troppo-social/file2.png)
+![Grafico StatCounter delle quote dei social nel mondo, da marzo 2009 a gennaio 2024: Facebook 74,4%, Pinterest 7,95%, Twitter 6,7%, StumbleUpon 2,96%, YouTube 2,9%, Instagram 1,54%, Tumblr 1,39%, altri 2,17%](/img/libri/troppo-social/file2.png)
 
 Come puoi vedere da questi dati basati sull’arco di tempo 2019-2024 [^10], **Twitter è più rilevante a livello di percezione che in termini numerici.**
 
 Se ci concentriamo su un unico mese recente (Ottobre 2023) la situazione mostra come Meta detti la linea e, confrontata con la concorrenza, **l’utenza di X / Twitter risulti una minuscola bolla**. [^11]
 
-![](/img/libri/troppo-social/file3.png)
+![Grafico degli utenti attivi in milioni, ottobre 2023: Facebook 3.030, YouTube 2.491, WhatsApp e Instagram 2.000, WeChat 1.327, TikTok 1.218, Messenger 1.036, Telegram 800… X/Twitter è solo dodicesimo, con 666](/img/libri/troppo-social/file3.png)
 
 ## Ok qui in mezzo ci sono anche software di messaggistica, YouTube…possiamo davvero parlare di Social Media?
 

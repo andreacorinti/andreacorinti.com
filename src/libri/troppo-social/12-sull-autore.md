@@ -8,7 +8,7 @@ permalink: "/libri/troppo-social/sull-autore/"
 translation: "/books/too-social/about-the-author/"
 ---
 
-![](/img/libri/troppo-social/file9.jpg)
+![Andrea Corinti, con occhiali e pizzetto](/img/libri/troppo-social/file9.jpg)
 
 Andrea Corinti, in arte Xab, è un autoproclamato “Italian Web World Citizen”.
 

@@ -82,7 +82,7 @@ Anche per questo, occorrerebbe rivedere alcuni standard e preconcetti propri del
 
 Nella fattispecie, credo esista una sorta di peccato originale di cui io e la mia generazione di videogiocatori ci siamo macchiati: il mito della *Longevità*.
 
-![](/img/libri/giochi-troppo/file17.png)
+![Recensione di Slave Zero su una rivista di videogiochi del marzo 2000: voto finale 6, longevità 6](/img/libri/giochi-troppo/file17.png)
 
 > Recensione di Slave Zero su Giochi per il mio computer (Marzo 2000)
 
@@ -98,7 +98,7 @@ Credo che questa forma mentis sia abbastanza radicata pure oggi, ragionando su q
 
 È un’ovvietà, ma i mega bundle composti da dozzine di giochi al prezzo di una manciata di euro mettono di fronte ad una ludoteca estremamente più vasta di quella del passato analogico, dove anche un singolo titolo usato poteva costare piuttosto caro.
 
-![](/img/libri/giochi-troppo/file18.png)
+![Riquadro di una rivista intitolato «Tanto tempo fa, in una galassia lontana lontana…»: i primi due Monkey Island sono di nuovo in vendita a prezzo economico](/img/libri/giochi-troppo/file18.png)
 
 > The Games Machine, Dicembre 1997
 

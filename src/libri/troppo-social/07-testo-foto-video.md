@@ -52,7 +52,7 @@ Non per niente da anni abbiamo visto costanti dissapori tra le redazioni dei vec
 
 È una dinamica che abbiamo visto anche nelle edicole, ma il contesto social ha esasperato tutto:
 
-![](/img/libri/troppo-social/file7.jpg) ![](/img/libri/troppo-social/file8.jpg)
+![Grafico del Pew Research Center: dove preferiscono informarsi gli adulti statunitensi, dal 2020 al 2023. Dispositivi digitali dal 52 al 58%, televisione dal 35 al 27%, radio dal 7 al 6%, giornali di carta fermi al 5%](/img/libri/troppo-social/file7.jpg) ![Grafico del Pew Research Center: quota di adulti statunitensi che si informano regolarmente su ogni social. Facebook 30%, YouTube 26%, Instagram 16%, TikTok 14%, X 12%, Reddit 8%, Nextdoor e LinkedIn 5%, Snapchat 4%, WhatsApp 3%, Twitch 1%](/img/libri/troppo-social/file8.jpg)
 
 Fonte: [Where Americans get their news: New data from Pew Research](https://www.prdaily.com/where-americans-get-their-news-new-data-from-pew-research/)
 
