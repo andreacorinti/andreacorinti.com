@@ -78,19 +78,39 @@ footer {
   }
 
 
-  .site-footer__donate {
+  // Bottone Liberapay: stessi colori del bottone ufficiale (giallo
+  // #f6c915, logo e testo #1a171b), ma con testo vero al posto dell'immagine.
+  // a.site-footer__donate per battere la regola dei link del footer qui sotto.
+  a.site-footer__donate {
     display: inline-flex;
-    opacity: 0.9;
-    line-height: 0;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.35rem 0.7rem;
+    border-radius: 4px;
+    background-color: #f6c915;
+    color: #1a171b;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    line-height: 1.2;
+    text-decoration: none;
 
-    &:hover,
+    &:hover {
+      background-color: #fdeb37;
+      color: #1a171b;
+    }
+
     &:focus-visible {
-      opacity: 1;
+      outline: 2px solid #fdeb37;
+      outline-offset: 3px;
+      color: #1a171b;
     }
+  }
 
-    img {
-      display: block;
-    }
+  .site-footer__donate-logo {
+    width: 1rem;
+    height: 1rem;
+    flex-shrink: 0;
   }
 
   // Il footer resta sempre su sfondo nero (.tdbc-background--secondary),
@@ -99,11 +119,11 @@ footer {
   // link al nome del sito, annidato dentro un <p>, ricadeva sulla regola
   // globale a:not(.tdbc-button) (var(--tdbc-text)), quasi nero in tema
   // chiaro e quindi invisibile sul nero del footer.
-  a:not(.tdbc-button) {
+  a:not(.tdbc-button):not(.site-footer__donate) {
     color: #eceef7;
   }
 
-  a:not(.tdbc-button):hover {
+  a:not(.tdbc-button):not(.site-footer__donate):hover {
     color: #fdeb37;
   }
 
