@@ -4,4 +4,9 @@ layout: base.njk
 
 {% include 'sitenav.njk' %}
 
-{{ content | safe }}
+{#- Archivi (blog, categorie, progetti): un h1 col titolo della pagina,
+    nascosto alla vista (la pagina a vista parte dalla barra delle categorie)
+    ma presente per lettori di schermo e struttura dei titoli. Va dentro <main>,
+    così lo skip link ci arriva. -#}
+{%- set mainTag = '<main id="main-content" class="tdbc-container">' %}
+{{ content | replace(mainTag, mainTag + '<h1 class="tdbc-visually-hidden">' + title + '</h1>') | safe }}

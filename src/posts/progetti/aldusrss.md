@@ -1,5 +1,7 @@
 ---
 title: "AldusRSS"
+# <title> diverso dal post omonimo /posts/aldusrss/ (WCAG 2.4.2)
+seoTitle: "AldusRSS, lettore RSS per Android (progetto)"
 subtitle: "Il tuo giornale, composto da te"
 permalink: "projects/aldusrss/"
 sommario: "Un lettore RSS per Android che impagina i feed scelti da te come un vero giornale, senza feed precotti, senza ciarpame algoritmico e senza tracciamenti."

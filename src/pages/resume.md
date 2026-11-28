@@ -8,7 +8,7 @@ immagine: /img/cv/avatar.jpg
 
 ### + Contacts and Personal Info
 
-|                     |                                    |
+| <span class="tdbc-visually-hidden">Item</span> | <span class="tdbc-visually-hidden">Details</span> |
 |---------------------|------------------------------------|
 | <span class="emoji">🏠</span> Address (Italian) | Via Roscio 28<br>Albavilla (CO)<br>22031 |
 | <span class="emoji">✉</span> Mail              | corinti@gmx.com                    |

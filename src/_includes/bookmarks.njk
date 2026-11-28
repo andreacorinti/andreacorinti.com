@@ -7,5 +7,6 @@ templateEngineOverride: md, njk
 {% include 'sitenav.njk' %}
 
 <main id="main-content" class="tdbc-container">
+<h1 class="tdbc-visually-hidden">{{ title }}</h1>
 {{ content | safe }}
 </main>

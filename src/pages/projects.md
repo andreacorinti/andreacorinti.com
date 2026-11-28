@@ -1,5 +1,7 @@
 ---
 layout: archivio
+# titolo per <title> e per l'h1 nascosto alla vista (archivio.njk)
+title: Progetti
 lang: it-IT
 ---
 <main id="main-content" class="tdbc-container">
