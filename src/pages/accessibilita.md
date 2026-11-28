@@ -43,9 +43,7 @@ Durante la verifica ho corretto, tra le altre cose:
 
 ## Problemi noti
 
-Quelli che ho trovato li ho sistemati, ma il blog ha più di dieci anni di post: le pagine le ho controllate tutte con gli strumenti automatici, a mano (con la tastiera e con Orca) invece solo un campione, quindi qualcosa nei post più vecchi può ancora essermi scappato, ed è per questo che dico «parzialmente» finché non li avrò passati tutti
-
-(e se ne trovate uno, scrivetemi, vedi sotto!)
+Quelli che ho trovato li ho sistemati, ma il blog ha più di dieci anni di post: le pagine le ho controllate tutte con gli strumenti automatici, a mano (con la tastiera e con Orca) invece solo un campione. Qualcosa nei post più vecchi può ancora essermi scappato, ed è per questo che dico «parzialmente» finché non li avrò passati tutti (e se ne trovate uno, scrivetemi, vedi sotto!).
 
 ## Contenuti di terzi
 

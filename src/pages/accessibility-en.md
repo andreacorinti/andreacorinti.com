@@ -43,9 +43,7 @@ During the check I fixed, among other things:
 
 ## Known issues
 
-The ones I found are fixed, but the blog has more than ten years of posts: I checked every page with the automated tools, but only a sample by hand (with the keyboard and with Orca), so something in the oldest posts might still have slipped through, and that's why I say "partially" until I've gone through all of them
-
-(and if you find one, write me, see below!)
+The ones I found are fixed, but the blog has more than ten years of posts: I checked every page with the automated tools, but only a sample by hand (with the keyboard and with Orca). Something in the oldest posts might still have slipped through, and that's why I say "partially" until I've gone through all of them (and if you find one, write me, see below!).
 
 ## Third-party content
 
