@@ -16,7 +16,7 @@ L'obiettivo è rispettare le **WCAG 2.2 al livello AA**, cioè le linee guida de
 
 ## Stato
 
-Il sito è **conforme** alle WCAG 2.2 livello AA, con le eccezioni dei contenuti di terzi elencati più sotto, che non posso controllare io.
+Il sito è **parzialmente conforme** alle WCAG 2.2 livello AA: i requisiti li rispetta quasi tutti, ma non me la sento di garantirlo per ogni singola pagina (vedi i problemi noti qui sotto), e poi ci sono i contenuti di terzi, che non posso controllare io.
 
 ## Come l'ho verificato
 
@@ -43,9 +43,9 @@ Durante la verifica ho corretto, tra le altre cose:
 
 ## Problemi noti
 
-Al momento non ne conosco nel contenuto scritto da me (e se ne trovate uno, scrivetemi, vedi sotto!)
+Quelli che ho trovato li ho sistemati, ma il blog ha più di dieci anni di post: le pagine le ho controllate tutte con gli strumenti automatici, a mano (con la tastiera e con Orca) invece solo un campione, quindi qualcosa nei post più vecchi può ancora essermi scappato, ed è per questo che dico «parzialmente» finché non li avrò passati tutti
 
-Il blog però ha più di dieci anni di post: le pagine le ho controllate tutte con gli strumenti automatici, ma a mano, con la tastiera e con Orca, solo un campione. Qualcosa di piccolo, nei post più vecchi, può ancora essermi scappato.
+(e se ne trovate uno, scrivetemi, vedi sotto!)
 
 ## Contenuti di terzi
 

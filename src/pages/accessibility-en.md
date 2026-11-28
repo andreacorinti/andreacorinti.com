@@ -16,7 +16,7 @@ The target is **WCAG 2.2 level AA**, the W3C guidelines that are basically the r
 
 ## Status
 
-The site is **compliant** with WCAG 2.2 level AA, except for the third-party content listed below, which is out of my control.
+The site is **partially compliant** with WCAG 2.2 level AA: it meets almost all the requirements, but I don't feel like guaranteeing it for every single page (see the known issues below), and then there's third-party content, which is out of my control.
 
 ## How I checked it
 
@@ -43,9 +43,9 @@ During the check I fixed, among other things:
 
 ## Known issues
 
-Right now I don't know of any in the content written by me (and if you find one, write me, see below!)
+The ones I found are fixed, but the blog has more than ten years of posts: I checked every page with the automated tools, but only a sample by hand (with the keyboard and with Orca), so something in the oldest posts might still have slipped through, and that's why I say "partially" until I've gone through all of them
 
-The blog has more than ten years of posts though: I checked every page with the automated tools, but only a sample by hand, with the keyboard and with Orca. Something small in the oldest posts might still have slipped through.
+(and if you find one, write me, see below!)
 
 ## Third-party content
 
