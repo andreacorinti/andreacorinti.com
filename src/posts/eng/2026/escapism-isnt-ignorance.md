@@ -7,7 +7,7 @@ sommario: "An old rant of mine about content warnings on Mastodon, remixed for B
 immagine: /img/archivio/internet/wanderer-sea-of-fog.jpg
 date: 2026-11-30
 lang: en-US
-bluesky: ""
+bluesky: "https://bsky.app/profile/andreacorinti.com/post/3n3jx2om2322b"
 fediverse: ""
 ---
 
