@@ -62,7 +62,7 @@ Qui [**il mio listone di siti belli**](/bookmarks/) (in perpetuo aggiornamento)
    farebbe chiudere a markdown il blocco HTML e incartare i badge in un <p>. #}
 <div class="home-badges">{% include 'ils-badge.njk' %}
 <a href="https://blogroll.it/" class="home-badges__badge"><img class="home-badges__dark" src="https://blogroll.it/banner-dark.gif" alt="Questo sito è su blogroll.it" width="88" height="31" loading="lazy"><img class="home-badges__light" src="https://blogroll.it/banner.gif" alt="Questo sito è su blogroll.it" width="88" height="31" loading="lazy"></a>
-<a href="https://pxlarea.com/#X9Y1" class="home-badges__badge"><img src="/img/badges/pixel-area.svg" alt="Pixel Area: la mia casella sulla mappa dei blog personali" width="88" height="31" loading="lazy"></a>
+<a href="https://pxlarea.com/x9y1" class="home-badges__badge"><img src="/img/badges/pixel-area.svg" alt="Pixel Area: la mia casella sulla mappa dei blog personali" width="88" height="31" loading="lazy"></a>
 <a href="https://app.netlify.com/sites/andreacorinti/deploys" class="home-badges__badge"><img src="https://api.netlify.com/api/v1/badges/2ce83520-1a8d-4e99-b17c-84de26b48a13/deploy-status" alt="Netlify Status" width="118" height="20" loading="lazy"></a>
 </div>
 
