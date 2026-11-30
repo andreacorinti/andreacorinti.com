@@ -38,7 +38,7 @@
     "dotenv": "^17.4.2",
     "emoji-regex": "^10.6.0",
     "eslint": "^10.9.1",
-    "glob": "^13.0.6",
+    "glob": "^15.0.0",
     "luxon": "^3.7.2",
     "markdown-it": "^15.0.1",
     "markdown-it-anchor": "^9.2.1",
