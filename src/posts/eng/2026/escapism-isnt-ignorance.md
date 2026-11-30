@@ -4,8 +4,8 @@ tags: ["internet"]
 title: "Escapism Isn't Ignorance (and No Social Network Is Pure)"
 subtitle: "Bluesky, Mastodon, online outrage and following the money"
 sommario: "An old rant of mine about content warnings on Mastodon, remixed for Bluesky, plus some doubts about who pays for the fediverse and how decentralised it really is."
-immagine: /img/archivio/internet/cw-cover.jpg
-date: 2026-11-26
+immagine: /img/archivio/internet/wanderer-sea-of-fog.jpg
+date: 2026-11-30
 lang: en-US
 bluesky: ""
 fediverse: ""
@@ -19,6 +19,8 @@ So here's the remix, for an international audience this time, plus a part I neve
 
 ## Escapism isn't ignorance
 
+<figure class="post-figure"><img src="/img/archivio/internet/childrens-games-bruegel.jpg" alt="Pieter Bruegel the Elder's Children's Games: a town square crowded with hundreds of children playing dozens of different games"><figcaption><em>Children's Games</em>, Pieter Bruegel the Elder, 1560 (Kunsthistorisches Museum, Vienna). Public domain, <a href="https://commons.wikimedia.org/wiki/File:Children%27s_Games_(Bruegel).jpg">via Wikimedia Commons</a>.</figcaption></figure>
+
 Something that, for years, a lot of people just don't seem to get:
 
 **wanting to talk about video games, comics or music doesn't mean we spend 24 hours a day ignoring the world we live in.**
@@ -29,11 +31,19 @@ The point is that **nobody walks into a comic shop or an arcade expecting a poli
 
 Johan Huizinga wrote a whole book about it, _Homo Ludens_, in 1938 (not exactly a chill year in Europe, eh?): play isn't a distraction from culture, it's one of the things culture is made of. If people read Huizinga half as much as they read the news, maybe they'd have a vague idea of how important the _ludic_ is for human beings, for heaven's sake.
 
+And Tolkien, in his essay _On Fairy-Stories_, said it even better, complaining that critics confuse the _Escape of the Prisoner_ with the _Flight of the Deserter_:
+
+> Why should a man be scorned if, finding himself in prison, he tries to get out and go home? Or if, when he cannot do so, he thinks and talks about other topics than jailers and prison-walls?[^tolkien]
+
+[^tolkien]: J.R.R. Tolkien, "On Fairy-Stories", in _Tree and Leaf_ (1964).
+
 Recreation matters even when things are bad.
 
 Actually, _especially_ when things are bad.
 
 ## Human RSS feeds
+
+<figure class="post-figure"><img src="/img/archivio/internet/newsboys-hine-1909.jpg" alt="Black and white photo: six young newsboys with bundles of newspapers under their arms, standing at night outside a railway depot"><figcaption>The original human RSS feeds: newsboys at the depot in Hartford, Connecticut, 1909. Photo by Lewis Hine for the National Child Labor Committee, public domain, <a href="https://commons.wikimedia.org/wiki/File:8-30_P.M._Group_of_newsboys_selling_at_the_depot,_Hartford,_Conn._Smallest_boy_11_years_old._LOC_cph.3b00617.jpg">via Wikimedia Commons</a>.</figcaption></figure>
 
 We can't know how people live their day offline: how much they already argued, for work or for passion, about the same topics that get thrown in their face the moment they open an app to rest a bit.
 
@@ -44,6 +54,8 @@ The same people who then tell you you're "burying your head in the sand" (sigh).
 Not everybody, of course! But you know the type.
 
 ## Online outrage doesn't change much
+
+<figure class="post-figure"><img src="/img/archivio/internet/liquid-democracy.svg" alt="Diagram of liquid democracy: four citizens; two delegate their vote to a delegate, who passes it on to a delegate of delegates together with a third citizen's vote, while the fourth citizen votes directly" width="900" height="360"><figcaption>How liquid democracy works, more or less: you vote yourself, or you delegate, and your delegate can delegate again.</figcaption></figure>
 
 This is a fixation of mine and I always bring up the same article: [Political Hobbyists Are Ruining Politics](https://www.theatlantic.com/ideas/archive/2020/01/political-hobbyists-are-ruining-politics/605212/), by Eitan Hersh in _The Atlantic_ (January 2020). His point: lots of people consume politics like a hobby, well informed, very loud, very angry. A bit like being a sports fan: you know every stat, you yell at the TV, but you're not on the pitch.
 
@@ -62,6 +74,8 @@ Well, **I was wrong.** All the way.
 Today I think a small local party branch, the kind with plastic chairs and terrible coffee, can do much more (for better or worse) than tons of digital sophistry that in the end has to play by the rules of today's techno-feudalism. And whoever goes down that road must also be ready to sit and talk with people who voted for the far right, even when they'd rather punch them. It's a job for martyrs, and I really admire whoever does it, especially in some small provincial town, and not on Instagram.
 
 ## Occupying every space
+
+<figure class="post-figure"><img src="/img/archivio/internet/ivy-facade.jpg" alt="A house facade completely covered in ivy, with only the windows and a white door left uncovered"><figcaption>Ivy: very good at covering everything. Photo by Seth Doyle (Savannah, 2017), CC0, <a href="https://commons.wikimedia.org/wiki/File:Ivy-covered_fa%C3%A7ade_(Unsplash).jpg">via Wikimedia Commons</a>.</figcaption></figure>
 
 Everywhere you can talk about _everything_, and so you end up talking about the same four things, the trending topic of the day eating everything else.
 
@@ -83,6 +97,8 @@ On Bluesky nobody hides a post about politics behind a little "show more" button
 Preaching to the choir, again. Different network, same sermon!
 
 ## Follow the money
+
+<figure class="post-figure"><img src="/img/archivio/internet/moneylender-massys.jpg" alt="Quentin Massys' The Moneylender and his Wife: a man weighing coins at a table while his wife, holding a prayer book, watches the money"><figcaption><em>The Moneylender and his Wife</em>, Quentin Massys, 1514 (Louvre, Paris). Public domain, <a href="https://commons.wikimedia.org/wiki/File:Massysm_Quentin_%E2%80%94_The_Moneylender_and_his_Wife_%E2%80%94_1514.jpg">via Wikimedia Commons</a>.</figcaption></figure>
 
 Now the new part, and let me be clear first: I don't want to sound like a conspiracy guy, and even less like a fan of privatising everything.
 
@@ -106,6 +122,8 @@ And Bluesky? Bluesky is a company with investors, a piece of techno-feudalism li
 
 ## Decentralised, but not too much
 
+<figure class="post-figure"><img src="/img/archivio/internet/networks-baran.svg" alt="Three network diagrams side by side: a centralised one where every node connects to a single hub, a decentralised one with a few connected hubs, and a distributed mesh where every node links to its neighbours" width="900" height="330"><figcaption>Centralised, decentralised, distributed: redrawn after Paul Baran's classic 1964 diagram.</figcaption></figure>
+
 Then there's the decentralisation thing.
 
 In 2023, when Meta's Threads was still a rumour called "Project 92", a bunch of fediverse admins signed the [Anti-Meta Fedi Pact](https://fedipact.online/), promising to block any Meta instance before it even showed up. Mastodon's official line was different: in [July 2023](https://blog.joinmastodon.org/2023/07/what-to-know-about-threads/) they called Threads adopting ActivityPub "a clear victory for our cause" and left the choice to each server. Threads started actually federating in [March 2024](https://engineering.fb.com/2024/03/21/networking-traffic/threads-has-entered-the-fediverse/), and mastodon.social, the biggest server of all, never blocked it: today threads.net doesn't appear in its [public list of moderated servers](https://mastodon.social/about).
@@ -114,12 +132,18 @@ Which brings me back to a line from my old post:
 
 as soon as the numbers go up, you enter the same league where Bezos, Musk and Zuckerberg play. Maybe fighting to avoid relegation and not for the Champions League, but still.
 
+<figure class="post-figure"><img src="/img/archivio/internet/mastodons-knight-1897.jpg" alt="Painting of a herd of American mastodons in a grassy landscape, a large male with long curved tusks in the foreground"><figcaption>The mastodon in the room. <em>American Mastodons</em>, Charles R. Knight, 1897, public domain, <a href="https://commons.wikimedia.org/wiki/File:Knight_Mastodon.jpg">via Wikimedia Commons</a>.</figcaption></figure>
+
 And it's hard to ignore how much weight **Mastodon** has on the whole ActivityPub world, both as software and as mastodon.social, with all due respect to whoever preaches decentralisation: according to [FediDB](https://fedidb.com/software), about two thirds of the fediverse's monthly active users (654K out of 980K) are on Mastodon servers.
 
 ## No saints here
+
+<figure class="post-figure"><img src="/img/archivio/internet/ship-of-fools-bosch.jpg" alt="Hieronymus Bosch's Ship of Fools: a monk, a nun and other passengers feasting and singing in a small boat, with a tree as its mast"><figcaption><em>The Ship of Fools</em>, Hieronymus Bosch, around 1500 (Louvre, Paris). Public domain, <a href="https://commons.wikimedia.org/wiki/File:La_Nef_des_fous_-_J%C3%A9r%C3%B4me_Bosch_-_Mus%C3%A9e_du_Louvre_Peintures_RF_2218.jpg">via Wikimedia Commons</a>.</figcaption></figure>
 
 I don't want to be a defeatist, but one thing is sure: **looking for purity is pure utopia.**
 
 We have to deal with reality, with our own hypocrisies and contradictions, possibly without hiding them, and behave like aware and decent people without pretending to be saints.
 
 Me included, posting this on a network owned by investors, about a network kept alive by a handful of big donors and public money, from a blog that collects comments from both.
+
+_Cover: [Wanderer above the Sea of Fog](https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg), Caspar David Friedrich, 1818 (Hamburger Kunsthalle), public domain._

@@ -176,7 +176,10 @@ time {
   margin: 0 0 1.5rem;
   text-align: center;
 
+  // i quadri verticali (es. Bosch) non devono occupare due schermate
   img {
+    width: auto;
+    max-height: 80vh;
     margin-right: auto;
     margin-left: auto;
   }
