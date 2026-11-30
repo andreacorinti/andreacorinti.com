@@ -24,3 +24,13 @@ Tutto parte dal progetto solista di Ilias Kakanis, che qui suona chitarre, canta
 Dei loro lavori forse ho apprezzato di più [_Pain and other pleasures_](https://onceuponawinter.bandcamp.com/album/pain-and-other-pleasures) del 2019, ma c'è sempre tanto di interessante e originale.
 
 [Lo trovate su Bandcamp](https://onceuponawinter.bandcamp.com/album/one-last-walk).
+
+### Thrakian - The Way
+
+![Thrakian - The Way](https://f4.bcbits.com/img/a2656440805_10.jpg)
+
+Extra-mese anche questo, ma vabbè: sono gli ultimi scampoli della rubrichella (per l'anno prossimo credo che passerò a post singoli per i dischi che mi colpiscono di più), quindi tanto vale chiudere in bellezza, e grazie a [Efi](https://bsky.app/profile/effimera.bsky.social) per la segnalazione!
+
+Sludge / post-metal da Cardiff, ma con le radici sulle sponde bulgare del Mar Nero: è il loro debutto, quattro tracce lunghe per poco più di mezz'ora in cui l'immaginario mitologico si impasta con fatiche molto più personali e presenti, tra riff pesantissimi e aperture melodiche (con _Ancient Glory_ che da sola supera i dodici minuti).
+
+[Lo trovate su Bandcamp](https://thrakian.bandcamp.com/album/the-way-4).
