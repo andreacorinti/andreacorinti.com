@@ -3,6 +3,7 @@ book: "too-social"
 order: 2
 title: "Doing Without Social Media"
 sommario: "Let's think of social media in terms of a vice:"
+seoDescription: "Can you do without social media? News, FOMO, work and friends: the usual objections answered one by one, plus the Fediverse as an alternative. From Too Social."
 lang: "en-US"
 permalink: "/books/too-social/doing-without-social-media/"
 translation: "/libri/troppo-social/fare-a-meno-dei-social/"

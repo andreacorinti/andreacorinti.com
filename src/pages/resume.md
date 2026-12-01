@@ -1,5 +1,6 @@
 ---
 title: "Andrea Corinti"
+seoDescription: "Resume of Andrea Corinti: freelance e-learning content and support consultant, online course and platform coordination, customer care and web development."
 seoTitle: "Resume"
 description: "E-Learning Content & Support Consultant"
 layout: resume

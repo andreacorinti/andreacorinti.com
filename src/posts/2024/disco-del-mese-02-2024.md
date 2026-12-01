@@ -3,6 +3,7 @@ layout: postita
 title: "Disco del Mese - Febbraio 2024"
 subtitle: "Borknagar - Fall"
 sommario: "Vichinghi uniti!"
+seoDescription: "Disco del Mese di febbraio 2024: Fall dei Borknagar, black/viking metal norvegese e progressivo, più le menzioni di merito, dal doom dei Ponte del Diavolo in giù."
 immagine: /img/archivio/musica/disco-del-mese-02-2024-cover.jpg
 tags: ["musica"]
 date: 2024-02-29

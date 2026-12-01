@@ -3,6 +3,7 @@ layout: postita
 title: "Disco del Mese - Luglio 2024"
 subtitle: "Ulver - Hollywood Babylon"
 sommario: "Kristoffer Rygg colpisce ancora"
+seoDescription: "Disco del Mese di luglio 2024: Hollywood Babylon degli Ulver, EP di synth pop che vale quanto un album, in un mese di caldo, pochi ascolti nuovi e tanti classici."
 immagine: /img/archivio/musica/disco-del-mese-07-2024-cover.jpg
 tags: ["musica"]
 date: 2024-07-26

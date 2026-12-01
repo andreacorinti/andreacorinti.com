@@ -1,5 +1,6 @@
 ---
 title: Bookmarks
+seoDescription: "A directory of Andrea Corinti's favorite websites, in Italian and English: personal blogs, retrogaming and adventure game communities, web dev resources and more."
 subtitle: A directory with some of my favorite websites
 sommario: A directory with some of Andrea Corinti's favorite websites
 layout: bookmarks

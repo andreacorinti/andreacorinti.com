@@ -3,6 +3,7 @@ layout: postita
 title: "Sanremo 2023"
 subtitle: "Un po' di fregnacce nazionalpopolari"
 sommario: "Amadeus Amadeus, oh oh Amadeus?"
+seoDescription: "Sanremo 2023, un po' di fregnacce nazionalpopolari: commenti a caldo sui cantanti in gara, da Anna Oxa a Marco Mengoni, Mr. Rain, Ariete, Ultimo e tutti gli altri."
 immagine:  /img/archivio/musica/sanremo-2023-cover.jpg
 tags: ["musica"]
 date: 2023-02-09

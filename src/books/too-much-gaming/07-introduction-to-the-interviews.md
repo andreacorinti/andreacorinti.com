@@ -3,6 +3,7 @@ book: "too-much-gaming"
 order: 7
 title: "Introduction to the Interviews"
 sommario: "The second part of this book is dedicated to three conversations about video games with the following people:"
+seoDescription: "Too Much Gaming!, part two: three conversations about video games with Fausto, programmer and philosopher, Annalisa, musician and teacher, and Manuela, psychologist."
 lang: "en-US"
 permalink: "/books/too-much-gaming/introduction-to-the-interviews/"
 translation: "/libri/giochi-troppo/introduzione-alle-interviste/"

@@ -3,6 +3,7 @@ book: "too-much-gaming"
 order: 17
 title: "About the Author"
 sommario: "Andrea Corinti, aka Xab, is a self-proclaimed “Italian Web World Citizen”."
+seoDescription: "About Andrea Corinti (Xab), author of Too Much Gaming!: Italian web world citizen, freelance e-learning consultant, blogger and lifelong video game enthusiast."
 lang: "en-US"
 permalink: "/books/too-much-gaming/about-the-author/"
 translation: "/libri/giochi-troppo/sull-autore/"

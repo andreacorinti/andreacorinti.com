@@ -3,6 +3,7 @@ layout: postita
 title: "Distant Worlds - Milano"
 subtitle: Resoconto del primo concerto in Italia
 sommario: Anticipo da subito che questo resoconto è una faccenda parecchio personale...
+seoDescription: "Distant Worlds a Milano: resoconto molto personale del concerto con le musiche di Final Fantasy di Nobuo Uematsu, dai soundfont del SNES all'orchestra."
 immagine: /img/archivio/musica/distant-worlds-milano-cover.jpg
 tags: ["musica"]
 date: 2017-05-13

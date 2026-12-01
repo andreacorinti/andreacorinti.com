@@ -3,6 +3,7 @@ layout: postita
 title: "Sanremo 2015"
 subtitle: "Pagellone & Resoconto"
 sommario: "Pagellone & Resoconto"
+seoDescription: "Sanremo 2015, il mio pagellone: voti alla conduzione di Carlo Conti, Arisa, Emma e Rocío e a tutti i cantanti in gara, da Marco Masini in giù. Con poca pietà."
 immagine:  /img/archivio/musica/sanremo-2015-cover.jpg
 tags: ["musica"]
 date: 2015-02-15

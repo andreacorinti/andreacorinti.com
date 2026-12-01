@@ -3,6 +3,7 @@ layout: postita
 title: "Sanremo 2016"
 subtitle: "Perché guardi Sanremo?"
 sommario: "Perché guardi Sanremo?"
+seoDescription: "Perché guardo Sanremo ogni anno? Tradizione, spettacolo, politica e (un po') musica: il festival come spreco consapevole e rito collettivo, spiegato a chi chiede."
 immagine:  /img/archivio/musica/sanremo-2016-cover.jpg
 tags: ["musica"]
 date: 2016-02-08

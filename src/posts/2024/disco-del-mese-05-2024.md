@@ -3,6 +3,7 @@ layout: postita
 title: "Disco del Mese - Maggio 2024"
 subtitle: "Sebastian Bach - Child Within the Man"
 sommario: "Lo so, sono retorico"
+seoDescription: "Disco del Mese di maggio 2024: Child Within the Man di Sebastian Bach, l'ex Skid Row con John 5, heavy metal classico senza fronzoli, più le menzioni del mese."
 immagine: /img/archivio/musica/disco-del-mese-05-2024-cover.jpg
 tags: ["musica"]
 date: 2024-05-24

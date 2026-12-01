@@ -3,6 +3,7 @@ book: "giochi-troppo"
 order: 13
 title: "Glossario Ludico"
 sommario: "Quest’appendice è dedicata a tutti i non-videogiocatori."
+seoDescription: "Glossario videoludico per non videogiocatori: anime, battle royale, grinding, hikikomori, loot box, MMORPG, MOBA, PVP, streamer e altro, dal saggio Giochi Troppo!"
 lang: "it-IT"
 permalink: "/libri/giochi-troppo/glossario-ludico/"
 translation: "/books/too-much-gaming/gaming-glossary/"

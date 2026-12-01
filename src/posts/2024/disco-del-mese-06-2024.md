@@ -3,6 +3,7 @@ layout: postita
 title: "Disco del Mese - Giugno 2024"
 subtitle: "Lindsey Stirling - Duality"
 sommario: "Un po' di modernità ogni tanto!"
+seoDescription: "Disco del Mese di giugno 2024: Duality di Lindsey Stirling, violino, elettronica e orchestrazioni da trailer (che a me piacciono), più le menzioni del mese."
 immagine: /img/archivio/musica/disco-del-mese-06-2024-cover.jpg
 tags: ["musica"]
 date: 2024-06-24

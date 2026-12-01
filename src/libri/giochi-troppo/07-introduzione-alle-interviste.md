@@ -3,6 +3,7 @@ book: "giochi-troppo"
 order: 7
 title: "Introduzione alle Interviste"
 sommario: "La seconda parte di questo libro è dedicata a tre discussioni a tema videogiochi con i seguenti soggetti:"
+seoDescription: "Giochi Troppo!, seconda parte: tre chiacchierate sui videogiochi con Fausto, programmatore e filosofo, Annalisa, musicista e docente, e Manuela, psicologa."
 lang: "it-IT"
 permalink: "/libri/giochi-troppo/introduzione-alle-interviste/"
 translation: "/books/too-much-gaming/introduction-to-the-interviews/"

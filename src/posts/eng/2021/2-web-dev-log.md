@@ -7,6 +7,7 @@ title: "11ty, Webmentions and Bridgy part II [WebDev Log 02]"
 subtitle: "no comments but something"
 immagine: /img/archivio/internet/2-web-dev-log-cover.jpg
 sommario: "Works! well, sorta of..."
+seoDescription: "WebDev Log 02: webmentions on an 11ty site with Bridgy, part II. It works, but Twitter's API limits make replies flaky, so comments only half arrive. Notes on why."
 date: 2021-02-10
 tweetid: "1359485913731129348"
 ---

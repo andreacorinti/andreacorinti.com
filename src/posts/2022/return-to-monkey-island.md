@@ -3,6 +3,7 @@ layout: postita
 title: "Return to Monkey Island"
 subtitle: RON GILBERT!
 sommario: "Non posso ancora morire!"
+seoDescription: "Annunciato Return to Monkey Island: Ron Gilbert torna a Monkey Island con il suo terzo capitolo. Felicità da vecchio fan, con un dubbio: dov'è Steve Purcell?"
 immagine: /img/archivio/videogiochi/return-to-monkey-island-cover.jpg
 tags: ["videogiochi"]
 date: 2022-04-05

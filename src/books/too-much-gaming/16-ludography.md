@@ -3,6 +3,7 @@ book: "too-much-gaming"
 order: 16
 title: "Ludography"
 sommario: "Counter-Strike: Global Offensive, Valve, 2012."
+seoDescription: "Ludography of Too Much Gaming!: every video game cited in the essay, from Arkanoid, Final Fantasy VII and Diablo to Dark Souls III, Elden Ring and Death Stranding."
 lang: "en-US"
 permalink: "/books/too-much-gaming/ludography/"
 translation: "/libri/giochi-troppo/ludografia/"

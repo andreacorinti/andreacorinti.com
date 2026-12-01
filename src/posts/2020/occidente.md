@@ -3,6 +3,7 @@ layout: postita
 title: "Ma Occidentali de che?"
 subtitle: "Hagia Sophia Fandango"
 sommario: "Erdogan non m'è simpatico, diciamolo subito"
+seoDescription: "Hagia Sophia torna moschea e tutti difendono i valori occidentali: ma quali sarebbero, di preciso? Riflessioni su Erdogan, religione e un Occidente che non esiste."
 immagine: /img/archivio/xabologia/occidente-cover.jpg
 tags: ["xabologia"]
 date: 2020-07-11

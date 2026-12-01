@@ -3,6 +3,7 @@ layout: postita
 title: "10 suggerimenti per scrivere Blog nel 2017"
 subtitle: "Ha ancora un senso?"
 sommario: "Ha ancora un senso? La risposta è la solita: dipende..."
+seoDescription: "Ha ancora senso scrivere un blog nel 2017? Dipende: 10 suggerimenti per chi vuole aprirne uno, dal guadagnarci (scordatelo) a scrivere per passione e costanza."
 immagine: /img/archivio/xabologia/scrivere-blog-nel-2017-cover.jpg
 tags: ["xabologia"]
 date: 2016-10-28

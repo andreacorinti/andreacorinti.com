@@ -3,6 +3,7 @@ layout: postita
 title: "La notte che bruciammo Chrome"
 subtitle: "Osservazioni sulla raccolta di racconti di William Gibson."
 sommario: "Osservazioni sulla raccolta di racconti di William Gibson."
+seoDescription: "La notte che bruciammo Chrome, i racconti di William Gibson (1977-1985) con Johnny Mnemonic e New Rose Hotel: il miglior biglietto da visita del cyberpunk."
 immagine: /img/archivio/film-serie/la-notte-che-bruciammo-chrome-cover.jpg
 tags: ["film-serie"]
 date: 2022-05-14

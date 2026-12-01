@@ -3,6 +3,7 @@ layout: postita
 title: "Grazie Kentaro Miura"
 subtitle: "Perché Berserk ha significato tanto"
 sommario: "Berserk è stato un fenomeno seminale per tanti di noi"
+seoDescription: "Grazie Kentaro Miura: perché Berserk e Gatsu hanno significato tanto per chi è cresciuto tra manga, censure e Kenshiro sulle tv locali. Un ricordo del maestro."
 immagine: /img/archivio/film-serie/kentaro-miura-cover.jpg
 lang: it-IT
 tags: ["film-serie"]

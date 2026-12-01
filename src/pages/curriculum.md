@@ -1,5 +1,6 @@
 ---
 title: "Andrea Corinti"
+seoDescription: "Curriculum di Andrea Corinti: consulente freelance per contenuti e supporto e-learning, coordinamento di piattaforme e corsi online, customer care e sviluppo web."
 seoTitle: "Curriculum"
 description: "Consulente per contenuti e supporto e-learning"
 layout: resume

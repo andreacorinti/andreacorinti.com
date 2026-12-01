@@ -3,6 +3,7 @@ book: "too-much-gaming"
 order: 10
 title: "Interview 3: A Circus Psychologist"
 sommario: "Manuela Vinci is a psychologist, gamer, and cosplayer, and part of a small circus arts collective."
+seoDescription: "Interview with Manuela Vinci, psychologist, gamer, cosplayer and circus performer: video games, gaming disorder, families and mental health, from Too Much Gaming!"
 lang: "en-US"
 permalink: "/books/too-much-gaming/interview-3-a-circus-psychologist/"
 translation: "/libri/giochi-troppo/intervista-3-una-psicologa-circense/"

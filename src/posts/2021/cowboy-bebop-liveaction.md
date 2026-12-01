@@ -3,6 +3,7 @@ layout: postita
 title: "Perché non guarderò il live action di Cowboy Bebop"
 subtitle: "e nessun altro live action in generale"
 sommario: "e nessun altro live action in generale"
+seoDescription: "Perché non guarderò il live action di Cowboy Bebop su Netflix (né quasi nessun altro live action): una cover che imita l'originale mi sa di tribute band."
 immagine: /img/archivio/film-serie/cowboy-bebop-liveaction-cover.jpg
 tags: ["film-serie"]
 date: 2021-11-15

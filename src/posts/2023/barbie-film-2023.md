@@ -3,6 +3,7 @@ layout: postita
 title: "Barbie - il film"
 subtitle: "Hi Hype! Hi Web!"
 sommario: "Partiamo dalle cose semplici...Il film di Barbie è bello?"
+seoDescription: "Il film di Barbie di Greta Gerwig è bello? Sì. È una feroce critica sociale femminista? Non proprio. Le mie impressioni oltre l'hype e il marketing onnipresente."
 immagine: /img/barbie/cover.jpg
 tags: ["film-serie"]
 date: 2023-07-22

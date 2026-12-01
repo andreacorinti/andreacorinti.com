@@ -3,6 +3,7 @@ layout: postita
 title: "Disco del Mese - Aprile 2024"
 subtitle: "Pet Shop Boys - Nonetheless"
 sommario: "Altra vecchianza!"
+seoDescription: "Disco del Mese di aprile 2024: Nonetheless dei Pet Shop Boys, synthpop senza tempo, più le menzioni di merito del mese, dal ritorno dei Korpiklaani in giù."
 immagine: /img/archivio/musica/disco-del-mese-04-2024-cover.jpg
 tags: ["musica"]
 date: 2024-04-26

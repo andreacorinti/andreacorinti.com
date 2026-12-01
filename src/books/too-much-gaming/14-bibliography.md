@@ -3,6 +3,7 @@ book: "too-much-gaming"
 order: 14
 title: "Bibliography"
 sommario: "Adams D. (1980) The Restaurant at the End of the Universe."
+seoDescription: "Bibliography of Too Much Gaming!: the books behind the essay, from Caillois' Man, Play, and Games and Debord's Society of the Spectacle to video game psychology."
 lang: "en-US"
 permalink: "/books/too-much-gaming/bibliography/"
 translation: "/libri/giochi-troppo/bibliografia/"

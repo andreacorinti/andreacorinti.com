@@ -3,6 +3,7 @@ layout: postita
 title: "Fare musica con LMMS"
 subtitle: Linux MultiMedia Studio
 sommario: "Chi s'interessa di produzione musicale conoscerà più o meno bene Ableton Live, Ardour, FL Studio..."
+seoDescription: "LMMS, il software libero e gratuito per fare musica su Linux, Windows e macOS: pregi, limiti e confronto con FL Studio e le altre DAW commerciali."
 tags: ["musica"]
 date: 2019-04-01
 immagine: /img/archivio/musica/lmms-cover.jpg

@@ -5,6 +5,7 @@ subtitle: "Altrimenti detto David Cage Begins."
 tags: ["videogiochi"]
 date: 2013-11-21
 sommario: Altrimenti detto David Cage Begins
+seoDescription: "Recensione di Beyond: Due Anime di Quantic Dream: David Cage, regista frustrato più che game designer, tra ambizioni da cinema e rispetto per il medium videogioco."
 immagine: /img/archivio/videogiochi/beyond-due-anime-cover.jpg
 lang: it-IT
 ---

@@ -3,6 +3,7 @@ book: "troppo-social"
 order: 1
 title: "A proposito di questo libro"
 sommario: "Voglio iniziare mettendo subito in chiaro una cosa:"
+seoDescription: "Troppo Social, saggio breve sui social media: non una predica eticamente talebana, ma uno sguardo su cosa ci fanno le piattaforme e sulle alternative."
 lang: "it-IT"
 permalink: "/libri/troppo-social/a-proposito-di-questo-libro/"
 translation: "/books/too-social/about-this-book/"

@@ -3,6 +3,7 @@ layout: postita
 title: "#BastaVideogiochi - Day 7"
 subtitle: "Una settimana dopo"
 sommario: "Sono diventato Carlo Calenda?"
+seoDescription: "#BastaVideogiochi, una settimana dopo: senza videogiochi mi sento meglio e ho più tempo libero, ma non li odio affatto. Anzi, mi è tornata voglia di svilupparne."
 immagine: /img/archivio/videogiochi/basta-videogiochi-settimana1-cover.jpg
 lang: it-IT
 tags: ["videogiochi"]

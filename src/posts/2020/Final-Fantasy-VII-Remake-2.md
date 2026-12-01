@@ -3,6 +3,7 @@ layout: postita
 title: "Final Fantasy VII Remake"
 subtitle: "Ma non so spiegarti / Che il nostro amore appena nato / È già finito"
 sommario: "Se Stairway to Heaven uscisse domani, sarebbe la Stairway to Heaven che conosciamo? No"
+seoDescription: "Final Fantasy VII Remake è un bel gioco, ma non può essere la rivoluzione del 1997: perché il remake non sarà mai la Stairway to Heaven che fu l'originale."
 immagine:  /img/archivio/videogiochi/final-fantasy-vii-remake-2-cover.jpg
 tags: ["videogiochi"]
 date: 2020-04-14

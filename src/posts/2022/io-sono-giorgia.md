@@ -3,6 +3,7 @@ layout: postita
 title: "Io sono Giorgia"
 subtitle: "Ho letto il libro di Giorgia Meloni"
 sommario: "Da IRC a Palazzo Chigi il passo è breve."
+seoDescription: "Ho letto Io sono Giorgia, il libro di Giorgia Meloni: politicamente agli antipodi, ma scritto bene e utile per capirla, tra retorica vittimista e fervore religioso."
 immagine: /img/archivio/xabologia/io-sono-giorgia-cover.jpg
 tags: ["xabologia"]
 date: 2022-11-05

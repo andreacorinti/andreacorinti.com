@@ -3,6 +3,7 @@ layout: postita
 title: "Final Fantasy VII Rebirth"
 subtitle: "Se guardandoti negli occhi / sapessi dirti basta / ti guarderei"
 sommario: "Accidenti com'è difficile tornare da queste parti!"
+seoDescription: "Final Fantasy VII Rebirth è più bello e ispirato del Remake: mondo, personaggi, Aerith e Tifa. Ma il finale mi ha deluso ancora di più. La mia recensione."
 immagine: /img/archivio/videogiochi/final-fantasy-vii-rebirth-cover.png
 tags: ["videogiochi"]
 date: 2024-03-07

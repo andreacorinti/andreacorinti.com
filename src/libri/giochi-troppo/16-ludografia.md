@@ -3,6 +3,7 @@ book: "giochi-troppo"
 order: 16
 title: "Ludografia"
 sommario: "Counter-Strike: Global Offensive, Valve, 2012."
+seoDescription: "La ludografia di Giochi Troppo!: tutti i videogiochi citati nel saggio, da Arkanoid, Final Fantasy VII e Diablo fino a Dark Souls III, Elden Ring e Death Stranding."
 lang: "it-IT"
 permalink: "/libri/giochi-troppo/ludografia/"
 translation: "/books/too-much-gaming/ludography/"

@@ -3,6 +3,7 @@ layout: postita
 title: "Digiuni Social"
 subtitle: "Tante diete tranne quelle per la panza"
 sommario: "Tante diete tranne quelle per la panza"
+seoDescription: "Digiuni social: dodici giorni senza social network e mi sento meglio, più tempo e meno rumore. Intanto riprendo a giocare a piccole dosi con Pathfinder: Kingmaker."
 immagine: /img/archivio/internet/digiuni-cover.jpg
 tags: ["internet"]
 date: 2021-09-28

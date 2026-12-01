@@ -3,6 +3,7 @@ layout: postita
 title: "Uscire dalla regione uscire dalla ragione"
 subtitle: "Diari della Quarantena #5"
 sommario: "Sfogo di un iscritto all'AIRE in Italia durante il COVID"
+seoDescription: "Diari della quarantena: iscritto all'AIRE durante il COVID, senza sanità pubblica né vaccino in Italia, posso volare ad Atene ma non andare da mia madre a Genova."
 immagine: /img/archivio/xabologia/muoversi-tra-regioni-cover.jpg
 tags: ["xabologia"]
 date: 2021-03-31

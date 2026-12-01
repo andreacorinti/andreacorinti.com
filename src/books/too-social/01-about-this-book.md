@@ -3,6 +3,7 @@ book: "too-social"
 order: 1
 title: "About this book"
 sommario: "I want to start by making one thing clear right away:"
+seoDescription: "About Too Social, Andrea Corinti's short essay on social media: not an ethically fanatical sermon, but a look at what commercial platforms do to us, and alternatives."
 lang: "en-US"
 permalink: "/books/too-social/about-this-book/"
 translation: "/libri/troppo-social/a-proposito-di-questo-libro/"

@@ -3,6 +3,7 @@ layout: postita
 title: "Valheim - #Basta Videogiochi - Un mese dopo"
 subtitle: "Valheim, amore odio"
 sommario: "Valheim, amore odio"
+seoDescription: "#BastaVideogiochi, un mese dopo: ho ricomprato Valheim e ci ho giocato un'oretta. Vichinghi e open world mi piacciono, il survival e il crafting proprio no."
 immagine: /img/archivio/videogiochi/basta-videogiochi-mese-cover.jpg
 lang: it-IT
 tags: ["videogiochi"]

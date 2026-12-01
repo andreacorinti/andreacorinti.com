@@ -3,6 +3,7 @@ layout: postita
 title: "Vangelis"
 subtitle: "Ci ha lasciato il compositore di Blade Runner, l'Orfeo del cyberpunk"
 sommario: "Ci ha lasciato il compositore di Blade Runner, l'Orfeo del cyberpunk"
+seoDescription: "Addio a Vangelis, compositore di Blade Runner: come un solo musicista ha definito il suono del cyberpunk, dai preset dei synth a Deus Ex e Yoko Kanno."
 immagine:  /img/archivio/musica/vangelis-cover.jpg
 tags: ["musica"]
 date: 2022-05-19

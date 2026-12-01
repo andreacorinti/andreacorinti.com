@@ -3,6 +3,7 @@ book: "giochi-troppo"
 order: 15
 title: "Sitografia"
 sommario: ""
+seoDescription: "La sitografia di Giochi Troppo!: i siti, gli articoli e le fonti online citati nel saggio di Andrea Corinti sui videogiochi, dal PEGI in poi."
 lang: "it-IT"
 permalink: "/libri/giochi-troppo/sitografia/"
 translation: "/books/too-much-gaming/webography/"

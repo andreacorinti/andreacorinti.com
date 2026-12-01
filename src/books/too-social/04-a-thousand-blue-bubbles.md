@@ -3,6 +3,7 @@ book: "too-social"
 order: 4
 title: "A Thousand Blue Bubbles"
 sommario: "Do you know what's meant by an echo chamber?"
+seoDescription: "Echo chambers, filter bubbles, fake news, flat-earthers and online anonymity: how social media amplifies what we already believe. A chapter from the essay Too Social."
 lang: "en-US"
 permalink: "/books/too-social/a-thousand-blue-bubbles/"
 translation: "/libri/troppo-social/mille-bolle-blu/"

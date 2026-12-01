@@ -3,7 +3,7 @@ layout: archivio
 lang: it-IT
 eleventyComputed:
   title: "{% if pagination.pageNumber > 0 %}Music - pagina {{ pagination.pageNumber | plus: 1 }}{% else %}Music{% endif %}"
-  sommario: "{% if pagination.pageNumber > 0 %}Post sulla musica dal blog di Andrea Corinti / Music posts from Andrea Corinti's blog - pagina/page {{ pagination.pageNumber | plus: 1 }}.{% else %}Post sulla musica dal blog di Andrea Corinti. Music posts from Andrea Corinti's blog.{% endif %}"
+  sommario: "Post sulla musica dal blog di Andrea Corinti: metal, colonne sonore dei videogiochi, concerti e la rubrica Disco del Mese. Music posts, in Italian and English.{% if pagination.pageNumber > 0 %} Pagina/page {{ pagination.pageNumber | plus: 1 }}.{% endif %}"
 pagination:
     data: collections.categoria_musica
     size: 8

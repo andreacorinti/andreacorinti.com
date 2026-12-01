@@ -3,6 +3,7 @@ book: "too-much-gaming"
 order: 13
 title: "Gaming Glossary"
 sommario: "This appendix is dedicated to all the non-gamers out there."
+seoDescription: "A gaming glossary for non-gamers: anime, battle royale, grinding, hikikomori, loot box, MMORPG, MOBA, PVP, streamer and more, from the essay Too Much Gaming!"
 lang: "en-US"
 permalink: "/books/too-much-gaming/gaming-glossary/"
 translation: "/libri/giochi-troppo/glossario-ludico/"

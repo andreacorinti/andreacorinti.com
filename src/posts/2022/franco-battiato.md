@@ -3,6 +3,7 @@ layout: postita
 title: "Mi manca Franco Battiato"
 subtitle: "E temo mi mancherà sempre di più"
 sommario: "E temo mi mancherà sempre di più"
+seoDescription: "Mi manca Franco Battiato, e temo mi mancherà sempre di più: il più mediterraneo dei cantautori, quasi un parente per le mie radici siciliane. E Delenda Carthago."
 immagine:  /img/archivio/musica/franco-battiato-cover.jpg
 tags: ["musica"]
 date: 2022-02-15

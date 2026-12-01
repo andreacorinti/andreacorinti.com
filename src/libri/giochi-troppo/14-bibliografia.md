@@ -3,6 +3,7 @@ book: "giochi-troppo"
 order: 14
 title: "Bibliografia"
 sommario: "Addams D. (1980) Ristorante al termine dell'Universo, Mondadori."
+seoDescription: "La bibliografia di Giochi Troppo!: da Homo ludens di Huizinga e I giochi e gli uomini di Caillois a Debord, Jenkins e la psicologia dei videogiochi."
 lang: "it-IT"
 permalink: "/libri/giochi-troppo/bibliografia/"
 translation: "/books/too-much-gaming/bibliography/"

@@ -3,6 +3,7 @@ layout: postita
 title: "Xenogears"
 subtitle: "Il capolavoro nascosto di Squaresoft"
 sommario: "Il rapporto tra qualità e scarsa notorietà di Xenogears è tanto pesante che..."
+seoDescription: "Recensione di Xenogears, il JRPG Squaresoft mai uscito in Europa: forse la storia più complessa dei videogiochi, con una regia che rischia di affossarla."
 immagine: /img/archivio/videogiochi/xenogears-cover.jpg
 tags: ["videogiochi"]
 date: 2016-01-01

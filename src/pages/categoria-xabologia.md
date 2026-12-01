@@ -3,7 +3,7 @@ layout: archivio
 lang: it-IT
 eleventyComputed:
   title: "{% if pagination.pageNumber > 0 %}Xabologia - pagina {{ pagination.pageNumber | plus: 1 }}{% else %}Xabologia{% endif %}"
-  sommario: "{% if pagination.pageNumber > 0 %}Post personali, di vita e sul blog stesso / Personal posts, about life and this blog - pagina/page {{ pagination.pageNumber | plus: 1 }}.{% else %}Post personali, di vita e sul blog stesso. Personal posts, about life and this blog.{% endif %}"
+  sommario: "Post personali dal blog di Andrea Corinti: vita da italiano in giro per l'Europa, bilanci di fine anno e storia del blog. Personal posts, about life and this blog.{% if pagination.pageNumber > 0 %} Pagina/page {{ pagination.pageNumber | plus: 1 }}.{% endif %}"
 pagination:
     data: collections.categoria_xabologia
     size: 8

@@ -3,6 +3,7 @@ layout: postita
 title: "Senza Sicura - Le ragioni del mio cuore e Specchio che non vede"
 subtitle: "Sia lode a Zerocalcare"
 sommario: "Sia lode a Zerocalcare"
+seoDescription: "Le ragioni del mio cuore e Specchio che non vede dei Senza Sicura: le canzoni che cercavo da anni, ritrovate grazie a Zerocalcare. Appunto per non scordarmele più."
 immagine:  /img/archivio/musica/senza-sicura-cover.jpg
 tags: ["musica"]
 date: 2022-10-22

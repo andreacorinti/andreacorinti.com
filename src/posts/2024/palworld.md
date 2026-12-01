@@ -3,6 +3,7 @@ layout: postita
 title: "Il mio problema con Palworld"
 subtitle: "Da leggere con calma please"
 sommario: "Partiamo col dire che la natura di Palworld non sarà il punto del mio post."
+seoDescription: "Il mio problema con Palworld non sono l'IA o i Pokémon armati: è un prodotto costruito a tavolino sulle mode del momento, come ammette il CEO di Pocketpair."
 immagine: /img/archivio/videogiochi/palworld-cover.jpg
 tags: ["videogiochi"]
 date: 2024-01-24

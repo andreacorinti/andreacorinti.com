@@ -3,6 +3,7 @@ layout: postita
 title: "Return to Monkey Island - Pseudo-recensione"
 subtitle: "l'amore vince sempre sull'invidia e sull'odio"
 sommario: "l'amore vince sempre sull'invidia e sull'odio"
+seoDescription: "Return to Monkey Island: mi preparavo a parlarne male, tra hype sgonfiato e grafica discussa, e invece Ron Gilbert mi ha dato quello che non sapevo di volere."
 immagine: /img/return-to-monkey-island.jpg
 tags: ["videogiochi"]
 date: 2022-09-24

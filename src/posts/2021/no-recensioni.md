@@ -3,6 +3,7 @@ layout: postita
 title: "Possiamo leggere e scrivere di videogiochi smettendola con le recensioni?"
 subtitle: "è il tempo di dire basta"
 sommario: "è il tempo di dire basta"
+seoDescription: "Possiamo parlare di videogiochi smettendola con le recensioni? Media generalisti, stampa di settore e come raccontare il videogioco in Italia, da ex webzine."
 immagine: /img/archivio/videogiochi/no-recensioni-cover.jpg
 lang: it-IT
 tags: ["videogiochi"]

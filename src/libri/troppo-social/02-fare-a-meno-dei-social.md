@@ -3,6 +3,7 @@ book: "troppo-social"
 order: 2
 title: "Fare a meno dei Social"
 sommario: "Consideriamo i social media rapportandoli a un vizio:"
+seoDescription: "Si può fare a meno dei social? Informazione, FOMO, lavoro e amici: le solite obiezioni una per una, e il Fediverso come alternativa. Un capitolo di Troppo Social."
 lang: "it-IT"
 permalink: "/libri/troppo-social/fare-a-meno-dei-social/"
 translation: "/books/too-social/doing-without-social-media/"

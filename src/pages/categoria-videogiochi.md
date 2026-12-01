@@ -3,7 +3,7 @@ layout: archivio
 lang: it-IT
 eleventyComputed:
   title: "{% if pagination.pageNumber > 0 %}Video Games - pagina {{ pagination.pageNumber | plus: 1 }}{% else %}Video Games{% endif %}"
-  sommario: "{% if pagination.pageNumber > 0 %}Post sui videogiochi dal blog di Andrea Corinti / Video game posts from Andrea Corinti's blog - pagina/page {{ pagination.pageNumber | plus: 1 }}.{% else %}Post sui videogiochi dal blog di Andrea Corinti. Video game posts from Andrea Corinti's blog.{% endif %}"
+  sommario: "Post sui videogiochi dal blog di Andrea Corinti: recensioni, JRPG e Final Fantasy, retrogaming, console portatili e riflessioni. Video game posts, IT and EN.{% if pagination.pageNumber > 0 %} Pagina/page {{ pagination.pageNumber | plus: 1 }}.{% endif %}"
 pagination:
     data: collections.categoria_videogiochi
     size: 8

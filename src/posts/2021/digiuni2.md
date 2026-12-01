@@ -3,6 +3,7 @@ layout: postita
 title: "Come sta andando l'astinenza da Social Network"
 subtitle: "recap degli ultimi due mesi"
 sommario: "recap degli ultimi due mesi"
+seoDescription: "Due mesi di astinenza dai social: sono ricaduto un po' su Twitter e Instagram, ma Facebook non mi manca per niente, ormai mi sembra una piattaforma obsoleta."
 immagine: /img/archivio/internet/digiuni2-cover.jpg 
 tags: ["internet"]
 date: 2021-11-10

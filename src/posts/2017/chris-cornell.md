@@ -3,6 +3,7 @@ layout: postita
 title: "Addio Chris Cornell"
 subtitle: "Qualche parola a braccio"
 sommario: "Qualche parola a braccio."
+seoDescription: "Addio Chris Cornell: qualche parola a braccio sulla voce di Soundgarden e Audioslave, l'unico del grunge anni '90 che agli anni '70 sembrava appartenere davvero."
 immagine:  /img/archivio/musica/chris-cornell-cover.jpg
 tags: ["musica"]
 date: 2017-05-18

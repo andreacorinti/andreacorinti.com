@@ -1,5 +1,6 @@
 ---
 title: "Giochi Troppo!"
+seoDescription: "Giochi Troppo!, il mio saggio scanzonato sui videogiochi, sul tempo che ci rubano e sulla dipendenza da gaming: da febbraio 2027 qui da leggere gratis, in italiano."
 subtitle: "Spegni il computer e vai a dormire!"
 # permalink e link della card: vedi giochi-troppo.11tydata.js (embargo KDP)
 sommario: "Un film di 10 ore è un mattone. Un videogioco di 10 ore è troppo breve."

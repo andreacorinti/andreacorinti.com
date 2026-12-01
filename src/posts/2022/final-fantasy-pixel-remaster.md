@@ -3,6 +3,7 @@ layout: postita
 title: "Final Fantasy I Pixel Remaster"
 subtitle: "Bella e povera, anche se costa cara"
 sommario: "Bella e povera, anche se costa cara"
+seoDescription: "Final Fantasy I Pixel Remaster: realizzata bene ma povera di contenuti e cara, quindi per ora ne sconsiglio l'acquisto. La mia recensione Steam, in attesa di FF VI."
 immagine: /img/archivio/videogiochi/final-fantasy-pixel-remaster-cover.jpg
 tags: ["videogiochi"]
 date: 2022-02-12

@@ -3,6 +3,7 @@ layout: postita
 title: "Mastodon VS Fediverso"
 subtitle: "Chi decentralizza i decentralizzatori?"
 sommario: "Mastodon non è il Fediverso. Ma in parte sì."
+seoDescription: "Mastodon non è il Fediverso, ma in parte sì: i numeri di FediDB, il peso sproporzionato di Mastodon sulle altre piattaforme e il rischio per la decentralizzazione."
 immagine: /img/mastodonvsfediverso.jpg
 tags: ["internet"]
 date: 2025-06-27

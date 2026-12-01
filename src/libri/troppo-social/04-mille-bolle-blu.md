@@ -3,6 +3,7 @@ book: "troppo-social"
 order: 4
 title: "Mille bolle blu"
 sommario: "Hai presente cosa s’intende con Camera dell’eco o echo chamber?"
+seoDescription: "Camere dell'eco, bolle, fake news, terrapiattismo e anonimato: come i social amplificano quello che pensiamo già. Un capitolo del saggio Troppo Social."
 lang: "it-IT"
 permalink: "/libri/troppo-social/mille-bolle-blu/"
 translation: "/books/too-social/a-thousand-blue-bubbles/"

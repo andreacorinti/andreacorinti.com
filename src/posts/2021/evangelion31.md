@@ -3,6 +3,7 @@ layout: postita
 title: "Evangelion 3.0+1.0: Thrice upon a time"
 subtitle: ".さらばさらばの手にかかる霞かな"
 sommario: "Grazie per non fuggire più, Hideaki Anno"
+seoDescription: "Evangelion 3.0+1.0: Thrice Upon a Time, l'addio di Hideaki Anno a Shinji e agli altri, raccontato da chi Evangelion lo segue da quando lo passava MTV nel 2000."
 immagine: /img/archivio/film-serie/evangelion31-cover.jpg
 lang: it-IT
 tags: ["film-serie"]

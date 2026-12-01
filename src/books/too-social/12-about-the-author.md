@@ -3,6 +3,7 @@ book: "too-social"
 order: 12
 title: "About the author"
 sommario: "Andrea Corinti, aka Xab, is a self-proclaimed “Italian Web World Citizen”."
+seoDescription: "About Andrea Corinti (Xab), author of Too Social: Italian web world citizen, freelance e-learning consultant, blogger, Fediverse user and internet enthusiast."
 lang: "en-US"
 permalink: "/books/too-social/about-the-author/"
 translation: "/libri/troppo-social/sull-autore/"

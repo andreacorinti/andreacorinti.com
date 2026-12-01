@@ -3,6 +3,7 @@ layout: postita
 title: "Dritte da Mastodon"
 subtitle: "appunti vari dopo un paio d'anni di uso quotidiano"
 sommario: "Consigli spassionati dopo qualche anno d'esperienza!"
+seoDescription: "Dritte da Mastodon dopo un paio d'anni d'uso quotidiano: thread in pubblico silenzioso, selezione della lingua, immagini e video ottimizzati e alt text."
 immagine: /img/archivio/internet/mastodon-dritte-cover.jpg
 tags: ["internet"]
 date: 2025-05-06

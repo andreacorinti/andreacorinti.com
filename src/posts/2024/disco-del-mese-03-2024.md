@@ -3,6 +3,7 @@ layout: postita
 title: "Disco del Mese - Marzo 2024"
 subtitle: "Judas Priest - Invincible Shield"
 sommario: "Potere della vecchianza"
+seoDescription: "Disco del Mese di marzo 2024: Invincible Shield dei Judas Priest, il loro disco migliore da Angel of Retribution, più le menzioni di merito del mese."
 tags: ["musica"]
 date: 2024-03-26
 lang: it-IT

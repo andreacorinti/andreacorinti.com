@@ -3,6 +3,7 @@ book: "troppo-social"
 order: 12
 title: "Sull’autore"
 sommario: "Andrea Corinti, in arte Xab, è un autoproclamato “Italian Web World Citizen”."
+seoDescription: "Chi è Andrea Corinti (Xab), autore di Troppo Social: Italian web world citizen, freelance di contenuti e supporto e-learning, blogger e abitante del Fediverso."
 lang: "it-IT"
 permalink: "/libri/troppo-social/sull-autore/"
 translation: "/books/too-social/about-the-author/"

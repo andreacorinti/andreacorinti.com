@@ -5,6 +5,7 @@ subtitle: "E di come fu la rabbia del 2000"
 tags: ["musica"]
 date: 2018-03-24
 sommario: Tra queste pagine digitali ho trattato alcuni lutti importanti, compreso quello di Chris Cornell...
+seoDescription: "Su Chester Bennington, mesi dopo la sua morte: i Linkin Park visti da un ragazzino della scena metal dei primi anni 2000, il nu metal e un lutto generazionale."
 immagine: /img/archivio/musica/chester-bennington-cover.jpg
 lang: it-IT
 ---
