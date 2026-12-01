@@ -3,6 +3,7 @@ layout: postita
 title: "I Braccobaldi"
 subtitle: "E le loro peripezie"
 sommario: "Questi sconosciuti. Correva l'anno 2008, se le mie idiozie erano ancora più..)"
+seoDescription: "Chi sono i Braccobaldi? Storia, caratteristiche e statuto di una creatura nata nei forum del 2008, tra Final Fantasy e opinionisti unti dal signore. Post abnorme."
 immagine: /img/archivio/film-serie/braccobaldi-cover.jpg
 tags: ["film-serie"]
 date: 2013-02-17

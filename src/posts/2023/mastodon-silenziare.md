@@ -3,6 +3,7 @@ layout: postita
 title: "Cosa succede se un utente viene silenziato su Mastodon?"
 subtitle: "Esperimenti e scoperte"
 sommario: "Cosa succede se un'istanza di Mastodon decide di silenziare o bloccare un utente?"
+seoDescription: "Cosa succede se un utente viene silenziato o bloccato da un'istanza Mastodon? Esperimenti e scoperte su timeline, menzioni, client e cosa vedono gli altri."
 immagine: /img/archivio/internet/mastodon-silenziare-cover.jpg
 tags: ["internet"]
 date: 2023-07-13

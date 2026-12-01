@@ -3,6 +3,7 @@ layout: postita
 title: "Il Corvo - Una retrospettiva"
 subtitle: "L'Impatto del corvo."
 sommario: "Io faccio parte di una generazione strana, tocca sempre ribadirlo."
+seoDescription: "Il Corvo, una retrospettiva: il film con Brandon Lee visto in VHS da bambino, la tecnica, l'eredità e perché forse siamo noi a essere invecchiati male."
 immagine: /img/archivio/film-serie/il-corvo-cover.jpg
 tags: ["film-serie"]
 date: 2022-05-11

@@ -3,6 +3,7 @@ layout: postita
 title: "Cose che mi sono piaciute nel 2021"
 subtitle: "Un bilancio su alcune delle cose che mi sono piaciute di più dell'anno passato"
 sommario: "Un bilancio su alcune delle cose che mi sono piaciute di più dell'anno passato"
+seoDescription: "Le cose che mi sono piaciute nel 2021: Evangelion 3.0+1.0, Maid, Jujutsu Kaisen, Strength degli Unto Others e Zerocalcare. Il mio primo bilancio di fine anno."
 immagine: /img/archivio/xabologia/2021-bilancio-cover.jpg
 lang: it-IT
 tags: ["xabologia"]

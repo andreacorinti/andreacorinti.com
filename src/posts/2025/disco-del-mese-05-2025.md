@@ -3,6 +3,7 @@ layout: postita
 title: "Disco del Mese - Maggio 2025"
 subtitle: "Lorien Testard -  Clair Obscur: Expedition 33 (Original Soundtrack)"
 sommario: "In realtà questa colonna sonora è uscita a fine aprile, ma beh..."
+seoDescription: "Disco del Mese di maggio 2025: la colonna sonora di Clair Obscur: Expedition 33 di Lorien Testard, un capolavoro. Più Men I Trust, John Carpenter e altri."
 immagine: /img/archivio/musica/disco-del-mese-05-2025-cover.jpg
 tags: ["musica"]
 date: 2025-05-23

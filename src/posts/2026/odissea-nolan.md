@@ -3,6 +3,7 @@ layout: postita
 title: "L’Odissea di Nolan"
 subtitle: "Impressioni a caldo su un peplum in anno domini 2026"
 sommario: "Un kolossal umano, poco divino e sorprendentemente sentito"
+seoDescription: "L'Odissea di Christopher Nolan, impressioni a caldo appena uscito dal cinema: un kolossal umano, poco divino e sorprendentemente sentito. Mi è piaciuto tanto."
 immagine: /img/odissea-nolan.jpg
 tags: ["film-serie"]
 date: 2026-07-29

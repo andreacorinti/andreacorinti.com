@@ -3,6 +3,7 @@ layout: postita
 title: "Lex Luthor - Man of Steel"
 subtitle: "Recensione"
 sommario: "E se vi dicessi che il più bel fumetto di Superman ha come protagonista Lex Luthor?"
+seoDescription: "Recensione di Lex Luthor: Man of Steel di Brian Azzarello: Superman dal punto di vista del cattivo, con Batman ospite. Una storia autoconclusiva da leggere."
 immagine: /img/archivio/film-serie/lex-luthor-man-of-steel-cover.jpg
 tags: ["film-serie"]
 date: 2014-12-19

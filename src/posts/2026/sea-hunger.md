@@ -3,6 +3,7 @@ layout: postita
 title: "Hunger of the Sea"
 subtitle: "poesiola"
 sommario: "Poesiola a scopo di archiviazione, non fateci l'abitudine"
+seoDescription: "Hunger of the Sea, una piccola poesia in inglese ispirata a The Sick Rose di William Blake, col mare in tempesta di Aivazovsky. Non fateci l'abitudine."
 immagine: /img/ivan-aivazovsky-tempest-by-sounion.jpg
 tags: ["xabologia"]
 date: 2026-08-28

@@ -3,6 +3,7 @@ layout: postita
 title: "Europee 2024"
 subtitle: "Un paio di parole al volo"
 sommario: "Mi levo 'sto dente per poi tornare a cose più belle e costruttive"
+seoDescription: "Europee 2024, due parole al volo: un'Europa vecchia, giovani che contano poco per aritmetica e un'astensione record che non si cura gridando «se non voti zitto»."
 immagine: /img/archivio/xabologia/europee-2024-cover.svg
 tags: ["xabologia"]
 date: 2024-06-10

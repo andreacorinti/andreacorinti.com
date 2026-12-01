@@ -3,6 +3,7 @@ layout: postita
 title: "Final Fantasy VII Remake è un fallimento di lusso"
 subtitle: "Non fa schifo, non ci assolve da tutti i nostri peccati"
 sommario: "Attenzione: possibili spoiler, evitate di leggere se volete evitarveli"
+seoDescription: "Final Fantasy VII Remake è un fallimento di lusso: bello sul piano artistico, ottima Avalanche, ma un finale alla Nomura e due difetti grossi. Occhio agli spoiler."
 immagine:  /img/archivio/videogiochi/final-fantasy-vii-remake-2-cover.jpg
 tags: ["videogiochi"]
 date: 2020-07-10

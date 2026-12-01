@@ -5,6 +5,7 @@ subtitle: "Canta che ti resta"
 tags: ["xabologia"]
 date: 2019-01-12
 sommario: Baglioni si mostra più coerente di buona parte della nostra classe dirigente
+seoDescription: "Claudio Baglioni e l'immigrazione: il cantante delle canzoni d'amore, mai schierato, si mostra più coerente di buona parte della nostra classe dirigente."
 immagine: /img/archivio/xabologia/baglioni-e-immigrazione-cover.jpg
 lang: it-IT
 ---

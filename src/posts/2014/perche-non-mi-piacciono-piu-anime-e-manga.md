@@ -3,6 +3,7 @@ layout: postita
 title: "Perché non mi piacciono più anime e manga?"
 subtitle: "Xabologia"
 sommario: "Non dovrei scrivere queste cose, ma l'occasione è ghiotta, la bile è tanta..."
+seoDescription: "Perché non mi piacciono più anime e manga? Le ultime emozioni forti con Black Lagoon e Psycho Pass, poi il deserto: riflessioni di un vecchio appassionato deluso."
 immagine: /img/archivio/film-serie/perche-non-mi-piacciono-piu-anime-e-manga-cover.jpg
 tags: ["film-serie"]
 date: 2014-05-11

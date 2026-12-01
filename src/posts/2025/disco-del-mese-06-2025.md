@@ -3,6 +3,7 @@ layout: postita
 title: "Disco del Mese - Giugno 2025"
 subtitle: "Fallujah – Xenotaph"
 sommario: "Disco del mese molto a caldo, ma dai voglio sbilanciarmi sulla fiducia 😌"
+seoDescription: "Disco del Mese di giugno 2025: Xenotaph dei Fallujah, technical death metal prog, più Katatonia, Calibro 35, Volbeat e il basso pornografico dei Quadvium."
 immagine: /img/archivio/musica/disco-del-mese-06-2025-cover.jpg
 tags: ["musica"]
 date: 2025-06-24

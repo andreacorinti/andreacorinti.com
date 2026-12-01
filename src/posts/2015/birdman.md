@@ -3,6 +3,7 @@ layout: postita
 title: "Birdman"
 subtitle: "Recensione"
 sommario: "Ho sentito quel qualcosa che mi facevano sentire i film di Kubrick."
+seoDescription: "Recensione di Birdman di Iñárritu: un film che mi ha fatto sentire quello che sentivo con Kubrick, tra Michael Keaton, Lindsay Duncan e cinema puro."
 immagine: /img/archivio/film-serie/birdman-cover.jpg
 tags: ["film-serie"]
 date: 2015-02-22

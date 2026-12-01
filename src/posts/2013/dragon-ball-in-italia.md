@@ -3,6 +3,7 @@ layout: postita
 title: "Dragon Ball in Italia"
 subtitle: "Barlafusi e pubblicità"
 sommario: "Esiste un'ancestrale domanda che ci si pone sin dalla fine di Non è la Rai..."
+seoDescription: "Perché in Italia Dragon Ball è ovunque? Un gran bel manga diventato tortura televisiva, tra pubblicità e infantilizzazione degli anime nella tv italiana."
 immagine: /img/archivio/film-serie/dragon-ball-in-italia-cover.jpg
 tags: ["film-serie"]
 date: 2013-02-28

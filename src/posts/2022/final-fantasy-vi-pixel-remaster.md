@@ -3,6 +3,7 @@ layout: postita
 title: "Final Fantasy VI Pixel Remaster - prime impressioni "
 subtitle: "Impressioni così a caldo da bruciare il Castello di Figaro."
 sommario: "Impressioni così a caldo da bruciare il Castello di Figaro."
+seoDescription: "Final Fantasy VI Pixel Remaster, prime impressioni: colonna sonora splendida e grafica fedele allo SNES, ma l'interfaccia stona e l'autobattle è una scemenza."
 immagine:  /img/archivio/videogiochi/final-fantasy-vi-pixel-remaster-cover.jpg
 tags: ["videogiochi"]
 date: 2022-02-24

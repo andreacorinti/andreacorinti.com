@@ -3,6 +3,7 @@ layout: postita
 title: "Star Wars 7 - Il Risveglio della Forza"
 subtitle: "Recensione NO SPOILER"
 sommario: "Comincerò in modo brutale: Il Risveglio della Forza è la più..."
+seoDescription: "Star Wars: Il Risveglio della Forza, recensione senza spoiler: la più bella fan fiction mai vista, una Nuova Speranza 2.0. Ottimo intrattenimento, e basta."
 immagine: /img/archivio/film-serie/star-wars-7-il-risveglio-della-forza-cover.jpg
 tags: ["film-serie"]
 date: 2015-12-16

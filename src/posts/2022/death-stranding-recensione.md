@@ -3,6 +3,7 @@ layout: postita
 title: "Death Stranding"
 subtitle: "Se odiate Death Stranding, vi posso capire. Anche se mi dispiace molto per voi."
 sommario: "Se odiate Death Stranding, vi posso capire. Anche se mi dispiace molto per voi."
+seoDescription: "Recensione di Death Stranding: lento, criptico e visionario, Kojima in purezza con un gameplay non per tutti. Se lo odiate vi capisco, ma mi dispiace per voi."
 immagine: /img/archivio/videogiochi/death-stranding-recensione-cover.jpg
 tags: ["videogiochi"]
 date: 2022-01-08

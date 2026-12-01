@@ -3,6 +3,7 @@ layout: postita
 title: "La charla del flaco Gareca"
 subtitle: "Reflexión sobre el comentario de Ricardo Gareca en #ESNF90"
 sommario: "Reflexión sobre el comentario de Ricardo Gareca en #ESNF90"
+seoDescription: "Reflexión sobre la charla de Ricardo Gareca en ESNF90: filosofías del fútbol sudamericano y europeo, catenaccio y el milagro de Mancini, vistos por un italiano."
 immagine: /img/archivio/xabologia/la-charla-del-flaco-gareca-cover.jpg
 lang: es-AR
 tags: ["xabologia"]

@@ -3,6 +3,7 @@ layout: postita
 title: "Subverse! #BastaVideogiochi - Day 14"
 subtitle: "Dopo due settimane, il primo sgarro"
 sommario: "Dopo due settimane, il primo sgarro per colpa dello Studio Fow"
+seoDescription: "#BastaVideogiochi, giorno 14: primo sgarro con Subverse dello Studio Fow, gioco sconcio deludente e noioso. Utile però a capire cosa non mi manca dei videogiochi."
 immagine: /img/archivio/videogiochi/basta-videogiochi-settimana2-cover.jpg
 lang: it-IT
 tags: ["videogiochi"]

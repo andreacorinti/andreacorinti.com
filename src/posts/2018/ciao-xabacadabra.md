@@ -3,6 +3,7 @@ layout: postita
 title: "Ciao Xabacadabra"
 subtitle: "Xabologia"
 sommario: "Ricordatevi di prendere le vostre cose prima di scendere!"
+seoDescription: "Xabacadabra chiude dopo cinque anni: il blog, quasi una webzine, è diventato troppo da gestire rispetto alla voglia di scrivere. Il mio saluto (poi sono tornato)."
 immagine: /img/archivio/xabologia/ciao-xabacadabra-cover.jpg
 tags: ["xabologia"]
 date: 2018-06-10

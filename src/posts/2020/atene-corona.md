@@ -3,6 +3,7 @@ layout: postita
 title: "Atene e la Grecia ai tempi del Corona"
 subtitle: "Diari della Quarantena #2"
 sommario: "Molte volte ho pensato di scrivere della mia esperienza greca"
+seoDescription: "Diari della quarantena: Atene e la Grecia ai tempi del coronavirus, raccontate da un italiano che ci vive da otto mesi e si ritrova chiuso in casa."
 immagine: /img/archivio/xabologia/atene-corona-cover.jpg
 tags: ["xabologia"]
 date: 2020-03-21

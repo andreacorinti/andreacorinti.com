@@ -3,6 +3,7 @@ layout: postita
 title: "Cosa ne penso dei trailer di Final Fantasy XVI"
 subtitle: "Fantasie Finali poco fantasiose"
 sommario: "Ho scritto cosa ne penso nel titolo per un paio di motivi."
+seoDescription: "Cosa ne penso dei trailer di Final Fantasy XVI: impressioni personali da vecchio fan, tra combattimento action, evocazioni spettacolari e ambientazione già vista."
 immagine: /img/archivio/videogiochi/final-fantasy-xvi-cover.jpg
 tags: ["videogiochi"]
 date: 2023-05-02

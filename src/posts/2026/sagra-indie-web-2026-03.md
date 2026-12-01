@@ -3,6 +3,7 @@ layout: postita
 title: "Sagra IndieWeb 2026 - Marzo"
 subtitle: "Videogiochi"
 sommario: "Terzo appuntamento della Sagra, con il tema videogiochi scelto da Alessio!"
+seoDescription: "Sagra IndieWeb di marzo 2026, tema videogiochi: perché è difficile ragionarci sopra, Giochi Troppo!, la Miyoo Mini Plus e Final Fantasy VII per l'ennesima volta."
 immagine: https://static.wikia.nocookie.net/finalfantasy/images/5/5c/Ff6mogart.jpg/
 tags: ["internet"]
 date: 2026-03-09

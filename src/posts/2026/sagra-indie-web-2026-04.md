@@ -3,6 +3,7 @@ layout: postita
 title: "Sagra IndieWeb 2026 - Aprile"
 subtitle: "Sovranità digitale"
 sommario: "Quarto appuntamento della Sagra, con il tema Sovranità Digitale scelto da Gilberto"
+seoDescription: "Sagra IndieWeb di aprile 2026, tema sovranità digitale: quanto Italia ed Europa dipendono da USA e Cina, l'illusione della connessione e un'UE che compra Telegram."
 immagine: /img/archivio/internet/sagra-indie-web-2026-04-cover.jpg
 tags: ["internet"]
 date: 2026-04-13

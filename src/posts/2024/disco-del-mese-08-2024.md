@@ -3,6 +3,7 @@ layout: postita
 title: "Disco del Mese - Agosto 2024"
 subtitle: "Dark Tranquillity - Endtime Signal"
 sommario: "Eh che ci volete fare, ogni tanto il mio animo da fanboy salta fuori."
+seoDescription: "Disco del Mese di agosto 2024: Endtime Signal dei Dark Tranquillity, candidato disco dell'anno, più Blind Guardian rivisitati e Smashing Pumpkins."
 immagine: /img/archivio/musica/disco-del-mese-08-2024-cover.jpg
 tags: ["musica"]
 date: 2024-08-26

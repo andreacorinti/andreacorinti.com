@@ -3,6 +3,7 @@ layout: postita
 title: "Disco del Mese - Gennaio 2025"
 subtitle: "The Halo Effect - March Of The Unheard"
 sommario: "E si riparte con il 2025! Chissà per quanto proseguirò con 'sta rubrica?"
+seoDescription: "Disco del Mese di gennaio 2025: March of the Unheard dei The Halo Effect, melodeath di Göteborg con gli ex In Flames, più Century, Avatarium, Tremonti ed Elyose."
 immagine: /img/archivio/musica/disco-del-mese-01-2025-cover.jpg
 tags: ["musica"]
 date: 2025-01-24
