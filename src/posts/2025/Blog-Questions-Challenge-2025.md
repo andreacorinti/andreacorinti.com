@@ -4,6 +4,7 @@ lang: it-IT
 title: "Blog Questions Challenge 2025"
 subtitle: "Like good ol'times!" 
 sommario: "Don't be scared by the length of this post! For convenience, I made it both in Italian and English. "
+seoDescription: "La mia Blog Questions Challenge 2025, in inglese e italiano: perché ho iniziato a bloggare, 11ty, le piattaforme di prima, come e quando scrivo e il futuro."
 immagine: /img/night-garden.jpg
 tags: ["xabologia"]
 date: 2025-02-03

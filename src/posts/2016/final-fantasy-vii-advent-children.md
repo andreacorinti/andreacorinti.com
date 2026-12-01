@@ -3,6 +3,7 @@ layout: postita
 title: "Final Fantasy VII - Advent Children"
 subtitle: "Storia di un amore deluso"
 sommario: "Prima di tutto la verità: Advent Children è un pessimo film. Ma questa, intendiamoci, è la verità del senno di poi."
+seoDescription: "Final Fantasy VII: Advent Children, storia di un amore deluso: un pessimo film, ma cosa ha rappresentato per un paio di generazioni di fan, tra hype e attesa."
 immagine:  /img/archivio/film-serie/final-fantasy-vii-advent-children-cover.jpg
 tags: ["film-serie"]
 date: 2016-11-08

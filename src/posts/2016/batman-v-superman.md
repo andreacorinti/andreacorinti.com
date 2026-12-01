@@ -3,6 +3,7 @@ layout: postita
 title: "Batman V Superman"
 subtitle: "Recensione"
 sommario: "Checché ne dica Marvel Studios, la vera Civil War s'è scatenata tra gli spettatori di questo film..."
+seoDescription: "Recensione di Batman v Superman: né capolavoro né disastro, tra l'accanimento della critica, Cavill, Affleck, Eisenberg, Wonder Woman e il «momento terrone»."
 immagine: /img/archivio/film-serie/batman-v-superman-cover.jpg
 tags: ["film-serie"]
 date: 2016-03-30

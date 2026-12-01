@@ -3,6 +3,7 @@ layout: postita
 title: "Perché il nuovo Ducktales è più bello dell'originale"
 subtitle: "Accio forconi!"
 sommario: "Al netto delle strizzate d'occhio alla pseudo-gioventù il reboot di Ducktales è davvero bello."
+seoDescription: "Perché il nuovo DuckTales del 2017 è più bello dell'originale del 1987: personaggi, strizzate d'occhio ai fan e Cuordipietra Famedoro. Accio forconi!"
 immagine: /img/archivio/film-serie/ducktales-reboot-cover.jpg
 tags: ["film-serie"]
 date: 2018-05-07

@@ -7,6 +7,7 @@ title: In the Fediverse I would like
 subtitle: my Fediverse thoughts for 2024
 immagine: /img/archivio/internet/what-i-want-from-fediverse-cover.jpg
 sommario: "2023 is coming to an end and I personally believe it has been one of the best internet years in a long time..."
+seoDescription: "What I'd like from the Fediverse in 2024: after leaving Facebook and Twitter, why 2023 was one of the best internet years in ages, the numbers and what comes next."
 date: 2023-12-29
 ---
 

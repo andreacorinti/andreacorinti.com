@@ -3,6 +3,7 @@ layout: postita
 title: "Romanzo Quirinale 2022"
 subtitle: "Dite ad Asuka Meloni di stare attenta a Shinji Salvini"
 sommario: "Appunti sparsi, più che altro per il me stesso del futuro, ma se qualcuno vuole favorire non faccia complimenti."
+seoDescription: "Romanzo Quirinale 2022: appunti sparsi sull'elezione del Presidente della Repubblica e su come l'hanno giocata Conte, Di Maio, Letta, Meloni, Renzi e Salvini."
 immagine: /img/archivio/xabologia/qurinale-2022-cover.jpg
 tags: ["xabologia"]
 date: 2022-01-30

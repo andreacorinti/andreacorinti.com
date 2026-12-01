@@ -3,6 +3,7 @@ layout: postita
 title: "Esplorando Final Fantasy IX"
 subtitle: "Il mio ritorno a Gaia in FFIX Remastered"
 sommario: "Molto spesso mi ritrovo a fare un discorso che suona più o meno così: I Final Fantasy dell'era Playstation..."
+seoDescription: "Esplorando Final Fantasy IX Remastered: il mio ritorno a Gaia in una galleria di screenshot, perché i Final Fantasy PlayStation mettevano in scena universi."
 immagine: /img/archivio/videogiochi/final-fantasy-ix-remastered-cover.jpg
 tags: ["videogiochi"]
 date: 2016-12-24

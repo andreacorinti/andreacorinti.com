@@ -3,6 +3,7 @@ layout: postita
 title: "Pixel Art is Awesome!"
 subtitle: "In difesa dei pixel"
 sommario: "Essere retrogamer vuol dire moltissime cose. Prima di tutto provare un amore viscerale e nostalgico..."
+seoDescription: "Pixel art is awesome: in difesa dei pixel e dei retrogamer, contro il solito «che grafica di merda, perché ci giochi?». Perché la pixel art sa ancora affascinare."
 immagine: /img/archivio/videogiochi/pixel-art-cover.jpg
 tags: ["videogiochi"]
 date: 2013-03-16

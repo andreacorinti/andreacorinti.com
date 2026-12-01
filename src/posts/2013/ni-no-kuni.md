@@ -3,6 +3,7 @@ layout: postita
 title: "Ni no Kuni"
 subtitle: "Recensione"
 sommario: "Sintetizzandola in breve, potrei dire da subito che Ni no Kuni è la testimonianza vivente dell'..."
+seoDescription: "Recensione di Ni no Kuni, il JRPG di Level-5 e Studio Ghibli: una fiaba old school e un capolavoro audiovisivo, con qualche crollo narrativo. Da non perdere."
 immagine: /img/archivio/videogiochi/ni-no-kuni-cover.jpg
 tags: ["videogiochi"]
 date: 2013-05-15

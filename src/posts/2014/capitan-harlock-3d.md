@@ -3,6 +3,7 @@ layout: postita
 title: "Capitan Harlock 3d"
 subtitle: "Recensione"
 sommario: "Leggendario è uno di quei tanti aggettivi andati svalutandosi nel corso degli anni..."
+seoDescription: "Recensione di Capitan Harlock 3D, il film più costoso della Toei Animation: non all'altezza del maestro Matsumoto, ma almeno non lo sputtana. E il 3D non serve."
 immagine: /img/archivio/film-serie/capitan-harlock-3d-cover.jpg
 tags: ["film-serie"]
 date: 2014-01-03

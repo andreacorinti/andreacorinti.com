@@ -3,6 +3,7 @@ layout: postita
 title: "Narcos"
 subtitle: "Recensione S1"
 sommario: "Una delle Serie TV / Crime Movie / Biografie più solide, intense e ben dirette che io abbia mai visto negli ultimi anni"
+seoDescription: "Recensione della prima stagione di Narcos: Wagner Moura è Pablo Escobar, José Padilha alla regia. Una delle serie crime più solide e intense degli ultimi anni."
 immagine: /img/archivio/film-serie/narcos-cover.jpg
 tags: ["film-serie"]
 date: 2015-11-29

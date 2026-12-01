@@ -3,6 +3,7 @@ layout: postita
 title: "Suburra"
 subtitle: "Recensione"
 sommario: "l'estetica di Sollima è uno spettacolo meraviglioso, complice la bravura di un ottimo Paolo Carnera alla fotografia..."
+seoDescription: "Recensione di Suburra di Stefano Sollima: Mafia Capitale vista al cinema, un'estetica spettacolare, la romanità e un genere che finalmente torna sul grande schermo."
 immagine: /img/archivio/film-serie/suburra-cover.jpg
 tags: ["film-serie"]
 date: 2015-10-22

@@ -3,6 +3,7 @@ layout: postita
 title: "Baldur’s Gate III"
 subtitle: "Colpisci agli occhi, Boo! COLPISCI AGLI OCCHI! AAAAAAAAAARGH!"
 sommario: "Per me, è molto complicato parlare di Baldur's Gate III. E sto pure alla seconda run!"
+seoDescription: "Baldur's Gate 3 dopo più di 100 ore e una seconda run: il gioco che porta Dungeons & Dragons nei videogiochi meglio di tutti. E mi ha fatto giocare troppo."
 immagine: /img/archivio/videogiochi/baldurs-gate-3-cover.jpg
 tags: ["videogiochi"]
 date: 2024-02-28

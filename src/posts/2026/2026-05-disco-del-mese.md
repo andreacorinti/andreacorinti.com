@@ -3,6 +3,7 @@ layout: postita
 title: "Disco del Mese - Maggio 2026"
 subtitle: "Devin Townsend - The Moth"
 sommario: "Devin è tornato! E questa volta l'ho trovato meno overprodotto rispetto agli ultimi dischi (per fortuna!)"
+seoDescription: "Disco del Mese di maggio 2026: The Moth di Devin Townsend, prog orchestrale con Anneke, più Lunar Shadow, Panopticon, Night Vigil e A Dream of Poe."
 immagine: /img/archivio/musica/2026-05-disco-del-mese-cover.avif
 tags: ["musica"]
 date: 2026-06-01

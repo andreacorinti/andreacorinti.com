@@ -3,6 +3,7 @@ layout: postita
 title: "Anarchia e Corona Virus"
 subtitle: "Diari della Quarantena #4"
 sommario: "Potevo attraversare litri e litri di corallo per raggiungere un posto che si chiamasse Anarchia"
+seoDescription: "Diari della quarantena: anarchia e coronavirus. Da Bakunin e De André al dubbio, perché il rispetto delle regole oggi conta, anche per chi si sente anarchico."
 immagine: /img/archivio/xabologia/corona-anarchia-cover.jpg
 tags: ["xabologia"]
 date: 2020-03-24

@@ -3,6 +3,7 @@ layout: postita
 title: "Cuphead"
 subtitle: "Un vero assaggio di Next-gen"
 sommario: "Niente recensione e/o altri termini altisonanti. Solo qualche piccolo appunto, quasi solo squisitamente tecnico..."
+seoDescription: "Cuphead, un vero assaggio di next-gen: appunti tecnici su un gioco indistinguibile da un vecchio cartone animato, che vende un milione di copie in due settimane."
 immagine: /img/archivio/videogiochi/cuphead-cover.jpg
 tags: ["videogiochi"]
 date: 2017-10-16

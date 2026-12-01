@@ -3,6 +3,7 @@ layout: postita
 title: "Grandia 2"
 subtitle: "Recensione"
 sommario: "La serie di JRPG Grandia è composta da tre episodi ufficiali più vari spin-off, ma è opportuno considerare..."
+seoDescription: "Recensione di Grandia 2, il JRPG nato su Dreamcast: Valmar, gameplay, grafica, localizzazione e le parentele con Final Fantasy X. Dall'archivio di Cetramod."
 immagine: /img/archivio/videogiochi/grandia-2-cover.jpg
 tags: ["videogiochi"]
 date: 2013-02-18

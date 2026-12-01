@@ -3,6 +3,7 @@ layout: postita
 title: "Dark Mode"
 subtitle: "Diari della Seconda Ondata #1"
 sommario: "In un impeto di crisi da pseudo-secondo lockdown, nel cuore della notte con sveglia presto per lavoro"
+seoDescription: "Diari della seconda ondata: in piena notte, tra un lockdown e l'altro, ho deciso che il mio sito torna scuro. Scritte chiare su sfondo nero, come piace a me."
 immagine: /img/archivio/internet/dark-mode-cover.jpg
 tags: ["internet"]
 date: 2020-10-10

@@ -3,6 +3,7 @@ layout: postita
 title: "Parlare di tutto su Internet"
 subtitle: "Un'analisi spiccia dell'evoluzione della comunicazione su Internet"
 sommario: "Da quando sono entrato a far parte di Livello Segreto quasi un anno fa...Ma un attimo, facciamo un passo indietro..."
+seoDescription: "Parlare di tutto su internet: dai forum ai social fino a Mastodon e Livello Segreto, perché abbiamo condiviso troppo e non serve dire la nostra su ogni tema caldo."
 immagine: /img/archivio/internet/parlare-di-tutto-cover.jpg
 tags: ["internet"]
 date: 2023-10-24

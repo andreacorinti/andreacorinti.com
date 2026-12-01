@@ -3,6 +3,7 @@ layout: postita
 title: "Disco del Mese - Settembre 2026"
 subtitle: "Dreadnought - Wars of Spirit // Wards of Light"
 sommario: "Il disco del mese va ai Dreadnought con Wars of Spirit // Wards of Light: prog metal, folk e atmosfere psichedeliche!"
+seoDescription: "Disco del Mese di settembre 2026: Wars of Spirit // Wards of Light dei Dreadnought, prog metal, folk e psichedelia, più Green Lung, Russian Circles e altri."
 immagine: /img/archivio/musica/2026-09-disco-del-mese-cover.jpg
 tags: ["musica"]
 date: 2026-09-24

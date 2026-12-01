@@ -3,6 +3,7 @@ layout: postita
 title: "Metallica - Hardwired... to Self-Destruct"
 subtitle: "Recensione"
 sommario: "Recensione personale, senza conservanti (ma un po' d'olio di palma) dell'ultimo disco dei Metallica"
+seoDescription: "Recensione di Hardwired... to Self-Destruct dei Metallica, traccia per traccia, da fan di tutto ciò che viene prima del Black Album: si ascolta bene, ma non resta."
 immagine: /img/archivio/musica/metallica-hardwired-to-self-destruct-cover.jpg
 tags: ["musica"]
 date: 2016-11-21

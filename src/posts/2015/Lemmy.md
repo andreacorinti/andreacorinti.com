@@ -3,6 +3,7 @@ layout: postita
 title: "Lemmy"
 subtitle: Nice guy after all
 sommario: "Non è facile. Continuo a scrivere frasi su frasi solo per poi massacrare il tasto backspace e cancellarle."
+seoDescription: "È morto Lemmy Kilmister dei Motörhead, a settant'anni appena compiuti: il ricordo a caldo di un metallaro col groppo in gola, come se fosse morto un supereroe."
 tags: ["musica"]
 date: 2015-12-29
 immagine: /img/archivio/musica/lemmy-cover.jpg

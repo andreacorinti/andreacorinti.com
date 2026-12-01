@@ -3,6 +3,7 @@ layout: postita
 title: "Fenomenologia di Hazbin Hotel"
 subtitle: ""
 sommario: "Tenterò di essere breve. In realtà volevo limitarmi a un post su Livello Segreto ma..."
+seoDescription: "Fenomenologia di Hazbin Hotel: da pilota indie su YouTube di Vivienne Medrano a serie Amazon di successo, un'opera dal basso che ridefinisce il suo mercato."
 immagine: /img/archivio/film-serie/hazbin-hotel-cover.jpg
 tags: ["film-serie"]
 date: 2024-02-02

@@ -3,6 +3,7 @@ layout: postita
 title: "Animali Fantastici e dove trovarli"
 subtitle: "Recensione"
 sommario: "Partiamo subito con le cose importanti. Senza girarci troppo attorno, Animali Fantastici è un film splendido...."
+seoDescription: "Recensione di Animali fantastici e dove trovarli: un film splendido e un prequel di Harry Potter che vive di vita propria, nell'America tra le due guerre."
 immagine: /img/archivio/film-serie/animali-fantastici-e-dove-trovarli-cover.jpg
 tags: ["film-serie"]
 date: 2016-11-20

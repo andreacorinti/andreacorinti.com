@@ -3,6 +3,7 @@ layout: postita
 title: "La Lezione di Vikings"
 subtitle: "Il tempo come strumento narrativo"
 sommario: "Nessuno Spoiler, tranquilli: solo qualche generica osservazione sparsa nel pieno della quarta stagione."
+seoDescription: "La lezione di Vikings, senza spoiler: il tempo come strumento narrativo, la storia resa sexy, la palude di Game of Thrones e le battaglie migliori della tv."
 immagine: /img/archivio/film-serie/serie-tv-vikings-cover.jpg
 tags: ["film-serie"]
 date: 2017-01-08

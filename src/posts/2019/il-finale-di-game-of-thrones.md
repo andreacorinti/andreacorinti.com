@@ -3,6 +3,7 @@ layout: postita
 title: "Il finale di Game of Thrones"
 subtitle: "Attenzione: questo post contiene SPOILER."
 sommario: "Game of Thrones è uno dei pochi memorabili lasciti di un’epoca priva di memoria e perennemente schiacciata sull’oggi."
+seoDescription: "Il finale di Game of Thrones (spoiler): un epilogo spento e telefonato, con Tyrion unico a salvarsi e una fretta che si sente dallo sbarco di Daenerys a Westeros."
 immagine: /img/archivio/film-serie/il-finale-di-game-of-thrones-cover.jpg
 tags: ["film-serie"]
 date: 2019-05-20

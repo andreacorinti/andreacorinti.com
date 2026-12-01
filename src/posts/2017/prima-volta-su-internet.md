@@ -3,6 +3,7 @@ layout: postita
 title: "La prima volta su internet"
 subtitle: "Voi vi ricordate come siete capitati su Internet per la prima volta ?"
 sommario: "Anche se non sembra, uno dei temi fondanti di questo sito è sempre stato La Storia di Internet."
+seoDescription: "Vi ricordate la prima volta su internet? La mia, tra videogiochi e Topolino, e perché saremo gli ultimi a ricordare com'era il mondo prima del web."
 immagine: /img/archivio/internet/prima-volta-su-internet-cover.jpg
 tags: ["internet"]
 date: 2017-06-19

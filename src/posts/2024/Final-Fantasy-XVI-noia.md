@@ -3,6 +3,7 @@ layout: postita
 title: "La Noia di Final Fantasy XVI"
 subtitle: "Una corona di spine sarà l'Eikon per la mia festa "
 sommario: "Sì, il titolo di questo post è un featuring immaginario tra Angelina Mango e Final Fantasy XVI, perdonatemi."
+seoDescription: "La noia di Final Fantasy XVI: né schifo né capolavoro. Riflessioni su trama, gameplay e futuro della serie, e su una Square Enix senza una linea editoriale."
 immagine: /img/archivio/videogiochi/final-fantasy-xvi-noia-cover.jpg
 tags: ["videogiochi"]
 date: 2024-04-09

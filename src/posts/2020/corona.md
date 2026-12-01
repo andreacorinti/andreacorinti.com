@@ -3,6 +3,7 @@ layout: postita
 title: "Corona Virus"
 subtitle: "Diari della Quarantena"
 sommario: "È un periodo terribile e molto strano, di cui credo avremo la giusta misura solo quando l'emergenza sarà terminata"
+seoDescription: "Diari della quarantena: il coronavirus vissuto da italiano e lombardo che vive all'estero, in Grecia, tra ansia per la famiglia, smart working e tempi di magra."
 immagine: /img/archivio/xabologia/corona-cover.svg
 tags: ["xabologia"]
 date: 2020-03-20

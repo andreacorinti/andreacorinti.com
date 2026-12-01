@@ -4,6 +4,7 @@ title: "David Bowie"
 subtitle: "Can you hear me, Major Tom?"
 sommario: "Sono un po' scosso.
 Sembra che questo blog stia diventando una sorta di enorme necrologio..."
+seoDescription: "Addio David Bowie, poco dopo Lemmy e appena uscito Blackstar: Ziggy Stardust, il Duca Bianco e un nome con cui si può riassumere tutto ciò che è creatività."
 immagine: /img/archivio/musica/david-bowie-cover.jpg
 tags: ["musica"]
 date: 2016-01-11

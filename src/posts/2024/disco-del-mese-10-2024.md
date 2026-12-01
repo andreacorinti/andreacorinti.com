@@ -3,6 +3,7 @@ layout: postita
 title: "Disco del Mese - Ottobre 2024"
 subtitle: "Lazer Club - A Summer Story"
 sommario: "Prima di tutto vorrei esordire con una menzione speciale in memoria del buon Paul Di'Anno..."
+seoDescription: "Disco del Mese di ottobre 2024: A Summer Story dei Lazer Club, più Metaphor: ReFantazio, Blood Incantation, Wintersun, Ensiferum e un ricordo di Paul Di'Anno."
 immagine: /img/archivio/musica/disco-del-mese-10-2024-cover.jpg
 tags: ["musica"]
 date: 2024-10-24

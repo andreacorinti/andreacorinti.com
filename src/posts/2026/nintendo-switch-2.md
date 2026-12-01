@@ -3,6 +3,7 @@ layout: postita
 title: "Switch 2 e il mio ritorno da Nintendo"
 subtitle: "Disclaimer: Questo post non è pagato da Nintendo (purtroppo)"
 sommario: "Lo scorso aprile ho comprato una Nintendo Switch 2. E sì, mentre lo scrivo mi sto dicendo da solo e sti cazzi?"
+seoDescription: "Switch 2 e il mio ritorno da Nintendo dopo anni di PC e Steam Deck: prezzi, cartucce fisiche e DRM, e un gusto per il gioco che credevo legato al retrogaming."
 immagine: /img/archivio/videogiochi/nintendo-switch-2-cover.png
 tags: ["videogiochi"]
 date: 2026-07-03

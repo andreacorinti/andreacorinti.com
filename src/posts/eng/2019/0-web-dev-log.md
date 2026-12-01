@@ -7,6 +7,7 @@ title: "Html Lang [WebDev Log 0]"
 subtitle: a simple & dirty cheap trick in yaml
 immagine: /img/yaml.png
 sommario: "Now, as you may have noticed, I'm developing my site in a strange mix between Italian and English pages..."
+seoDescription: "WebDev Log 0: a quick and dirty trick to set the HTML lang attribute per page from the YAML front matter in 11ty, for a site that mixes Italian and English posts."
 date: 2019-01-14
 ---
 

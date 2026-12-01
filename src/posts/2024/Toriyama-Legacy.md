@@ -3,6 +3,7 @@ layout: postita
 title: "La Legacy di Akira Toriyama"
 subtitle: "Fushigi na yume o mi ni yukouuuuuuuu"
 sommario: "Ho aspettato un po' prima di metabolizzare la morte di Akira Toriyama e scriverne qui."
+seoDescription: "L'eredità di Akira Toriyama: da Dragon Ball, religione dei bambini italiani anni '90, a Chrono Trigger e Dragon Quest. Un ricordo messo in fila di notte."
 immagine: /img/archivio/film-serie/toriyama-legacy-cover.jpg
 tags: ["film-serie"]
 date: 2024-04-04

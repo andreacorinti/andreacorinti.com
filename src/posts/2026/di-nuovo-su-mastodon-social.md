@@ -3,6 +3,7 @@ layout: postita
 title: "Di nuovo su mastodon.social?"
 subtitle: "Ancora tu?"
 sommario: "Da quasi un anno oramai sono su misskey.social e devo dire che è un'ottima esperienza fediversica..."
+seoDescription: "Di nuovo su mastodon.social? Dopo quasi un anno su Misskey, bello ma sempre con le stesse persone, torno sull'istanza grande per discutere con gente nuova."
 immagine: /img/di-nuovo-su-mastodon-social/misskey-mastodon-revoy.jpg
 tags: ["internet"]
 date: 2026-10-31

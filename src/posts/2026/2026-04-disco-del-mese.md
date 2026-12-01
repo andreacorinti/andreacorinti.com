@@ -3,6 +3,7 @@ layout: postita
 title: "Disco del Mese - Aprile 2026"
 subtitle: "Miserere Luminis - Sidera"
 sommario: "Aprile per me lo vincono i Miserere Luminis con Sidera, Black metal atmosferico e francofono (ma dal Québec!)"
+seoDescription: "Disco del Mese di aprile 2026: Sidera dei Miserere Luminis, black metal atmosferico dal Québec, più Spirit Adrift, Green Carnation e Crippled Black Phoenix."
 immagine: /img/archivio/musica/2026-04-disco-del-mese-cover.avif
 tags: ["musica"]
 date: 2026-04-27

@@ -7,6 +7,7 @@ title: English is the language of freedom
 subtitle: but I'm pretty bad at writing in it
 immagine: /img/english.jpg
 sommario: "Yep, my English it's not so great awright. But I must improve and, if you're a fella non-native speaker, so should you."
+seoDescription: "English is the language of freedom, even if I'm pretty bad at writing in it: why non-native speakers should practice it, beyond school, work and Netflix."
 date: 2018-12-07
 ---
 

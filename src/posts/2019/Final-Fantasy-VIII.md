@@ -3,6 +3,7 @@ layout: postita
 title: "Final Fantasy VIII"
 subtitle: "Una dichiarazione d'amore"
 sommario: "Final Fantasy VIII per me è l'esperienza videoludica più bella, intensa e suggestiva di sempre."
+seoDescription: "Final Fantasy VIII, una dichiarazione d'amore: per me l'esperienza videoludica più bella e intensa di sempre, tra nostalgia, infanzia e vecchia scuola dei JRPG."
 immagine:  /img/archivio/videogiochi/final-fantasy-viii-cover.jpg
 tags: ["videogiochi"]
 date: 2019-06-17

@@ -8,6 +8,7 @@ subtitle: And fans deserve it
 immagine: /img/archivio/videogiochi/final-fantasy-vii-remake-is-bad-cover.jpg
 date: 2021-12-28
 sommario: "If Stairway to Heaven were to be released tomorrow, would it still be the Stairway to Heaven we know?"
+seoDescription: "Final Fantasy VII Remake is bad, and fans deserve it: why a remake can never be what the 1997 original was, just like a Stairway to Heaven released today."
 medium: https://xab.medium.com/final-fantasy-vii-remake-is-bad-b9d63497540a
 ---
 

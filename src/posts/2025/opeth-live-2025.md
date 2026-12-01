@@ -3,6 +3,7 @@ layout: postita
 title: "Opeth - Live all'Alcatraz di Milano 2025"
 subtitle: "resoconto"
 sommario: "Il problema di gruppi con una decennale storia alle spalle è che c'è una discografia sterminata da cui attingere..."
+seoDescription: "Opeth all'Alcatraz di Milano, ottobre 2025: il resoconto di un concerto meraviglioso, la scaletta tra brani nuovi e classici, e il gruppo spalla Paatos."
 immagine: /img/opeth-2025.jpg
 tags: ["musica"]
 date: 2025-10-07

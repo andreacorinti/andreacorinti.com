@@ -3,6 +3,7 @@ layout: postita
 title: "Albavilla"
 subtitle: "Le mie città #1"
 sommario: "Ho deciso di scrivere qualche riga sui luoghi dove ho vissuto, una sorta di origin story da personaggio dei fumetti"
+seoDescription: "Le mie città, Albavilla: il paese di 6000 anime nel Comasco dove sono cresciuto, tra crotti, castagne e montagna, lontanissimo dalla Milano che tutti immaginano."
 immagine: /img/archivio/xabologia/luoghi-albavilla-cover.jpg
 tags: ["xabologia"]
 date: 2020-06-17

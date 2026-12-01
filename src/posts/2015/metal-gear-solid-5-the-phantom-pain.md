@@ -3,6 +3,7 @@ layout: postita
 title: "Metal Gear Solid 5 - The Phantom Pain"
 subtitle: "recensione"
 sommario: "Il mio personale diario di viaggio nelle lande dell'ultimo capitolo di Metal Gear Solid."
+seoDescription: "Metal Gear Solid V: The Phantom Pain, diario di viaggio in tre tappe: Afghanistan, cassette e open world, un gameplay che dà dipendenza e una trama che manca."
 immagine: /img/archivio/videogiochi/metal-gear-solid-5-the-phantom-pain-cover.jpg
 tags: ["videogiochi"]
 date: 2015-09-02

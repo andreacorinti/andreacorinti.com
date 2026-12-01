@@ -3,6 +3,7 @@ layout: postita
 title: "Elezioni Politiche 2022"
 subtitle: "Commentino"
 sommario: "Stiamo all'oggi: dire e condividere che la Meloni è una fascista mascherata a cosa serve?"
+seoDescription: "Elezioni politiche 2022, un commento: dire che Giorgia Meloni è fascista non serve, bisogna parlare con chi la vota. Il risultato non mi piace ma è giusto."
 immagine: /img/archivio/xabologia/elezioni-politiche-2022-cover.jpg
 tags: ["xabologia"]
 date: 2022-09-26

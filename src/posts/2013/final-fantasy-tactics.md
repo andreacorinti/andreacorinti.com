@@ -3,6 +3,7 @@ layout: postita
 title: "Final Fantasy Tactics"
 subtitle: "Recensione"
 sommario: "Final Fantasy Tactics è uno spin-off della celeberrima serie, dato alle stampe nel 1998..."
+seoDescription: "Recensione di Final Fantasy Tactics, lo spin-off Squaresoft del 1998 mai arrivato in Europa su PlayStation: la Final Fantasy più aurea, il gameplay e l'eredità."
 immagine: /img/archivio/videogiochi/final-fantasy-tactics-cover.jpg
 tags: ["videogiochi"]
 date: 2013-05-10

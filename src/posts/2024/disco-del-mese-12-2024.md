@@ -3,6 +3,7 @@ layout: postita
 title: "Disco del Mese - Dicembre 2024"
 subtitle: "Akira Yamaoka - SILENT HILL 2 ORIGINAL SOUNDTRACK -2024-"
 sommario: "E siamo arrivati alla fine del 2024! Confesso di essere impressionato dalla mia costanza..."
+seoDescription: "Disco del Mese di dicembre 2024: la nuova colonna sonora di Silent Hill 2 di Akira Yamaoka, più The Old Dead Tree, Alberto Rigoni e Forndom. Fine anno di rubrica."
 immagine: /img/archivio/musica/disco-del-mese-12-2024-cover.jpg
 tags: ["musica"]
 date: 2024-12-18

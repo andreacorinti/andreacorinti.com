@@ -3,6 +3,7 @@ layout: postita
 title: "Pearl Jam – Lightning Bolt"
 subtitle: "Recensione senza impegno"
 sommario: "Eddie Vedder inizia ad andare per la cinquantina, e questo mi porta a sentire l'infanzia più remota e lontana..."
+seoDescription: "Recensione senza impegno di Lightning Bolt dei Pearl Jam: Eddie Vedder verso i cinquanta, gli spettri del grunge, il blues e una Future Days bellissima."
 immagine:  /img/archivio/musica/pearl-jam-lightning-bolt-cover.jpg
 tags: ["musica"]
 date: 2013-10-06

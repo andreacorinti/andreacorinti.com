@@ -3,6 +3,7 @@ layout: postita
 title: "Disco del Mese - Luglio 2025"
 subtitle: "Wytch Hazel – V: Lamentation"
 sommario: "Luglio sorprendentemente ricco per essere stato così mortalmente torrido e incasinato..."
+seoDescription: "Disco del Mese di luglio 2025: V: Lamentation dei Wytch Hazel, hard rock che suona come nel 1978, più Calva Louise, King Witch, Arch Echo e We Lost the Sea."
 immagine: /img/archivio/musica/disco-del-mese-07-2025-cover.jpg
 tags: ["musica"]
 date: 2025-07-20

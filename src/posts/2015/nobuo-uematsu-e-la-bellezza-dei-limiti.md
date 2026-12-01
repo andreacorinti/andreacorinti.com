@@ -3,6 +3,7 @@ layout: postita
 title: "Nobuo Uematsu e la bellezza dei limiti"
 subtitle: "Il compositore di Final Fantasy e qualche riflessione"
 sommario: "Essendo un retrogamer, ci penso spesso. Avendo un rapporto conflittuale con il videogame moderno, ci rimugino molto..."
+seoDescription: "Nobuo Uematsu e la bellezza dei limiti: il compositore di Final Fantasy e la musica nata dai pochi suoni di NES e SNES. Perché i limiti spingono la creatività."
 immagine: /img/archivio/musica/nobuo-uematsu-e-la-bellezza-dei-limiti-cover.jpg
 tags: ["musica"]
 date: 2015-09-24

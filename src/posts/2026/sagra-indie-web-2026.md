@@ -3,6 +3,7 @@ layout: postita
 title: "Sagra IndieWeb 2026 - Gennaio"
 subtitle: "prova prova sah sah"
 sommario: "Oh primo post del 2026, buon anno! In realtà questa è una bloggata di risposta a quanto scriveva il buon Ed..."
+seoDescription: "Sagra IndieWeb di gennaio 2026: alternativo a cosa? Il web indipendente, i suoi numeri, i problemi veri e la responsabilità di chi ci scrive, in risposta a Ed."
 immagine: /img/archivio/internet/sagra-indie-web-2026-cover.jpg
 tags: ["internet"]
 date: 2026-01-03

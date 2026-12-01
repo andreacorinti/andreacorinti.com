@@ -3,6 +3,7 @@ layout: postita
 title: "I Cavalieri dello Zodiaco - La Leggenda del Grande Tempio"
 subtitle: "Recensione"
 sommario: "Altrimenti detto Saint Seiya - Legend of the Sanctuary. Ossia Malessere, tanto malessere."
+seoDescription: "Recensione de I Cavalieri dello Zodiaco: La leggenda del Grande Tempio, il film Toei in CGI su Saint Seiya: armature oscene e tanto malessere, pro e contro."
 immagine: /img/archivio/film-serie/cavalieri-dello-zodiaco-cover.jpg
 tags: ["film-serie"]
 date: 2015-01-13

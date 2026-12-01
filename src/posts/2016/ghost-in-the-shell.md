@@ -3,6 +3,7 @@ layout: postita
 title: "Ghost in the Shell"
 subtitle: "Una veloce panoramica"
 sommario: "È dal 2013, quando ho aperto questo blog, che vorrei scrivere qualcosa a riguardo. Pure prima, in verità..."
+seoDescription: "Ghost in the Shell, una panoramica veloce: i manga di Masamune Shirow, il film di Oshii, Stand Alone Complex e il live action con Scarlett Johansson in arrivo."
 immagine: /img/archivio/film-serie/ghost-in-the-shell-cover.jpg
 tags: ["film-serie"]
 date: 2016-11-13

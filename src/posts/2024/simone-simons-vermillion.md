@@ -3,6 +3,7 @@ layout: postita
 title: "Simone Simons - Vermillion"
 subtitle: "PS al solito disco del mese"
 sommario: "Allora, Vermillion è uscito il 23 Agosto quindi sto barando e mettendo una pezza sul solito post mensile..."
+seoDescription: "Vermillion, il disco solista di Simone Simons degli Epica: quasi uno spin-off di Ayreon con Arjen Lucassen, più prog che symphonic. Non è il disco dell'anno, ma è bello."
 immagine: /img/archivio/musica/simone-simons-vermillion-cover.jpg
 tags: ["musica"]
 date: 2024-08-28

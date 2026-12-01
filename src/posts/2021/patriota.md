@@ -3,6 +3,7 @@ layout: postita
 title: "La Patria è un'invenzione - Martìn (Hache)"
 subtitle: "Colui che si sente patriota, che crede di appartenere ad un paese, è un tarato mentale."
 sommario: "Colui che si sente patriota, che crede di appartenere ad un paese, è un tarato mentale."
+seoDescription: "«La patria è un'invenzione»: il monologo di Martín (Hache) sul patriottismo, tradotto in italiano con l'originale in spagnolo. Il tuo paese sono i tuoi amici."
 immagine: /img/archivio/xabologia/patriota-cover.jpg
 lang: it-IT
 tags: ["xabologia"]
