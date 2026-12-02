@@ -205,10 +205,9 @@ export async function fediverseIdentities(timeoutMs = 8000) {
 }
 
 // Commenti solo se ci sono: il blocco parte invisibile (startHidden) e
-// compare (settleComments) solo se nel thread c'è almeno un messaggio di
-// qualcun altro (non .is-mine, cioè non mio). Senza risposte, o se il
-// caricamento fallisce, resta nascosto insieme alla sua <section>: i
-// commenti arrivano quando il post è fresco, non mesi dopo dal blog.
+// compare (settleComments) appena nel thread c'è almeno una risposta,
+// comprese le mie (.is-mine). Senza risposte, o se il caricamento
+// fallisce, resta nascosto insieme alla sua <section>.
 function commentBox(host) {
   return host.closest(".comments-bluesky, .comments-fediverse") || host;
 }
@@ -218,8 +217,8 @@ export function startHidden(host) {
 }
 
 export function settleComments(host) {
-  const altri = host.querySelectorAll(".mastodon-comment:not(.is-mine), .misskey-comment:not(.is-mine)").length;
-  if (altri > 0) {
+  const risposte = host.querySelectorAll(".mastodon-comment, .misskey-comment").length;
+  if (risposte > 0) {
     host.classList.remove("comments-pending");
     commentBox(host).hidden = false;
   } else {
