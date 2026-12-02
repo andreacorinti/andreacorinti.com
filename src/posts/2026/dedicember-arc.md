@@ -50,7 +50,7 @@ I siti personali ci sono ancora, eh: solo che vanno cercati, e iniziative come q
 
 Quindi Arc, se mi leggi: il primo post è sempre il più difficile, il secondo te l'ho appena scritto io 😏
 
-<small>_Questo post fa parte di [Dedicember](https://robertbirming.com/dedicember/): grazie a Robert per l'idea!_</small>
+<small>_Questo post fa parte di [Dedicember](https://robertbirming.com/dedicember/): grazie a Robert per l'idea! Qui trovate [la lista di tutti i post dell'iniziativa](https://robertbirming.com/dedicember/#dedicember-posts), per scoprire altri blog da seguire._</small>
 
 <p><a href="https://robertbirming.com/dedicember/"><img src="/img/dedicember-2026/dedicember-pine.png" alt="Bottoncino di Dedicember: «this one's for you, dedicember»" width="88" height="31"></a></p>
 

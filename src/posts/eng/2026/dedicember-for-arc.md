@@ -52,6 +52,6 @@ Personal websites are still out there, mind you: you just have to look for them,
 
 So Arc, if you're reading this: the first post is always the hardest, and I just wrote the second one for you 😏
 
-<small>_This post is part of [Dedicember](https://robertbirming.com/dedicember/): thanks to Robert for the idea!_</small>
+<small>_This post is part of [Dedicember](https://robertbirming.com/dedicember/): thanks to Robert for the idea! Here is [the list of all Dedicember posts](https://robertbirming.com/dedicember/#dedicember-posts), to discover more blogs to follow._</small>
 
 <p><a href="https://robertbirming.com/dedicember/"><img src="/img/dedicember-2026/dedicember-pine.png" alt="Dedicember button: “this one's for you, dedicember”" width="88" height="31"></a></p>
