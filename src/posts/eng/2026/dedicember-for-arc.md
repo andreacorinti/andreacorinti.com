@@ -8,7 +8,7 @@ tags: ["internet"]
 date: 2026-12-02
 lang: en-US
 translation: /posts/dedicember-arc/
-bluesky: ""
+bluesky: "https://bsky.app/profile/andreacorinti.com/post/3n3oeilalek2d"
 fediverse: ""
 ---
 

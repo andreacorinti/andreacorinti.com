@@ -53,3 +53,5 @@ Quindi Arc, se mi leggi: il primo post è sempre il più difficile, il secondo t
 <small>_Questo post fa parte di [Dedicember](https://robertbirming.com/dedicember/): grazie a Robert per l'idea!_</small>
 
 <p><a href="https://robertbirming.com/dedicember/"><img src="/img/dedicember-2026/dedicember-pine.png" alt="Bottoncino di Dedicember: «this one's for you, dedicember»" width="88" height="31"></a></p>
+
+<mastodon-comments host="mastodon.social" user="Xabacadabra" tootId="117715831214321162"></mastodon-comments>
