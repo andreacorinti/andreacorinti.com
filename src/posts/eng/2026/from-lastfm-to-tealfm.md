@@ -71,7 +71,7 @@ So far so good... then the import of the 134,400 plays still missing blew up wit
 node --stack-size=65536 dist/index.js -i ~/Scaricati/lastfmstats-XabaCadabra.csv -m sync
 ```
 
-And then there's the real bottleneck, the write limits of Bluesky's servers (5,000 points per hour), so the full import takes several days: luckily you can stop it whenever you want with a Ctrl+C and pick it up the days after by running the same command again, which with `-m sync` skips the plays already uploaded by itself. A marathon in stages, basically, but at least I can turn off the PC every now and then 😄
+And then there's the real bottleneck, the write limits of Bluesky's servers: 5,000 points per hour but most of all 35,000 per day, and since every play costs 3 points that's about 11,600 scrobbles a day, so the full import takes a good dozen days: luckily you can stop it whenever you want with a Ctrl+C and pick it up the days after by running the same command again, which with `-m sync` skips the plays already uploaded by itself. A marathon in stages, basically, but at least I can turn off the PC every now and then 😄
 
 With this many scrobbles, the import will keep going for several days: as I write this we're at 7% (yep, you read that right). Once it's done I might update the post here to tell you how long it actually took.
 
@@ -97,7 +97,41 @@ And Rocksky itself tells me it did the check a few minutes ago, with a "watermar
 
 <figure class="post-figure"><img src="/img/da-lastfm-a-tealfm/rocksky-mirror.png" alt="Rocksky settings: mirror enabled, last polled on 3 December 2026 at 08:44:01, watermark at 08:42:30"><figcaption>...and Rocksky's mirror says it's active and up to date</figcaption></figure>
 
-I do have a theory though (and suspect number one is always him, Malachite): to write the plays into my account Rocksky has to go through the same Bluesky write limits that the import is devouring down to the last point, so maybe it does read the new plays, but when it tries to save them it finds the door closed... to clear my doubts I stopped the import for a while and I'm trying again, I'll let you know!
+I did have a theory though (and suspect number one was always him, Malachite): to write the plays into my account Rocksky has to go through the same Bluesky write limits that the import was devouring, so maybe it does read the new plays, but when it tries to save them it finds the door closed...
+
+And indeed: I stopped the import and went to ask my server directly (the PDS, where my account lives) how many write points I had left.
+
+To avoid using my real password I created an app password on purpose (on Bluesky: Settings → Privacy and Security → App Passwords), to delete right after, then from the terminal I logged in with it, grabbed the token and the address of my PDS and tried a fake write, an empty post that wouldn't go through anyway, just to read the response headers:
+
+```bash
+RESP=$(curl -s -X POST "https://bsky.social/xrpc/com.atproto.server.createSession" \
+  -H "Content-Type: application/json" \
+  -d '{"identifier": "andreacorinti.com", "password": "xxxx-xxxx-xxxx-xxxx"}')
+
+TOKEN=$(echo "$RESP" | grep -o '"accessJwt":"[^"]*' | cut -d'"' -f4)
+PDS=$(echo "$RESP" | grep -o '"serviceEndpoint":"[^"]*' | cut -d'"' -f4)
+
+curl -i -s -X POST "$PDS/xrpc/com.atproto.repo.createRecord" \
+  -H "Authorization: Bearer $TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"repo": "andreacorinti.com", "collection": "app.bsky.feed.post", "record": {}}' | grep -i "ratelimit"
+```
+
+Careful, the login (`createSession`) has a limit of its own, 10 logins per day, so if you get its headers that's not the right number: what matters is the `createRecord` response, which in my case was this:
+
+```text
+ratelimit-limit: 35000
+ratelimit-remaining: 0
+ratelimit-reset: 1796290882
+ratelimit-policy: 35000;w=86400
+{"error":"RateLimitExceeded","message":"Rate Limit Exceeded"}
+```
+
+In short: a cap of 35,000 points in 24 hours (`w=86400`, in seconds), zero points left, and `ratelimit-reset` tells you when it unlocks (you can turn it into a date and time with `date -d @1796290882`). Malachite had eaten the whole daily budget, and not even crumbs were left for Rocksky!
+
+If instead you just want to see how many plays already landed in your account, with no password or terminal, a public AT Protocol explorer like [pdsls.dev](https://pdsls.dev/) is enough: search your handle and open the `fm.teal.alpha.feed.play` collection, where Malachite and Rocksky save the scrobbles.
+
+Moral of the story: from now on I'll stop the import a bit earlier, around 10,000 plays a day, so a few thousand points stay free for Rocksky and for my posts (it's slower, but oh well).
 
 ## What about Last.fm?
 
@@ -109,4 +143,4 @@ Meanwhile, if you're curious, you can find my listens both on my [teal.fm profil
 
 Thanks to Zel for dragging me into the Atmosphere, to Ste for the answer and the link, to Dan Abramov for the article and to Ewan for Malachite and the tip!
 
-_PS: I wanted to share this post on Bluesky too, but right now it greets me with a nice "Rate Limit Exceeded", most likely because of the Malachite import eating up all the write limits of my account (which is kinda funny, let's say). I'll post it there as soon as I can!_
+_PS: I wanted to share this post on Bluesky too, but right now it greets me with a nice "Rate Limit Exceeded", for the same reason as Rocksky: no points, no posts (which is kinda funny, let's say). I have to wait for the counter to reset, then I'll post it there too!_

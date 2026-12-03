@@ -69,7 +69,7 @@ Fin qui tutto liscio... poi l'importazione dei 134.400 ascolti che mancavano all
 node --stack-size=65536 dist/index.js -i ~/Scaricati/lastfmstats-XabaCadabra.csv -m sync
 ```
 
-E poi c'è il collo di bottiglia vero, cioè i limiti di scrittura dei server di Bluesky (5.000 punti l'ora), per cui l'importazione completa ci mette più giorni: per fortuna si può interrompere quando si vuole con un Ctrl+C e riprendere i giorni dopo rilanciando lo stesso comando, che con `-m sync` salta da solo gli ascolti già caricati. Insomma, una maratona a tappe, ma almeno ogni tanto il PC lo posso spegnere 😄
+E poi c'è il collo di bottiglia vero, cioè i limiti di scrittura dei server di Bluesky: 5.000 punti l'ora ma soprattutto 35.000 al giorno, e visto che ogni ascolto ne costa 3 fanno circa 11.600 scrobble al giorno, per cui l'importazione completa ci mette una dozzina di giorni abbondante: per fortuna si può interrompere quando si vuole con un Ctrl+C e riprendere i giorni dopo rilanciando lo stesso comando, che con `-m sync` salta da solo gli ascolti già caricati. Insomma, una maratona a tappe, ma almeno ogni tanto il PC lo posso spegnere 😄
 
 Con tutti questi scrobble, quindi, l'importazione andrà avanti per diversi giorni: mentre scrivo siamo al 7% (sì, avete letto bene). Quando avrò finito, eventualmente, aggiornerò qui il post per dirvi quanto tempo ci ho messo davvero.
 
@@ -95,7 +95,41 @@ E Rocksky stesso mi dice di aver fatto il controllo pochi minuti fa, con un "wat
 
 <figure class="post-figure"><img src="/img/da-lastfm-a-tealfm/rocksky-mirror.png" alt="Impostazioni di Rocksky: mirror attivo, ultimo controllo il 3 dicembre 2026 alle 08:44:01, watermark alle 08:42:30"><figcaption>...e il mirror di Rocksky dice di essere attivo e aggiornato</figcaption></figure>
 
-Un'ipotesi però ce l'ho (e il sospettato numero uno è sempre lui, Malachite): per scrivere gli ascolti nel mio account Rocksky deve passare dagli stessi limiti di scrittura di Bluesky che l'importazione si sta divorando fino all'ultimo punto, quindi magari gli ascolti nuovi li legge, ma quando prova a salvarli trova la porta chiusa... per togliermi il dubbio ho fermato un po' l'importazione e riprovo, vi farò sapere!
+Un'ipotesi però ce l'avevo (e il sospettato numero uno era sempre lui, Malachite): per scrivere gli ascolti nel mio account Rocksky deve passare dagli stessi limiti di scrittura di Bluesky che l'importazione si stava divorando, quindi magari gli ascolti nuovi li legge, ma quando prova a salvarli trova la porta chiusa...
+
+E infatti: ho fermato l'importazione e sono andato a chiedere direttamente al mio server (il PDS, cioè dove sta il mio account) quanti punti di scrittura mi restavano.
+
+Per non usare la password vera ho creato una password per le app apposta (su Bluesky: Impostazioni → Privacy e sicurezza → Password delle app), da cancellare subito dopo, poi da terminale ho fatto il login con quella, mi sono preso il token e l'indirizzo del mio PDS e ho provato una scrittura finta, cioè un post vuoto che non passerebbe comunque, giusto per leggere gli header della risposta:
+
+```bash
+RESP=$(curl -s -X POST "https://bsky.social/xrpc/com.atproto.server.createSession" \
+  -H "Content-Type: application/json" \
+  -d '{"identifier": "andreacorinti.com", "password": "xxxx-xxxx-xxxx-xxxx"}')
+
+TOKEN=$(echo "$RESP" | grep -o '"accessJwt":"[^"]*' | cut -d'"' -f4)
+PDS=$(echo "$RESP" | grep -o '"serviceEndpoint":"[^"]*' | cut -d'"' -f4)
+
+curl -i -s -X POST "$PDS/xrpc/com.atproto.repo.createRecord" \
+  -H "Authorization: Bearer $TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"repo": "andreacorinti.com", "collection": "app.bsky.feed.post", "record": {}}' | grep -i "ratelimit"
+```
+
+Attenzione che il login (`createSession`) ha un limite tutto suo, 10 accessi al giorno, quindi se vi rispondono gli header di quello non è il dato giusto: quello che conta è la risposta di `createRecord`, che nel mio caso era questa:
+
+```text
+ratelimit-limit: 35000
+ratelimit-remaining: 0
+ratelimit-reset: 1796290882
+ratelimit-policy: 35000;w=86400
+{"error":"RateLimitExceeded","message":"Rate Limit Exceeded"}
+```
+
+Tradotto: tetto di 35.000 punti nelle 24 ore (`w=86400`, in secondi), punti rimasti zero, e `ratelimit-reset` dice quando si sblocca (si converte in data e ora con `date -d @1796290882`). Malachite si era mangiato tutto il budget giornaliero, e a Rocksky non restavano nemmeno le briciole!
+
+Se invece volete solo vedere quanti ascolti sono già finiti nel vostro account, senza password né terminale, basta un explorer pubblico dell'AT Protocol come [pdsls.dev](https://pdsls.dev/): si cerca il proprio handle e si apre la collezione `fm.teal.alpha.feed.play`, dove Malachite e Rocksky salvano gli scrobble.
+
+Morale: d'ora in poi l'importazione la fermo un po' prima, verso i 10.000 ascolti al giorno, così resta qualche migliaio di punti libero per Rocksky e per i miei post (che è più lenta, ma vabbè).
 
 ## E Last.fm?
 
@@ -107,6 +141,6 @@ Intanto, se volete curiosare, i miei ascolti li trovate sia sul [profilo teal.fm
 
 Grazie a Zel per avermi trascinato nell'Atmosphere, a Ste per la risposta e il link, a Dan Abramov per l'articolo e a Ewan per Malachite e per il consiglio!
 
-_PS: questo post l'avrei voluto condividere anche su Bluesky, ma al momento mi risponde con un bel "Rate Limit Exceeded", molto probabilmente proprio per colpa dell'importazione di Malachite che si sta mangiando tutti i limiti di scrittura del mio account (e la cosa fa anche un po' ridere, ecco). Appena potrò lo posterò anche lì!_
+_PS: questo post l'avrei voluto condividere anche su Bluesky, ma al momento mi risponde con un bel "Rate Limit Exceeded", per lo stesso motivo di Rocksky: niente punti, niente post (e la cosa fa anche un po' ridere, ecco). Tocca aspettare che il contatore si azzeri, poi lo posterò anche lì!_
 
 <mastodon-comments host="mastodon.social" user="Xabacadabra" tootId="117721326709829300"></mastodon-comments>

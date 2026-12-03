@@ -44,3 +44,5 @@ I Týr li conosco da TROPPI anni (c'è stato un periodo in cui ero abbastanza in
 Questo è il loro decimo disco, omonimo e uscito in totale indipendenza, direttamente dalla band a chi ascolta (senza etichetta di mezzo, se l'è prodotto, registrato e mixato da sé tra vari studi sparsi per le isole), con la copertina di Costin Chioreanu: è carino, niente di memorabile e sa un po' di mestiere, diciamo che i Týr fanno i Týr e non si scostano di un millimetro da quello che sanno fare meglio...
 
 Ma beh, ogni tanto ci vuole anche questo!
+
+Mi è piaciuta molto _The Guardian Lie_, ma devo riascoltarmelo quando capita che è un bel sottofondo a prescindere
