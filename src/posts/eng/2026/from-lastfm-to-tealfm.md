@@ -8,7 +8,7 @@ tags: ["musica", "internet"]
 date: 2026-12-03
 lang: en-US
 translation: /posts/da-lastfm-a-tealfm/
-bluesky: ""
+bluesky: "https://bsky.app/profile/andreacorinti.com/post/3n3r4bxf7g22g"
 fediverse: ""
 ---
 
@@ -143,4 +143,4 @@ Meanwhile, if you're curious, you can find my listens both on my [teal.fm profil
 
 Thanks to Zel for dragging me into the Atmosphere, to Ste for the answer and the link, to Dan Abramov for the article and to Ewan for Malachite and the tip!
 
-_PS: I wanted to share this post on Bluesky too, but right now it greets me with a nice "Rate Limit Exceeded", for the same reason as Rocksky: no points, no posts (which is kinda funny, let's say). I have to wait for the counter to reset, then I'll post it there too!_
+_PS: I wanted to share this post on Bluesky right away, but it greeted me with a nice "Rate Limit Exceeded", for the same reason as Rocksky: no points, no posts (which is kinda funny, let's say). I had to wait for the counter to reset, but in the end [here it is](https://bsky.app/profile/andreacorinti.com/post/3n3r4bxf7g22g)!_

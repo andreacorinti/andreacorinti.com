@@ -141,6 +141,6 @@ Intanto, se volete curiosare, i miei ascolti li trovate sia sul [profilo teal.fm
 
 Grazie a Zel per avermi trascinato nell'Atmosphere, a Ste per la risposta e il link, a Dan Abramov per l'articolo e a Ewan per Malachite e per il consiglio!
 
-_PS: questo post l'avrei voluto condividere anche su Bluesky, ma al momento mi risponde con un bel "Rate Limit Exceeded", per lo stesso motivo di Rocksky: niente punti, niente post (e la cosa fa anche un po' ridere, ecco). Tocca aspettare che il contatore si azzeri, poi lo posterò anche lì!_
+_PS: questo post l'avrei voluto condividere subito anche su Bluesky, ma mi ha risposto con un bel "Rate Limit Exceeded", per lo stesso motivo di Rocksky: niente punti, niente post (e la cosa fa anche un po' ridere, ecco). Ho dovuto aspettare che il contatore si azzerasse, ma alla fine [eccolo qui](https://bsky.app/profile/andreacorinti.com/post/3n3r4bxf7g22g), nella versione in inglese!_
 
 <mastodon-comments host="mastodon.social" user="Xabacadabra" tootId="117721326709829300"></mastodon-comments>
