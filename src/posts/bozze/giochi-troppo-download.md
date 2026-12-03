@@ -26,12 +26,7 @@ Ebbene sì!
 
 Sensazione strana eh, ma abbastanza divertente.
 
-Se vuoi in qualche modo pagare il lavoro o quello che scrivo/faccio da queste parti, puoi sostenermi con qualche centesimo la settimana su Liberapay: 
-
-<script src="https://liberapay.com/Xabacadabra/widgets/button.js"></script>
-<noscript><a href="https://liberapay.com/Xabacadabra/donate"><img alt="Donate using Liberapay" src="https://liberapay.com/assets/widgets/donate.svg"></a></noscript>
-
-(in confidenza, preferisco 50 centesimi donati qui che tre euro guadagnati tramite Amazon)
+Se vuoi in qualche modo pagare il lavoro o quello che scrivo/faccio da queste parti, puoi [offrirmi un caffè su Ko-fi](https://ko-fi.com/xabacadabra) (in confidenza, preferisco un caffè offerto lì che tre euro guadagnati tramite Amazon)
 
 ### Ho un parere sul tuo libro
 
