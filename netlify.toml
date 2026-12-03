@@ -2,6 +2,41 @@
   publish = "public"
   command = "npm run build"
 
+  # Catene: un vecchio link senza www (andreacorinti.com/posts/ita/x/)
+  # faceva due salti, prima verso www e poi verso /posts/x/. Queste regole
+  # legate al dominio senza www portano subito all'indirizzo finale.
+  # Stanno in cima perché vince la prima regola che corrisponde: quelle
+  # generiche più sotto (/blog, /posts/ita/*) restano per www.
+  [[redirects]]
+    from = "https://andreacorinti.com/posts/ita/*"
+    to = "https://www.andreacorinti.com/posts/:splat"
+    status = 301
+    force = true
+
+  [[redirects]]
+    from = "https://andreacorinti.com/posts/eng/*"
+    to = "https://www.andreacorinti.com/posts/:splat"
+    status = 301
+    force = true
+
+  [[redirects]]
+    from = "https://andreacorinti.com/posts/esp/*"
+    to = "https://www.andreacorinti.com/posts/:splat"
+    status = 301
+    force = true
+
+  [[redirects]]
+    from = "https://andreacorinti.com/blog"
+    to = "https://www.andreacorinti.com/blog-0/"
+    status = 301
+    force = true
+
+  [[redirects]]
+    from = "https://andreacorinti.com/blog/"
+    to = "https://www.andreacorinti.com/blog-0/"
+    status = 301
+    force = true
+
   [[redirects]]
     from = "/feed/"
     to = "/feed.xml"

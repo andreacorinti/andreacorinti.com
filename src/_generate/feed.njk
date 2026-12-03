@@ -6,14 +6,17 @@
     "title": "Andrea Corinti Blog",
     "subtitle": "Riflessioni su internet, videogiochi, musica metal e chiacchere varie di un web world citizen.",
     "language": "it",
-    "url": "https://andreacorinti.com/",
+    "url": "https://www.andreacorinti.com/",
+    "guidBase": "https://andreacorinti.com/",
     "author": {
       "name": "Andrea Corinti"
     }
   }
 }
 ---
-
+{#- link e xml:base puntano a www (l'indirizzo vero, niente redirect);
+    i guid restano sul vecchio dominio senza www con cui sono nati: se
+    cambiassero, lettori RSS e Planet ILS rivedrebbero i post come nuovi. #}
 <rss version="2.0"
      xmlns:dc="http://purl.org/dc/elements/1.1/"
      xml:base="{{ metadata.url }}"
@@ -43,7 +46,7 @@
       <description><![CDATA[{{ post.data.sommario | htmlToAbsoluteUrls(absolutePostUrl) | safe }}]]></description>
       <pubDate>{{ post.date | dateToRfc822 }}</pubDate>
       <dc:creator>{{ metadata.author.name }}</dc:creator>
-      <guid>{{ absolutePostUrl }}</guid>
+      <guid>{{ post.url | absoluteUrl(metadata.guidBase) }}</guid>
     </item>
     {%- endfor %}
   </channel>

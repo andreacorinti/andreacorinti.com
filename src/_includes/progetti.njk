@@ -19,7 +19,7 @@ layout: base.njk
 
 
 {%- set schemaImage %}{% if immagine %}{% if immagine.startsWith('http') %}{{ immagine }}{% else %}{{ meta.url }}{{ immagine }}{% endif %}{% endif %}{% endset -%}
-{%- set schemaUrl %}{{ meta.url }}{{ page.url }}{% endset -%}
+{%- set schemaUrl = page.url | url | absoluteUrl(meta.url) %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",

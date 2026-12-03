@@ -3,7 +3,7 @@
     solo se il post ha `updated:` nel front matter. author e publisher
     rimandano alla Person di home/about tramite lo stesso @id (#me). -#}
 {%- set schemaImage %}{% if immagine %}{% if immagine.startsWith('http') %}{{ immagine }}{% else %}{{ meta.url }}{{ immagine }}{% endif %}{% else %}{{ meta.url }}/img/avatar-bluesky.jpg{% endif %}{% endset -%}
-{%- set schemaUrl %}{{ meta.url }}{{ page.url }}{% endset -%}
+{%- set schemaUrl = page.url | url | absoluteUrl(meta.url) %}
 {%- set schemaAuthor %}{ "@type": "Person", "@id": {{ (meta.url + "/#me") | dump | safe }}, "name": "Andrea Corinti", "url": {{ (meta.url + "/") | dump | safe }} }{% endset -%}
 <script type="application/ld+json">
 {

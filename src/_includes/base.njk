@@ -40,10 +40,13 @@
       name="description"
       content="{{ pageDescription | safe }}"
     />
+    {#- indirizzo assoluto della pagina codificato come in sitemap.xml (spazi
+        e accenti in %xx): canonical, og:url e hreflang devono essere identici #}
+    {%- set pageAbsUrl = page.url | url | absoluteUrl(meta.url) %}
     {%- if noindex %}
     <meta name="robots" content="noindex" />
     {%- else %}
-    <link rel="canonical" href="{{ meta.url }}{{ page.url }}" />
+    <link rel="canonical" href="{{ pageAbsUrl }}" />
     {%- endif %}
     {# `translation` is a per-post opt-in field (not every post has one): the
        relative URL of the same post in the other language. hreflang tells
@@ -53,9 +56,10 @@
     {%- if translation %}
     {%- set otherLangCode %}{% if lang and lang.startsWith('en') %}it{% else %}en{% endif %}{% endset -%}
     {%- set currentLangCode %}{% if otherLangCode == 'it' %}en{% else %}it{% endif %}{% endset -%}
-    {%- set itUrl %}{% if currentLangCode == 'it' %}{{ meta.url }}{{ page.url }}{% else %}{{ meta.url }}{{ translation }}{% endif %}{% endset -%}
-    <link rel="alternate" hreflang="{{ currentLangCode }}" href="{{ meta.url }}{{ page.url }}" />
-    <link rel="alternate" hreflang="{{ otherLangCode }}" href="{{ meta.url }}{{ translation }}" />
+    {%- set translationAbsUrl = translation | url | absoluteUrl(meta.url) %}
+    {%- set itUrl %}{% if currentLangCode == 'it' %}{{ pageAbsUrl }}{% else %}{{ translationAbsUrl }}{% endif %}{% endset -%}
+    <link rel="alternate" hreflang="{{ currentLangCode }}" href="{{ pageAbsUrl }}" />
+    <link rel="alternate" hreflang="{{ otherLangCode }}" href="{{ translationAbsUrl }}" />
     <link rel="alternate" hreflang="x-default" href="{{ itUrl }}" />
     {%- endif %}
     <link rel="icon" href="{{ '/favicon.png' | url }}" />
@@ -74,7 +78,7 @@
     <meta property="og:title" content="{{ pageOgTitle | safe }}" />
     <meta property="og:description" content="{{ pageDescription | safe }}" />
     <meta property="og:image" content="{{ socialImage }}" />
-    <meta property="og:url" content="{{ meta.url }}{{ page.url }}" />
+    <meta property="og:url" content="{{ pageAbsUrl }}" />
     {#- og:type article solo per i post (hanno una data e un layout post*),
         il resto del sito è un "website" #}
     {%- set isPost = layout and (layout == 'postita' or layout == 'posteng' or layout == 'postesp') %}
@@ -101,7 +105,7 @@
       rel="alternate"
       type="application/rss+xml"
       title="{% if lang and lang.startsWith('en') %}RSS feed (Italian posts) – {% else %}Feed RSS di {% endif %}{{ meta.siteName }}"
-      href="/feed/"
+      href="/feed.xml"
     />
     {# English pages (posteng layout + English filter page) also advertise the
        English-only feed; /feed.xml stays Italian-only on purpose. #}
@@ -147,7 +151,7 @@
       {%- set footerEn = lang and lang.startsWith('en') %}
       <div class="tdbc-container">
         <div class="site-footer tdbc-ink--light">
-          <p class="site-footer__copy">&copy; 2018–{% year %} <a class="h-card u-url" rel="me author" href="https://www.andreacorinti.com/about">{{ meta.siteName }}</a> · {% packageVersion %} · {% if footerEn %}<a href="/en/accessibility/">Accessibility</a>{% else %}<a href="/accessibilita/">Accessibilità</a>{% endif %}</p>
+          <p class="site-footer__copy">&copy; 2018–{% year %} <a class="h-card u-url" rel="me author" href="https://www.andreacorinti.com/about/">{{ meta.siteName }}</a> · {% packageVersion %} · {% if footerEn %}<a href="/en/accessibility/">Accessibility</a>{% else %}<a href="/accessibilita/">Accessibilità</a>{% endif %}</p>
           <div class="site-footer__links">
             <span class="footer-social">
           <a rel="me" href="https://mastodon.social/@Xabacadabra" class="tdbc-icon-button tdbc-ink--light" aria-label="Mastodon">

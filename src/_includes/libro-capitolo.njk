@@ -15,7 +15,7 @@ layout: base.njk
   "@type": "Chapter",
   "name": {{ title | dump | safe }},
   "position": {{ order }},
-  "url": {{ (meta.url + page.url) | dump | safe }},
+  "url": {{ (page.url | url | absoluteUrl(meta.url)) | dump | safe }},
   "inLanguage": {{ lang | dump | safe }},
   {%- if sommario %}
   "description": {{ sommario | dump | safe }},

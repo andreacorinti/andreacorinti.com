@@ -6,7 +6,8 @@
     "title": "Andrea Corinti (Xab) – English posts",
     "subtitle": "Posts in English from Andrea Corinti's blog: internet, video games, music and other chatter from an Italian Web World citizen.",
     "language": "en",
-    "url": "https://andreacorinti.com/",
+    "url": "https://www.andreacorinti.com/",
+    "guidBase": "https://andreacorinti.com/",
     "author": {
       "name": "Andrea Corinti"
     }
@@ -15,7 +16,9 @@
 ---
 {# Companion to feed.njk: same RSS 2.0 shape, but fed by "blogeng" (every
    post in posts/eng/<year>/, newest first) instead of the Italian-only "blog".
-   No limit() here: there are few English posts, so the whole set fits. #}
+   No limit() here: there are few English posts, so the whole set fits.
+   Links and xml:base point to www (the real address, no redirect); GUIDs
+   keep the old no-www domain they were born with (metadata.guidBase). #}
 <rss version="2.0"
      xmlns:dc="http://purl.org/dc/elements/1.1/"
      xml:base="{{ metadata.url }}"
@@ -49,7 +52,7 @@
           nel nome del file (es. RPGMakerMV_VampireDice) ora escono in
           minuscolo, ma il GUID resta quello con le maiuscole: se cambiasse, i
           lettori RSS li mostrerebbero di nuovo come post nuovi. -#}
-      <guid>{{ ("/posts/" + post.page.fileSlug + "/") | absoluteUrl(metadata.url) }}</guid>
+      <guid>{{ ("/posts/" + post.page.fileSlug + "/") | absoluteUrl(metadata.guidBase) }}</guid>
     </item>
     {%- endfor %}
   </channel>
