@@ -48,4 +48,4 @@ Long story short, from today my essays are free to read right here, chapter by c
 
 The Italian *Giochi Troppo!* has to wait until February: there's still an Amazon exclusivity that ends in late January, then it will join the others.
 
-At the end of every chapter there's also a Liberapay link, but what matters is that you read them 😌
+At the end of every chapter there's also a [Ko-fi](https://ko-fi.com/xabacadabra) link, but what matters is that you read them 😌

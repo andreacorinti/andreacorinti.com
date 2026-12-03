@@ -47,6 +47,6 @@ In buona sostanza, da oggi i miei saggi si leggono gratis direttamente qui, capi
 
 Per [*Giochi Troppo!*](/libri/giochi-troppo/) in italiano bisogna aspettare febbraio: c'è ancora un'esclusiva Amazon che scade a fine gennaio, poi arriva anche lui.
 
-In fondo a ogni capitolo c'è anche un link a Liberapay, ma l'importante è che ve li leggiate 😌
+In fondo a ogni capitolo c'è anche un link a [Ko-fi](https://ko-fi.com/xabacadabra), ma l'importante è che ve li leggiate 😌
 
 <mastodon-comments host="mastodon.social" user="Xabacadabra" tootId="117687636915674600"></mastodon-comments>

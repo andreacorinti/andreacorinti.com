@@ -98,7 +98,7 @@ const libri = {
       cta: "Ti sta piacendo? Puoi {epub}, seguire il blog {rss} o {coffee}.",
       ctaEpub: "scaricare l'EPUB",
       ctaRss: "via RSS",
-      ctaCoffee: "offrirmi un caffè su Liberapay",
+      ctaCoffee: "offrirmi un caffè su Ko-fi",
       rss: "/feed.xml",
     },
     en: {
@@ -115,7 +115,7 @@ const libri = {
       cta: "Enjoying it? You can {epub}, follow the blog {rss} or {coffee}.",
       ctaEpub: "download the EPUB",
       ctaRss: "via RSS",
-      ctaCoffee: "buy me a coffee on Liberapay",
+      ctaCoffee: "buy me a coffee on Ko-fi",
       rss: "/feed-en.xml",
     },
   },

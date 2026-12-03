@@ -78,8 +78,8 @@ footer {
   }
 
 
-  // Bottone Liberapay: stessi colori del bottone ufficiale (giallo
-  // #f6c915, logo e testo #1a171b), ma con testo vero al posto dell'immagine.
+  // Bottone Ko-fi: azzurro del marchio Ko-fi (#13c3ff) con testo e tazza
+  // #202020 (contrasto ~9:1), testo vero e nessuna risorsa da ko-fi.com.
   // a.site-footer__donate per battere la regola dei link del footer qui sotto.
   a.site-footer__donate {
     display: inline-flex;
@@ -87,8 +87,8 @@ footer {
     gap: 0.4rem;
     padding: 0.35rem 0.7rem;
     border-radius: 4px;
-    background-color: #f6c915;
-    color: #1a171b;
+    background-color: #13c3ff;
+    color: #202020;
     font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-size: 0.85rem;
     font-weight: 700;
@@ -96,14 +96,14 @@ footer {
     text-decoration: none;
 
     &:hover {
-      background-color: #fdeb37;
-      color: #1a171b;
+      background-color: #6fdcff;
+      color: #202020;
     }
 
     &:focus-visible {
       outline: 2px solid #fdeb37;
       outline-offset: 3px;
-      color: #1a171b;
+      color: #202020;
     }
   }
 

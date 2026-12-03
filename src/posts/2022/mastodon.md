@@ -15,7 +15,7 @@ Non serve riportare quello che sta accadendo con Elon Musk e Twitter, ma penso p
 
 Qualche anno fa mi ero già iscritto su mastodon.social (me l'avevano fatto conoscere [i Wu Ming](https://www.wumingfoundation.com/giap/tag/mastodon/), che nel frattempo lo hanno abbandonato) ma è un account che non ho praticamente mai utilizzato. 
 
-Attualmente mi trovo sull'istanza **mastodon.uno**, ovvero quella che vanta l'utenza italiana più nutrita e che può essere sostenuta con un piccolo contributo [**qui**](https://liberapay.com/mastodonitalia/).
+Attualmente mi trovo sull'istanza **mastodon.uno**, ovvero quella che vanta l'utenza italiana più nutrita.
 
 <iframe src="https://mastodon.uno/@mastodon/109008497940189984/embed" class="mastodon-embed" style="max-width: 100%; border: 0" width="400" allowfullscreen="allowfullscreen"></iframe><script src="https://mastodon.uno/embed.js" async="async"></script>
 

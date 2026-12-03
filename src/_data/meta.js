@@ -9,7 +9,7 @@ module.exports = {
   authorName: "Andrea Corinti",
   domain: "andreacorinti.com",
   // Link testuale "Offrimi un caffè" (footer, about, fondo dei capitoli dei saggi)
-  liberapay: "https://liberapay.com/Xabacadabra/",
+  kofi: "https://ko-fi.com/xabacadabra",
   // Usati dai commenti Bluesky (front matter `bluesky`) e dai link al profilo.
   bluesky: {
     handle: "andreacorinti.com",

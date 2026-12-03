@@ -51,7 +51,7 @@ layout: base.njk
     <p class="libro__cta">{{ t.cta
       | replace("{epub}", '<a href="' + libro.epub + '" download>' + t.ctaEpub + '</a>')
       | replace("{rss}", '<a href="' + t.rss + '">' + t.ctaRss + '</a>')
-      | replace("{coffee}", '<a href="' + meta.liberapay + '">' + t.ctaCoffee + '</a>')
+      | replace("{coffee}", '<a href="' + meta.kofi + '">' + t.ctaCoffee + '</a>')
       | safe }}</p>
     {#- secondo menu dei capitoli: un nome diverso dal primo (landmark distinti) #}
     {%- set navFondo = true %}

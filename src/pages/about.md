@@ -34,7 +34,7 @@ Volete chiedermi qualcosa in particolare?
 
 E qui trovate alcuni dei miei siti preferiti del web: [**Xab's Bookmarks**](/bookmarks/).
 
-Se vi piace quello che scrivo e vi va di sostenermi, potete [offrirmi un caffè su Liberapay]({{ meta.liberapay }}).
+Se vi piace quello che scrivo e vi va di sostenermi, potete [offrirmi un caffè su Ko-fi]({{ meta.kofi }}).
 
 {% include 'social.njk' %}
 
