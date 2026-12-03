@@ -189,3 +189,25 @@ time {
     font-size: 0.9rem;
   }
 }
+
+// Riquadro di approfondimento nei post (<aside class="post-aside"> con un
+// <h2> vero, collegato via aria-labelledby): stessi colori dell'avviso dei
+// libri (.libro-avviso), ma testo normale e titolo più piccolo
+.post-aside {
+  margin: 0 0 2rem;
+  padding: 0.9rem 1.1rem 0.2rem;
+  border: 2px solid var(--tdbc-text);
+  border-left: 8px solid var(--tdbc-nav-mark);
+  border-radius: 4px;
+  background-color: var(--tdbc-surface);
+
+  h2 {
+    margin-top: 0;
+    font-size: 2rem;
+  }
+
+  // confronti a punti (es. Fediverso / AT Protocol): voci ben separate
+  li + li {
+    margin-top: 0.6rem;
+  }
+}

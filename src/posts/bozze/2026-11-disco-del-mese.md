@@ -34,3 +34,13 @@ Extra-mese anche questo, ma vabbè: sono gli ultimi scampoli della rubrichella (
 Sludge / post-metal da Cardiff, ma con le radici sulle sponde bulgare del Mar Nero: è il loro debutto, quattro tracce lunghe per poco più di mezz'ora in cui l'immaginario mitologico si impasta con fatiche molto più personali e presenti, tra riff pesantissimi e aperture melodiche (con _Ancient Glory_ che da sola supera i dodici minuti).
 
 [Lo trovate su Bandcamp](https://thrakian.bandcamp.com/album/the-way-4).
+
+### Týr - Týr
+
+![Týr - Týr](https://f4.bcbits.com/img/a0674419442_10.jpg)
+
+I Týr li conosco da TROPPI anni (c'è stato un periodo in cui ero abbastanza in fissa con _Regin Smiður_, lo ammetto) e arrivano dalle isole Faroe con tutto il loro furore vichingo, ma in un viking metal molto accessibile, melodico e quasi "pop" per gli standard del genere, tra cori, ritornelli che ti si piantano in testa e le vecchie ballate faroesi sempre lì sullo sfondo.
+
+Questo è il loro decimo disco, omonimo e uscito in totale indipendenza, direttamente dalla band a chi ascolta (senza etichetta di mezzo, se l'è prodotto, registrato e mixato da sé tra vari studi sparsi per le isole), con la copertina di Costin Chioreanu: è carino, niente di memorabile e sa un po' di mestiere, diciamo che i Týr fanno i Týr e non si scostano di un millimetro da quello che sanno fare meglio...
+
+Ma beh, ogni tanto ci vuole anche questo!
