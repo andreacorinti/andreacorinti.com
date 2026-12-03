@@ -1,4 +1,4 @@
-import { injectCommentStyles, escapeHtml, respondToVisibility, isEnglishPage, startHidden, settleComments, hideComments } from "./comments-common.js";
+import { injectCommentStyles, escapeHtml, respondToVisibility, isEnglishPage, startHidden, settleComments, hideComments, MASTODON_ATTUALE } from "./comments-common.js";
 
 // Lo stile ora sta in comments-common.js, condiviso con i commenti Bluesky.
 const t = isEnglishPage()
@@ -7,6 +7,7 @@ const t = isEnglishPage()
       noscript: "Enable JavaScript to see the comments.",
       intro: (url) => `You can comment from the Fediverse by replying to <a href="${url}">this post</a>.`,
       loading: "Loading comments...",
+      empty: "No comments yet: the first one could be yours!",
       error: "Error loading Mastodon comments.",
       locale: "en-US",
     }
@@ -15,6 +16,7 @@ const t = isEnglishPage()
       noscript: "Per visualizzare i commenti abilita JavaScript.",
       intro: (url) => `Puoi commentare dal Fediverso rispondendo a <a href="${url}">questo post</a>.`,
       loading: "Caricamento commenti...",
+      empty: "Ancora nessun commento: il primo potrebbe essere il tuo!",
       error: "Errore nel caricamento dei commenti Mastodon.",
       locale: "it-IT",
     };
@@ -81,7 +83,11 @@ class MastodonComments extends HTMLElement {
       this.render_toot_tree(descendants, this.tootId, 0);
 
       this.commentsLoaded = true;
-      settleComments(this);
+      // thread vuoto: lo mostro lo stesso solo se il toot è del mio account
+      // attuale, non per quelli rimasti su istanze che ho lasciato
+      const attuale = this.host === MASTODON_ATTUALE.host
+        && (this.user || "").toLowerCase() === MASTODON_ATTUALE.user;
+      settleComments(this, { empty: attuale ? t.empty : null, list: container });
 
     } catch (err) {
       console.error("Errore:", err);

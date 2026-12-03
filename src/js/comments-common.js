@@ -138,6 +138,9 @@ bluesky-comments[hidden],
 fediverse-comments[hidden],
 misskey-comments[hidden] { display: none; }
 
+/* thread senza risposte: il messaggio "ancora nessun commento" */
+.comments-empty { color: var(--user-color); }
+
 mastodon-comments #error,
 bluesky-comments .error,
 fediverse-comments .error { color: var(--error-color); }
@@ -204,10 +207,15 @@ export async function fediverseIdentities(timeoutMs = 8000) {
   return result?.identities || new Set();
 }
 
-// Commenti solo se ci sono: il blocco parte invisibile (startHidden) e
-// compare (settleComments) appena nel thread c'è almeno una risposta,
-// comprese le mie (.is-mine). Senza risposte, o se il caricamento
-// fallisce, resta nascosto insieme alla sua <section>.
+// Il blocco parte invisibile (startHidden) e compare (settleComments)
+// appena nel thread c'è almeno una risposta, comprese le mie (.is-mine).
+// Senza risposte resta nascosto, a meno che chi chiama passi `empty`:
+// allora compare lo stesso con quel messaggio ("ancora nessun commento"),
+// così si capisce che si può commentare. Lo fanno Bluesky e i toot del mio
+// account Mastodon attuale (MASTODON_ATTUALE); i thread vecchi (altre
+// istanze, Misskey) e la copia bridgiata del fediverso no. Se il
+// caricamento fallisce, il blocco resta nascosto insieme alla sua <section>.
+export const MASTODON_ATTUALE = { host: "mastodon.social", user: "xabacadabra" };
 function commentBox(host) {
   return host.closest(".comments-bluesky, .comments-fediverse") || host;
 }
@@ -216,9 +224,17 @@ export function startHidden(host) {
   host.classList.add("comments-pending");
 }
 
-export function settleComments(host) {
+export function settleComments(host, { empty, list } = {}) {
   const risposte = host.querySelectorAll(".mastodon-comment, .misskey-comment").length;
-  if (risposte > 0) {
+  if (risposte > 0 || empty) {
+    // nessuna risposta visibile e nient'altro nella lista (tipo "1 risposta
+    // visibile solo su Bluesky"): metto il messaggio del thread vuoto
+    if (risposte === 0 && list && !list.childElementCount) {
+      const p = document.createElement("p");
+      p.className = "comments-empty";
+      p.textContent = empty;
+      list.replaceChildren(p);
+    }
     host.classList.remove("comments-pending");
     commentBox(host).hidden = false;
   } else {

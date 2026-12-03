@@ -21,6 +21,7 @@ const t = isEnglishPage()
       introLink: "this post",
       reply: "Reply on Bluesky",
       loading: "Loading comments...",
+      empty: "No comments yet: the first one could be yours!",
       error: "Couldn't load comments from Bluesky right now.",
       notFound: "The Bluesky post for these comments can't be found.",
       badUrl: "The Bluesky link for this post isn't valid.",
@@ -35,6 +36,7 @@ const t = isEnglishPage()
       introLink: "questo post",
       reply: "Rispondi su Bluesky",
       loading: "Caricamento commenti...",
+      empty: "Ancora nessun commento: il primo potrebbe essere il tuo!",
       error: "Al momento non riesco a caricare i commenti da Bluesky.",
       notFound: "Il post Bluesky di questi commenti non si trova.",
       badUrl: "Il link Bluesky di questo post non è valido.",
@@ -242,7 +244,7 @@ class BlueskyComments extends HTMLElement {
         this.list.append(el("p", { class: "hidden-replies" }, t.hidden(this.hiddenCount)));
       }
       this.commentsLoaded = true;
-      settleComments(this);
+      settleComments(this, { empty: t.empty, list: this.list });
     } catch (err) {
       console.error("Commenti Bluesky:", err);
       hideComments(this);
