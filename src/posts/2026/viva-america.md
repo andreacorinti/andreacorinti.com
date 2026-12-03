@@ -19,7 +19,7 @@ Avrei anche _parecchio_ da ridire sul modello di vita professato da decenni dagl
 
 O ancora, il famigerato **tecnofeudalesimo** teorizzato da [Yanis Varoufakis](https://en.wikipedia.org/wiki/Yanis_Varoufakis) che è una realtà de facto sotto gli occhi di tutti, con lo spadroneggiare di [GAFAM](https://en.wikipedia.org/wiki/Big_Tech) e soci...
 
-Anche per questo in origine ero particolarmente entusiasta di Mastodon e il suo essere "europeo", salvo poi dovermi ricredere pesantemente per la sua spinta estremamente centralizzante nell'ecosistema fediversico (ne ho scritto [più volte](/posts/il-calo-del-fediverso)), nonché tutto il sistema di fondazioni / fondi europei che comunque trovo estremamente paludoso, di sicuro meno limpido di altre realtà più palesemente tossiche ma se non altro più facilmente spiegabili in termini di costi / ritorno economico / utilità di raccolta dei dati per servizi di intelligence.
+Anche per questo in origine ero particolarmente entusiasta di Mastodon e il suo essere "europeo", salvo poi dovermi ricredere pesantemente per la sua spinta estremamente centralizzante nell'ecosistema fediversico (ne ho scritto [più volte](/posts/il-calo-del-fediverso/)), nonché tutto il sistema di fondazioni / fondi europei che comunque trovo estremamente paludoso, di sicuro meno limpido di altre realtà più palesemente tossiche ma se non altro più facilmente spiegabili in termini di costi / ritorno economico / utilità di raccolta dei dati per servizi di intelligence.
 
 Non parliamo poi di Trump e soci, che hanno superato pure le peggiori porcherie ben radicate anche nel tessuto _dem_, le lobby delle armi, la questione Israele eccetera eccetera...
 

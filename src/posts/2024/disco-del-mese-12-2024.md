@@ -10,7 +10,7 @@ date: 2024-12-18
 lang: it-IT
 ---
 
-[_**Novembre 2024**_](/posts/disco-del-mese-11-2024)
+[_**Novembre 2024**_](/posts/disco-del-mese-11-2024/)
 
 _(questo mese per forza di cose chiudiamo con un po' di anticipo, al massimo si recupera il prossimo gennaio)_
 
@@ -70,4 +70,4 @@ Nuovo lavoro del progetto dark ambient / neo folk dello svedese L. Sw√§rd: non √
 
 In particolare, le melodie di _Jord_ mi sono piaciute un botto!
 
-[_**Gennaio 2025**_](/posts/disco-del-mese-01-2025)
+[_**Gennaio 2025**_](/posts/disco-del-mese-01-2025/)

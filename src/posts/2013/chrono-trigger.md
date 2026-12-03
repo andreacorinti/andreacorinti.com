@@ -11,7 +11,7 @@ lang: it-IT
 
 Prima di tutto specifico che qui si va a parare direttamente nella Serie A del videogioco:
 
-Si parla di un vero e proprio mostro sacro del panorama ludico nipponico, **pedissequamente citato** in compagnia dei vari _Final Fantasy_ VI e VII (o di uno [Xenogears](/posts/Xenogears/) in sordina) **nelle varie, inutilissime classifiche alla costante ricerca del _"JRPG più bello di sempre"_**.
+Si parla di un vero e proprio mostro sacro del panorama ludico nipponico, **pedissequamente citato** in compagnia dei vari _Final Fantasy_ VI e VII (o di uno [Xenogears](/posts/xenogears/) in sordina) **nelle varie, inutilissime classifiche alla costante ricerca del _"JRPG più bello di sempre"_**.
 
 Beh, sapete che c'è?
 

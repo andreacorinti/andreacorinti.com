@@ -8,7 +8,7 @@ date: 2024-11-24
 lang: it-IT
 ---
 
-[_**Ottobre 2024**_](/posts/disco-del-mese-10-2024)
+[_**Ottobre 2024**_](/posts/disco-del-mese-10-2024/)
 
 Allora, lo dico?
 

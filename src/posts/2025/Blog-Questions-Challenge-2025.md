@@ -58,7 +58,7 @@ It depends on the post: if it's something particularly heartfelt and laborious, 
 
 ### What's your favorite post on your blog?
 
-Eeeh! Difficult to choose, but I'm very fond of [this one](/posts/akira-and-final-fantasy-vii) that puts together Akira and Final Fantasy VII.
+Eeeh! Difficult to choose, but I'm very fond of [this one](/posts/akira-and-final-fantasy-vii/) that puts together Akira and Final Fantasy VII.
 
 ### Any future plans for your blog?
 

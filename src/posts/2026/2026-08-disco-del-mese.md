@@ -9,7 +9,7 @@ date: 2026-08-26
 lang: it-IT
 ---
 
-[_**Luglio 2026**_](/posts/2026-07-disco-del-mese)
+[_**Luglio 2026**_](/posts/2026-07-disco-del-mese/)
 
 Siccome nelle ultime settimane mi sto dando a riascolti di vecchie glorie direi che possiamo chiudere qui, e per me agosto lo vincono i Cairiss con Wilderness!
 
@@ -29,7 +29,7 @@ Però caro Ethan, anche meno spammone cazzeggione sui social, dai...
 
 Sono già passati due anni da quando ho scoperto i Papangu?!
 
-Ohibò, [pare di sì!](/posts/disco-del-mese-09-2024) 
+Ohibò, [pare di sì!](/posts/disco-del-mese-09-2024/) 
 
 Come passa in fretta il tempo accidenti...Scusate, mi è entrata una bruschetta di saudade nell'occhio.
 
@@ -55,4 +55,4 @@ Altro extra-mese, altra dritta da Zel: semplicemente troppo bello per non includ
 
 death prog sinfonico latino con venate black e elementi di struggente malinconia chicana (che sarà per il discorso latino o boh ma trovo molto parente nostra, carica di melodramma e sapori mediterranei)
 
-[_**Settembre 2026**_](/posts/2026-09-disco-del-mese)
+[_**Settembre 2026**_](/posts/2026-09-disco-del-mese/)

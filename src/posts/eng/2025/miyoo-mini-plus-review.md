@@ -49,7 +49,7 @@ The truth?
 
 There are games that tickle me, sure, but I already know I couldn't really enjoy them, between the proverbial thousand things to do and my gypsy-like wandering around Europe.
 
-More often than not, like it happened with [Final Fantasy XVI](/posts/Final-Fantasy-XVI-noia) (in Italian), the rule is _"I'll try it at a friend's place and then watch it on YouTube like a movie"_.
+More often than not, like it happened with [Final Fantasy XVI](/posts/final-fantasy-xvi-noia/) (in Italian), the rule is _"I'll try it at a friend's place and then watch it on YouTube like a movie"_.
 
 Instead, playing Pokémon Red again, and above all holding the Game Boy form factor in my hands, gave me a real jolt.
 

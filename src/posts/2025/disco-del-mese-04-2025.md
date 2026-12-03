@@ -9,7 +9,7 @@ date: 2025-04-30
 lang: it-IT
 ---
 
-[_**Marzo 2025**_](/posts/disco-del-mese-03-2025)
+[_**Marzo 2025**_](/posts/disco-del-mese-03-2025/)
 
 ## Messa - The Spin
 
@@ -55,4 +55,4 @@ _Darkness Dies in Light_ però mi ha preso il giusto (riportandomi un po' a vent
 
 Devo dire che la nuova produzione mi piace molto!
 
-[_**Maggio 2025**_](/posts/disco-del-mese-05-2025)
+[_**Maggio 2025**_](/posts/disco-del-mese-05-2025/)

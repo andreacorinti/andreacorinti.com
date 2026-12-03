@@ -74,7 +74,7 @@ Credo gioverebbe qualche iniziativa dell'amministrazione che porti a scambio e c
 
 [#SapereLibero](https://livellosegreto.it/tags/SapereLibero) è una gran bella iniziativa di [Kenobit](https://livellosegreto.it/@kenobit), però non so quanto funzionale al fediverso e immune da eventuali occasioni di gretto spam (forse è il mio cinismo pessimista a parlare eh), e più che altro mi pare a sua volta molto generalista e non proprio vicina a ciò che vedo in timeline locale tutti i giorni. 
 
-Rileggendo [un mio post di quasi due anni fa](/posts/mastodon-migrazione-2) mi sono ricordato della mia cotta per [warp](https://warp.livellosegreto.it/), che però temo sia rimasta un po' in soffitta (avevo dimenticato pure [#SagraSegreta!](https://livellosegreto.it/tags/SagraSegreta)) 
+Rileggendo [un mio post di quasi due anni fa](/posts/mastodon-migrazione-2/) mi sono ricordato della mia cotta per [warp](https://warp.livellosegreto.it/), che però temo sia rimasta un po' in soffitta (avevo dimenticato pure [#SagraSegreta!](https://livellosegreto.it/tags/SagraSegreta)) 
 
 Intendiamoci: queste fasi di stanca sono un po' fisiologiche perché la vita, il lavoro e lo scemare dell'entusiasmo più "endorfinico" fanno il resto, e non è da escludere che superata l'estate ritornerà tutto più bello e collettivo di prima!
 

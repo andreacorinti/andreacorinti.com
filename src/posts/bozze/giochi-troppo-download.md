@@ -11,7 +11,7 @@ Benvenutə in questa pagina: se l'hai trovata senza che te la linkassi io, compl
 
 ### Dove mi trovo?!
 
-Qui puoi scaricare gratuitamente l'epub di [_Giochi Troppo!_](/projects/giochi-troppo) e diffonderlo in lungo e in largo a chi ti pare.
+Qui puoi scaricare gratuitamente l'epub di [_Giochi Troppo!_](/projects/giochi-troppo/) e diffonderlo in lungo e in largo a chi ti pare.
 
 Per necessità e quieto vivere, ho pubblicato questo piccolo saggio su [amazon](https://www.amazon.it/dp/B0B9LNVLCH)) ma visto che: 
 

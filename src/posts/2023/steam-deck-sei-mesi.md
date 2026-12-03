@@ -11,7 +11,7 @@ lang: it-IT
 
 [artwork di ExxIon](https://www.reddit.com/r/Steam/comments/tvofg5/steam_deck_pixel_art_i_made_this_a_few_days_ago/)
 
-Sono un felice possessore di Steam Deck [dallo scorso ottobre](/posts/steam-deck) e, sebbene causa vita e lavoro i miei tempi di gioco si siano estremamente ridotti (una media di un'oretta ogni due settimane o giù di lì...) direi che dopo più di sei mesi posso fare un bilancio più concreto di quella che è diventata a tutti gli effetti la mia unica piattaforma di gioco.
+Sono un felice possessore di Steam Deck [dallo scorso ottobre](/posts/steam-deck/) e, sebbene causa vita e lavoro i miei tempi di gioco si siano estremamente ridotti (una media di un'oretta ogni due settimane o giù di lì...) direi che dopo più di sei mesi posso fare un bilancio più concreto di quella che è diventata a tutti gli effetti la mia unica piattaforma di gioco.
 
 ## Dock 
 

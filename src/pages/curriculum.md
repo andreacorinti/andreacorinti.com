@@ -49,7 +49,7 @@ printSidebar: ["--contatti-e-dati-personali", "--competenze-informatiche", "--al
 
 | Anno | Progetto |
 |---------------------|------------------------------------|
-| 2026 | [AldusRSS](https://andreacorinti.com/projects/aldusrss/): lettore RSS open source per Android, impaginato come un giornale |
+| 2026 | [AldusRSS](https://www.andreacorinti.com/projects/aldusrss/): lettore RSS open source per Android, impaginato come un giornale |
 
 ### + Formazione
 

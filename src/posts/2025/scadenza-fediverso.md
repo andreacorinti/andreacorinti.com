@@ -56,7 +56,7 @@ anche per questo, nessuna decisione avventata e se ne riparla tra qualche mese m
 
 Bella domanda! 
 
-Alla peggio, qui mi ci trovate sempre e se servo il [form di contatto](/contact) è sempre un'alternativa (anche se ogni tanto fa le bizze), se sparisco usatemi pure come la posta del _Cioè_ 😌
+Alla peggio, qui mi ci trovate sempre e se servo il [form di contatto](/contact/) è sempre un'alternativa (anche se ogni tanto fa le bizze), se sparisco usatemi pure come la posta del _Cioè_ 😌
 
 ho ancora l'account instagram ma non lo uso mai quindi non vale la pena linkarlo, e il mio contatto telegram che però uso per davvero troppe cose quindi non credo diffonderò più pubblicamente 🤔 ma vabbè, entro dicembre ci penseremo!
 

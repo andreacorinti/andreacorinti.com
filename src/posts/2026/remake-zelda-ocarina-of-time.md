@@ -50,7 +50,7 @@ Ecco: aldilà del fatto che ho una voglia matta di rigiocarmi Breath of the Wild
 
 ### Il fantasma del remake di Final Fantasy VII
 
-E non posso non ripensare a tutte le [mie riflessioni sul remake di Final Fantasy VII](/posts/Final-Fantasy-VII-Remake/), di quanto non sentissi il bisogno di rivivere una storia che già conosco e blabla, e quindi comprendessi l'esigenza creativa di riscriverla di nuovo...ma [con che tipo di risultato](/posts/Final-Fantasy-VII-Remake-3/)?
+E non posso non ripensare a tutte le [mie riflessioni sul remake di Final Fantasy VII](/posts/final-fantasy-vii-remake/), di quanto non sentissi il bisogno di rivivere una storia che già conosco e blabla, e quindi comprendessi l'esigenza creativa di riscriverla di nuovo...ma [con che tipo di risultato](/posts/final-fantasy-vii-remake-3/)?
 
 Insomma, sono operazioni sempre complicate, ma da fan dell'ultima ora quale mi considero sono felice, in hype ed eccitato come uno scolaretto.
 

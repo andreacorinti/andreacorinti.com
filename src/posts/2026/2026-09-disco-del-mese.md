@@ -10,7 +10,7 @@ date: 2026-09-24
 lang: it-IT
 ---
 
-[_**Agosto 2026**_](/posts/2026-08-disco-del-mese)
+[_**Agosto 2026**_](/posts/2026-08-disco-del-mese/)
 
 Grazie a [Efi](https://misskey.social/@lunarvesperia) per la segnalazione col disco fresco fresco che vince il mese in extremis!
 

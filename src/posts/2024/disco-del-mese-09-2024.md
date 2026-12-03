@@ -9,7 +9,7 @@ date: 2024-09-24
 lang: it-IT
 ---
 
-[_**Agosto 2024**_](/posts/disco-del-mese-08-2024)
+[_**Agosto 2024**_](/posts/disco-del-mese-08-2024/)
 
 Questo settembre è stato incredibilmente ricco di uscite fantastiche: alcune le aspettavo da tempo, altre mi sono capitate all'orecchio per puro caso, ma vabbè tentiamo di fare un summa di tutto.
 
@@ -98,4 +98,4 @@ però oh, il disco è molto simpatico e suonato bene!
 
 Che dire? Prosegue alla grande il [discorso di Luglio](/posts/disco-del-mese-07-2024/) con l'aggiunta di _Locusts_ che è un'altra traccia megagalattica. Nel dubbio, basta ascoltare tutto ciò che Kristoffer Rygg caccia fuori per essere felici.
 
-[_**Ottobre 2024**_](/posts/disco-del-mese-10-2024)
+[_**Ottobre 2024**_](/posts/disco-del-mese-10-2024/)

@@ -54,5 +54,5 @@ Grossomodo, mi trovo più o meno sulla stessa lunghezza d'onda dell'ottimo [dunk
 
 ## Per le puntate precedenti:
 
-* [Final Fantasy VII Remake](https://www.andreacorinti.com/posts/Final-Fantasy-VII-Remake-2/)
-* [Del Remake di Final Fantasy VII](https://www.andreacorinti.com/posts/Final-Fantasy-VII-Remake/)
+* [Final Fantasy VII Remake](https://www.andreacorinti.com/posts/final-fantasy-vii-remake-2/)
+* [Del Remake di Final Fantasy VII](https://www.andreacorinti.com/posts/final-fantasy-vii-remake/)

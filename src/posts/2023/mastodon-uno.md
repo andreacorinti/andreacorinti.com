@@ -9,7 +9,7 @@ date: 2023-07-05
 lang: it-IT
 ---
 
-_(Per le puntate precedenti, rimando [al post riassuntivo](/posts/mastodon-2023) di qualche settimana fa)_
+_(Per le puntate precedenti, rimando [al post riassuntivo](/posts/mastodon-2023/) di qualche settimana fa)_
 
 Dunque.
 

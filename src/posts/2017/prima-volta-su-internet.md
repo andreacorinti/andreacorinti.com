@@ -20,7 +20,7 @@ Nella fattispecie, della storia _percepita_ dai suoi utenti, ergo più o meno av
 
 > Chi naviga assiduamente da più di una decina d’anni forse se ne è accorto: a percezione un anno su internet ha una durata estremamente diversa da quella di un anno reale.
 
-Sempre su questa linea, [**Nel 2014**](/posts/la-storia-di-internet) analizzavo sommariamente **ciò che ho battezzato come Web 1.5**, ovvero l'_Internet Sociale_ prima dell'arrivo dei _Social Network_.
+Sempre su questa linea, [**Nel 2014**](/posts/la-storia-di-internet/) analizzavo sommariamente **ciò che ho battezzato come Web 1.5**, ovvero l'_Internet Sociale_ prima dell'arrivo dei _Social Network_.
 
 Ebbene, riallacciandomi a questo discorso ho iniziato ad indagare un po' **sul primo approdo degli Italiani su Internet**. <small>(Santi, Poeti e <u>Navigatori</u> mica per niente)</small>
 

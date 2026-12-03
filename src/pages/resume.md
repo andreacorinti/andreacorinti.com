@@ -46,7 +46,7 @@ translation: /curriculum/
 
 | Year                | Project                            |
 |---------------------|------------------------------------|
-| 2026                | [AldusRSS](https://andreacorinti.com/projects/aldusrss/) — open source Android RSS reader with a newspaper-style layout |
+| 2026                | [AldusRSS](https://www.andreacorinti.com/projects/aldusrss/) — open source Android RSS reader with a newspaper-style layout |
 
 ### + Education
 

@@ -9,7 +9,7 @@ date: 2026-11-01
 lang: it-IT
 ---
 
-Anni fa, più o meno all'uscita, provai per la prima volta le Pixel Remaster di [Final Fantasy I](/posts/final-fantasy-pixel-remaster) e [Final Fantasy VI](/posts/final-fantasy-vi-pixel-remaster/). 
+Anni fa, più o meno all'uscita, provai per la prima volta le Pixel Remaster di [Final Fantasy I](/posts/final-fantasy-pixel-remaster/) e [Final Fantasy VI](/posts/final-fantasy-vi-pixel-remaster/). 
 
 Solo di recente, però, ho fatto l'insano gesto di rimpinguare le casse di Nomura & soci comprandomi il bundle completo per Switch (io me lo gioco su Switch 2, ma direi che è uguale).
 
@@ -23,7 +23,7 @@ Certo, non mi sarebbero dispiaciute alcune feature della versione GBA, come le a
 
 ![Final Fantasy VI: Edgar e Terra al castello di Figaro](/img/pixel-remaster/ff6-edgar-terra-figaro.jpg)
 
-**Final Fantasy IV** l'ho [rigiocato di recente in versione 3D](/posts/final-fantasy-iv-3d), e in passato avevo giocato anche l'originale SNES con una traduzione amatoriale che garantiva le stesse cose della versione giapponese, stanza dei programmatori inclusa (che nella Pixel Remaster, ahimè, è stata tolta).
+**Final Fantasy IV** l'ho [rigiocato di recente in versione 3D](/posts/final-fantasy-iv-3d/), e in passato avevo giocato anche l'originale SNES con una traduzione amatoriale che garantiva le stesse cose della versione giapponese, stanza dei programmatori inclusa (che nella Pixel Remaster, ahimè, è stata tolta).
 
 ![Final Fantasy IV: lo scontro con le sorelle Magus](/img/pixel-remaster/ff4-sorelle-magus.jpg)
 
@@ -51,7 +51,7 @@ i dungeon pieni di stanze vuote di Final Fantasy II, il tremebondo dungeon della
 
 Credo però che sia un ottimo compromesso, molto più onesto dei cheat veri e propri inseriti nelle remaster di VII, VIII e IX, che di fatto permettono di ripristinare gli HP con un tasto o cose del genere: ovviamente si possono ignorare eh (com'è giusto che sia) ma il fatto che esistano boh, per me resta sempre una nota stonata.
 
-E se penso proprio alla remastered del mio amato [Final Fantasy VIII](/posts/Final-Fantasy-VIII), con i modelli 3D "dissidiati" di Squall e Rinoa e i fondali sgranati in un'ottimizzazione fatta a culo di macaco...
+E se penso proprio alla remastered del mio amato [Final Fantasy VIII](/posts/final-fantasy-viii/), con i modelli 3D "dissidiati" di Squall e Rinoa e i fondali sgranati in un'ottimizzazione fatta a culo di macaco...
 
 A parte che mi metto a piangere, ma ecco non posso che essere felice del lavoro fatto su queste vecchie glorie NES / SNES, complessivamente molto più curato e ben pensato.
 
@@ -59,7 +59,7 @@ A parte che mi metto a piangere, ma ecco non posso che essere felice del lavoro 
 
 ## Pixel, musica e font
 
-Gli sprite sono stati ridisegnati sotto la supervisione di [Kazuko Shibuya](/posts/intervista-kazuko-shibuya), la stessa che aveva curato la pixel art degli originali, e si vede: sono puliti e fedeli senza scadere nel "filtrone" o nel ritocco moderno che rovinò completamente Final Fantasy VI nella sopracitata versione 2014.
+Gli sprite sono stati ridisegnati sotto la supervisione di [Kazuko Shibuya](/posts/intervista-kazuko-shibuya/), la stessa che aveva curato la pixel art degli originali, e si vede: sono puliti e fedeli senza scadere nel "filtrone" o nel ritocco moderno che rovinò completamente Final Fantasy VI nella sopracitata versione 2014.
 
 ![Final Fantasy V: il gruppo coi chocobo](/img/pixel-remaster/ff5-chocobo.jpg)
 

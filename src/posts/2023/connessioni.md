@@ -39,7 +39,7 @@ Ora, ho notato che esiste un elemento comune che finisce sempre per conquistarmi
 
 _il Tempo_, specie se sommato al concetto di fato e destino. 
 
-Non è un caso se il mio videogioco preferito sia _Final Fantasy VIII_, io ami tantissimo _Chrono Trigger_ e abbia scritto [pure un libro](/projects/giochi-troppo) che parte ragionando proprio sul discorso tempo.
+Non è un caso se il mio videogioco preferito sia _Final Fantasy VIII_, io ami tantissimo _Chrono Trigger_ e abbia scritto [pure un libro](/projects/giochi-troppo/) che parte ragionando proprio sul discorso tempo.
 
 Inutile dire che il romanzo di Uspenski mi ha totalmente rapito ([qui su Lore trovate un mio veloce commento](https://lore.livellosegreto.it/user/xabacadabra/comment/17112#anchor-17112)), anche perché per qualche strana ragione provo un affinità assurda con i personaggi scritti dai russi dei primi del '900 (non per niente il mio libro preferito è _Il maestro e Margherita_ di Bulgakov)
 

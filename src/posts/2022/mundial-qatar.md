@@ -25,7 +25,7 @@ Aun con todas sus limitaciones, en los últimos años **me enamoré del Uruguay 
 
 Me volví bastante hostil a este mundo [en 2007](https://en.wikipedia.org/wiki/Catania_football_riot#Filippo_Raciti): 
 
-Yo vivía en la provincia de Catania y la muerte de Raciti me afectó mucho, por lo que desde hace una década (más o menos) sigo todo de forma mucho más esporádica (la selección Italiana y, de vez en cuando, algo en [español](https://www.andreacorinti.com/posts/la-charla-del-flaco-gareca)).
+Yo vivía en la provincia de Catania y la muerte de Raciti me afectó mucho, por lo que desde hace una década (más o menos) sigo todo de forma mucho más esporádica (la selección Italiana y, de vez en cuando, algo en [español](https://www.andreacorinti.com/posts/la-charla-del-flaco-gareca/)).
 
 ## Copa del Mundo en Qatar
 

@@ -21,7 +21,7 @@ Tutto il racconto, foto imbarazzanti incluse, è in questo post del 2024: [_"La 
 
 ## Un progetto personale, di vita e (un po') di lavoro
 
-Questo sito è sia una webcasa che un giornaletto, un raccoglitore dove tengo insieme recensioni e deliri vari, ed è anche il posto da cui sono nati progetti un minimo più strutturati come [_Giochi Troppo!_](/projects/giochi-troppo/) e [_Troppo Social_](/projects/troppo-social/).
+Questo sito è sia una webcasa che un giornaletto, un raccoglitore dove tengo insieme recensioni e deliri vari, ed è anche il posto da cui sono nati progetti un minimo più strutturati come [_Giochi Troppo!_](/projects/giochi-troppo/) e [_Troppo Social_](/libri/troppo-social/).
 
 È il mio biglietto da visita digitale sì, ma vecchio stampo, ed è la prova provata che un profilo social può sparire da un giorno all'altro (bannato, cancellato, spolpato dagli algoritmi, comprato da chi ci fa quello che vuole) mentre un sitarello resta mio, e giocoforza deve somigliarmi nel bene e (spero non troppo) nel male.
 

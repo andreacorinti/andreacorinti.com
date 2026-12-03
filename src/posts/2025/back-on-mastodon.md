@@ -11,7 +11,7 @@ lang: it-IT
 
 ### Fine della Monoistanza
 
-ho deciso di chiudere la mia monoistanzina GoToSocial: mi ci sono trovato benissimo e credo sia stato un esperimento molto figo, ma diciamo che il mio problema è col fediverso nel complesso ([qui](/posts/scadenza-fediverso) avevo già elencato i dettagli) 
+ho deciso di chiudere la mia monoistanzina GoToSocial: mi ci sono trovato benissimo e credo sia stato un esperimento molto figo, ma diciamo che il mio problema è col fediverso nel complesso ([qui](/posts/scadenza-fediverso/) avevo già elencato i dettagli) 
 
 ### Ritorno su Mastodon.social 
 

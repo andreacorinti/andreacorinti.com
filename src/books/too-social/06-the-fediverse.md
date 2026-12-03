@@ -59,7 +59,7 @@ Actually, a bit of healthy suspicion is well warranted:
 
 I myself have more than a few doubts about **Mastodon and mastodon.social**, the main piece of software and the largest instance in the Fediverse, run by the foundation headed by **Eugen Rochko**, the developer and creator of Mastodon itself.
 
-If you want to know more, I'll point you to [this post on my blog](https://www.andreacorinti.com/posts/ita/mastodon%20e%20fediverso/) and [this other one from Fedi.Tips](https://fedi.tips/its-a-really-bad-idea-to-join-a-big-server/)
+If you want to know more, I'll point you to [this post on my blog](https://www.andreacorinti.com/posts/mastodon%20e%20fediverso/) and [this other one from Fedi.Tips](https://fedi.tips/its-a-really-bad-idea-to-join-a-big-server/)
 
 it's basically the same conversation we could have about Linux and its distributions: not everything is as virtuous as it looks, but at least we're not talking about monstrous techno-feudal giants, which by now increasingly resemble the infamous *zaibatsu* William Gibson describes in his cyberpunk novels.
 

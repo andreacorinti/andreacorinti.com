@@ -175,7 +175,7 @@ Una spiegazione grafica qui:
 
 ## Sequel
 
-Visto che questo post stava diventava enorme, la questione è proseguita [qui](/posts/mastodon-uno)
+Visto che questo post stava diventava enorme, la questione è proseguita [qui](/posts/mastodon-uno/)
 
 Come detto, per qualsiasi osservazione o commento metto a disposizione questo post:
 

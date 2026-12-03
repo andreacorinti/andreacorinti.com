@@ -9,7 +9,7 @@ date: 2026-11-30
 lang: it-IT
 ---
 
-[_**Ottobre 2026**_](/posts/2026-10-disco-del-mese)
+[_**Ottobre 2026**_](/posts/2026-10-disco-del-mese/)
 
 TODO: intro
 

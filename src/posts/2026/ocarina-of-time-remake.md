@@ -38,7 +38,7 @@ Ecco, qui parliamo proprio di un altro mondo per una somma di motivi, ma se ho c
 
 ### Sugli allori (e meno male)
 
-Intanto è buffo, perché sembra che questo remake sia nato per smentire i miei millemila discorsi sul [remake di Final Fantasy VII](/posts/Final-Fantasy-VII-Remake/), su quanto cioè non so quanto mi sarebbe interessato rivedere una storia che già amo e conosco a memoria con una grafica moderna e qualche quality of life... lo stesso gioco paro paro, insomma.
+Intanto è buffo, perché sembra che questo remake sia nato per smentire i miei millemila discorsi sul [remake di Final Fantasy VII](/posts/final-fantasy-vii-remake/), su quanto cioè non so quanto mi sarebbe interessato rivedere una storia che già amo e conosco a memoria con una grafica moderna e qualche quality of life... lo stesso gioco paro paro, insomma.
 
 Quindi, pur detestando cordialmente la riscrittura dei remake di FF7, applaudivo il coraggio di fare qualcosa di nuovo e inedito (per me orribile, ma vabbè) invece di adagiarsi sugli allori...
 

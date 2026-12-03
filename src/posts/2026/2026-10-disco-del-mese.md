@@ -9,7 +9,7 @@ date: 2026-11-23
 lang: it-IT
 ---
 
-[_**Settembre 2026**_](/posts/2026-09-disco-del-mese)
+[_**Settembre 2026**_](/posts/2026-09-disco-del-mese/)
 
 In spaventoso ritardo, e conseguentemente sarà così anche per novembre e dicembre direi: temo proprio che questa rubrichetta andrà in pensione con il 2027, ma mai dire mai!
 

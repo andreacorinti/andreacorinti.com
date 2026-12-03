@@ -61,7 +61,7 @@ Ora, chiaramente pure Nintendo è parte in causa del discorso e mediamente l'eve
 
 Però è anche vero che se prendo in prestito da mio fratello un gioco per la Switch 1 comprato 6 anni fa la Switch 2 _me lo fa partire_.
 
-Che se tra qualche mese gliene dovessi regalare una, potrei pure dargli il mio Pokopia visto che, [come si diceva qui](/posts/Pokopia/), oramai con me prenderà polvere.
+Che se tra qualche mese gliene dovessi regalare una, potrei pure dargli il mio Pokopia visto che, [come si diceva qui](/posts/pokopia/), oramai con me prenderà polvere.
 
 Che da non collezionista, tornare a prendere in mano la cassettina di un gioco con tutta la ritualità del caso mi ha comunque emozionato.
 

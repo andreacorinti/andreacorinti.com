@@ -9,7 +9,7 @@ date: 2026-07-29
 lang: it-IT
 ---
 
-[_**Giugno 2026**_](/posts/2026-06-disco-del-mese)
+[_**Giugno 2026**_](/posts/2026-06-disco-del-mese/)
 
 Extra mese che però ci voleva per forza: progressive Metal con una voce grunge anni '90, bassone potente e assoli da stoner band? E synth da Nobuo Uematsu in carriola?
 
@@ -71,4 +71,4 @@ Non un capolavoro, molto disco-cosplay-del-passato, però oh è comunque molto b
 
 Peccato siano dall'altra parte dell'atlantico, perché sono proprio il tipo di gruppo che sentirei volentierissimo alla generica sagra della birra di provincia.
 
-[_**Agosto 2026**_](/posts/2026-08-disco-del-mese)
+[_**Agosto 2026**_](/posts/2026-08-disco-del-mese/)

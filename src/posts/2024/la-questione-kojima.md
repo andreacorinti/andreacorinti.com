@@ -27,7 +27,7 @@ Questo per dire che l'ascolto di _Yellow Submarine_ potrà pure farmi venire le 
 
 Forse no, ma ragioniamo un attimo sulla sua carriera: 
 
-Nel 1987, con il primo _Metal Gear_, Kojima definì il canone per il videogame Stealth inserendo una narrazione all'interno di un videogame che avrebbe pure potuto farne a meno (ne parlavo [nel post su Palworld](/posts/palworld))
+Nel 1987, con il primo _Metal Gear_, Kojima definì il canone per il videogame Stealth inserendo una narrazione all'interno di un videogame che avrebbe pure potuto farne a meno (ne parlavo [nel post su Palworld](/posts/palworld/))
 
 Da lì in poi, tutti i suoi lavori successivi furono caratterizzati da un fortissimo taglio cinematografico che "rubava" a più non posso dal cinema (vedi _Snatcher_ e _Policenauts_). 
 
