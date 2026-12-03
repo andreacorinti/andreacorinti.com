@@ -96,11 +96,11 @@ Non è male, ma mi pare tutto molto vecchio: la base è un Moby che non aspetta 
 
 ## Giorgia
 
-<iframe src="https://livellosegreto.it/@xabacadabra/109831238653403917/embed" class="mastodon-embed" style="max-width: 100%; border: 0" width="400" allowfullscreen="allowfullscreen"></iframe><script src="https://livellosegreto.it/embed.js" async="async"></script>
+_(qui c'era un mio toot da livellosegreto.it, che nel frattempo non esiste più)_
 
 ## Colapesce Dimartino 
 
-<iframe src="https://livellosegreto.it/@xabacadabra/109831238653403917/embed" class="mastodon-embed" style="max-width: 100%; border: 0" width="400" allowfullscreen="allowfullscreen"></iframe><script src="https://livellosegreto.it/embed.js" async="async"></script> 
+_(qui c'era un mio toot da livellosegreto.it, che nel frattempo non esiste più)_ 
 
 sono un trappolone per millennial nostalgici di un'epoca che non hanno mai vissuto (Italia anni '70-'80) e infatti è forse la canzone che mi è piaciuta di più: bravi picciotti
 

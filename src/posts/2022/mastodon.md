@@ -41,7 +41,7 @@ Oltre a Twitter in mano a Musk, bisogna tenere gli occhi ben puntati su quanto a
 
 In linea di massima, direi che c'è decisamente necessità di aria fresca
 
-<iframe src="https://mastodon.uno/@FraZan999/109286155331556099/embed" class="mastodon-embed" style="max-width: 100%; border: 0" width="400" allowfullscreen="allowfullscreen"></iframe><script src="https://mastodon.uno/embed.js" async="async"></script>
+_(qui c'era un toot di FraZan999 da mastodon.uno, che nel frattempo non esiste più)_
 
 <iframe src="https://mastodon.uno/@piccia/109299167898523995/embed" class="mastodon-embed" style="max-width: 100%; border: 0" width="400" allowfullscreen="allowfullscreen"></iframe><script src="https://mastodon.uno/embed.js" async="async"></script>
 

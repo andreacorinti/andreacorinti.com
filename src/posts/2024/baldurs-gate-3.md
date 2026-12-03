@@ -78,4 +78,4 @@ _SI-PUÒ-FARE!_
 
 ## Thread
 
-<iframe src="https://livellosegreto.it/@xabacadabra/112008385182711442/embed" class="mastodon-embed" style="max-width: 100%; border: 0" width="400" allowfullscreen="allowfullscreen"></iframe><script src="https://livellosegreto.it/embed.js" async="async"></script>
+_(qui c'era un mio toot da livellosegreto.it, che nel frattempo non esiste più)_

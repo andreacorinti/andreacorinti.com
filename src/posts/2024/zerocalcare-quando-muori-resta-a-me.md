@@ -59,4 +59,4 @@ PS: e sta tranquillo, che i Social Distortion _Sex, Love and Rock 'n' Roll_ l'ha
 
 ## Thread
 
-<iframe src="https://livellosegreto.it/@xabacadabra/112574428093898450/embed" class="mastodon-embed" style="max-width: 100%; border: 0" width="400" allowfullscreen="allowfullscreen"></iframe><script src="https://livellosegreto.it/embed.js" async="async"></script>
+_(qui c'era un mio toot da livellosegreto.it, che nel frattempo non esiste più)_

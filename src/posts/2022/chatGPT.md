@@ -83,4 +83,4 @@ Grazie per i tuoi complimenti! Sono felice di aver potuto aiutarti e di aver con
 
 ## Commenti 
 
-<iframe src="https://livellosegreto.it/@xabacadabra/109457886916779808/embed" class="mastodon-embed" style="max-width: 100%; border: 0" width="400" allowfullscreen="allowfullscreen"></iframe><script src="https://livellosegreto.it/embed.js" async="async"></script>
+_(qui c'era un mio toot da livellosegreto.it, che nel frattempo non esiste più)_
