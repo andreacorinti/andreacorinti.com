@@ -97,6 +97,8 @@ And Rocksky itself tells me it did the check a few minutes ago, with a "watermar
 
 <figure class="post-figure"><img src="/img/da-lastfm-a-tealfm/rocksky-mirror.png" alt="Rocksky settings: mirror enabled, last polled on 3 December 2026 at 08:44:01, watermark at 08:42:30"><figcaption>...and Rocksky's mirror says it's active and up to date</figcaption></figure>
 
+I do have a theory though (and suspect number one is always him, Malachite): to write the plays into my account Rocksky has to go through the same Bluesky write limits that the import is devouring down to the last point, so maybe it does read the new plays, but when it tries to save them it finds the door closed... to clear my doubts I stopped the import for a while and I'm trying again, I'll let you know!
+
 ## What about Last.fm?
 
 Last.fm stays, and it has to: it's the source of the whole chain, so I'm not leaving it.
@@ -106,3 +108,5 @@ What I still have to decide is whether it's still worth linking it here on the b
 Meanwhile, if you're curious, you can find my listens both on my [teal.fm profile](https://teal.fm/profile/andreacorinti.com) and on my [Rocksky](https://rocksky.app/profile/andreacorinti.com) one.
 
 Thanks to Zel for dragging me into the Atmosphere, to Ste for the answer and the link, to Dan Abramov for the article and to Ewan for Malachite and the tip!
+
+_PS: I wanted to share this post on Bluesky too, but right now it greets me with a nice "Rate Limit Exceeded", most likely because of the Malachite import eating up all the write limits of my account (which is kinda funny, let's say). I'll post it there as soon as I can!_

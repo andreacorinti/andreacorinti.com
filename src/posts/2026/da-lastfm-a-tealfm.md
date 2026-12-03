@@ -95,6 +95,8 @@ E Rocksky stesso mi dice di aver fatto il controllo pochi minuti fa, con un "wat
 
 <figure class="post-figure"><img src="/img/da-lastfm-a-tealfm/rocksky-mirror.png" alt="Impostazioni di Rocksky: mirror attivo, ultimo controllo il 3 dicembre 2026 alle 08:44:01, watermark alle 08:42:30"><figcaption>...e il mirror di Rocksky dice di essere attivo e aggiornato</figcaption></figure>
 
+Un'ipotesi però ce l'ho (e il sospettato numero uno è sempre lui, Malachite): per scrivere gli ascolti nel mio account Rocksky deve passare dagli stessi limiti di scrittura di Bluesky che l'importazione si sta divorando fino all'ultimo punto, quindi magari gli ascolti nuovi li legge, ma quando prova a salvarli trova la porta chiusa... per togliermi il dubbio ho fermato un po' l'importazione e riprovo, vi farò sapere!
+
 ## E Last.fm?
 
 Last.fm resta, e per forza di cose: è la fonte di tutto il giro, quindi da lì non me ne vado.
@@ -104,3 +106,7 @@ Quello che devo ancora decidere è se valga ancora la pena linkarlo qui sul blog
 Intanto, se volete curiosare, i miei ascolti li trovate sia sul [profilo teal.fm](https://teal.fm/profile/andreacorinti.com) che su quello [Rocksky](https://rocksky.app/profile/andreacorinti.com).
 
 Grazie a Zel per avermi trascinato nell'Atmosphere, a Ste per la risposta e il link, a Dan Abramov per l'articolo e a Ewan per Malachite e per il consiglio!
+
+_PS: questo post l'avrei voluto condividere anche su Bluesky, ma al momento mi risponde con un bel "Rate Limit Exceeded", molto probabilmente proprio per colpa dell'importazione di Malachite che si sta mangiando tutti i limiti di scrittura del mio account (e la cosa fa anche un po' ridere, ecco). Appena potrò lo posterò anche lì!_
+
+<mastodon-comments host="mastodon.social" user="Xabacadabra" tootId="117721326709829300"></mastodon-comments>
