@@ -10,6 +10,8 @@ lang: en-US
 translation: /posts/dedicember-arc/
 bluesky: "https://bsky.app/profile/andreacorinti.com/post/3n3oeilalek2d"
 fediverse: ""
+# Standard.site: post precedente all'attivazione, incluso a mano
+standardSite: true
 ---
 
 <small>_cover image: Icicle Inn from Final Fantasy VII, Squaresoft, 1997_</small>

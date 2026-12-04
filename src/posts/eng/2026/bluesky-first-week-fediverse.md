@@ -9,6 +9,8 @@ date: 2026-11-25
 lang: en-US
 bluesky: "https://bsky.app/profile/andreacorinti.com/post/3n35ghkotzk2i"
 fediverse: "https://mastodon.social/@andreacorinti.com@bsky.brid.gy/117677681179282000"
+# Standard.site: post precedente all'attivazione, incluso a mano
+standardSite: true
 ---
 
 A few days ago I wrote about [Mastodon, Bluesky and the language problem](/posts/mastodon-bluesky-english/) and ended it with a half-baked idea, Italian on Mastodon and English on Bluesky... well, I actually did it!

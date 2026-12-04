@@ -112,6 +112,12 @@
     {%- if feedEn %}
     <link rel="alternate" type="application/rss+xml" title="English posts" href="/feed-en.xml">
     {%- endif %}
+    {#- Standard.site: solo i post inglesi che hanno un record sull'AT Protocol
+        (standardSiteDoc lo calcola eng.11tydata.js, regole in
+        plugins/standard-site/lib.js). Verifica che record e pagina sono miei. #}
+    {%- if standardSiteDoc %}
+    <link rel="site.standard.document" href="{{ standardSiteDoc.uri }}">
+    {%- endif %}
     {% if comments %}
     {# mastodon-comments.js / misskey-comments.js are only embedded inside
        actual post content (<mastodon-comments>/<misskey-comments> tags in

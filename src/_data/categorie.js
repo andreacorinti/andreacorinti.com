@@ -8,6 +8,6 @@ module.exports = {
   "film-serie": "Movies, TV & Fumettame",
   musica: "Music",
   xabologia: "Xabologia",
-  // tutti i post in posts/eng/<anno>/ (tag assegnato da eng.11tydata.json)
+  // tutti i post in posts/eng/<anno>/ (tag assegnato da eng.11tydata.js)
   english: "English",
 };

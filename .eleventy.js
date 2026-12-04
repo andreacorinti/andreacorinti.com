@@ -8,6 +8,7 @@ const pluginTOC = require('eleventy-plugin-toc');
 const { default: Image, generateHTML: generateImageHTML } = require("@11ty/eleventy-img");
 const packageVersion = require("./package.json").version;
 const filters = require('./src/_11ty/filters');
+const standardSite = require("./plugins/standard-site/lib");
 
 module.exports = function (eleventyConfig) {
   eleventyConfig.addPlugin(syntaxHighlight);
@@ -67,7 +68,7 @@ module.exports = function (eleventyConfig) {
   // Italian posts live in per-year folders (posts/2013/, posts/2014/, ...);
   // English ones live under posts/eng/, split by year too (posts/eng/2026/,
   // ...), so the two languages stay separate but browse the same way. The
-  // year subfolder is only for tidiness: eng.11tydata.json cascades into it
+  // year subfolder is only for tidiness: eng.11tydata.js cascades into it
   // and the permalink uses fileSlug, so URLs stay flat (/posts/slug/) and
   // moving a file between years never changes its URL or feed GUID. Every
   // English glob below must be posts/eng/**/*.md (not *.md) to reach the
@@ -132,6 +133,28 @@ module.exports = function (eleventyConfig) {
     return collection.getFilteredByGlob("./src/posts/eng/**/*.md")
       .filter((item) => item.data.layout === "posteng")
       .reverse();
+  });
+  // Standard.site: i post inglesi che hanno un record site.standard.document
+  // (regole in plugins/standard-site/lib.js). Finita la build, l'elenco va in
+  // .standard-site/manifest.json, fuori da public/: lo leggono il plugin
+  // Netlify (che pubblica solo in produzione) e `npm run standard-site:dry`.
+  let standardSiteManifest = null;
+  eleventyConfig.addCollection("standardSiteDocs", function(collection) {
+    const docs = collection.getFilteredByGlob("./src/posts/eng/**/*.md")
+      .map((item) => ({ item, ref: standardSite.documentRef(item.data) }))
+      .filter(({ ref }) => ref);
+    standardSiteManifest = {
+      publicationUri: standardSite.config.publicationUri,
+      documents: docs.map(({ item, ref }) => ({ ...ref, record: standardSite.buildRecord(item.data) })),
+    };
+    return docs.map(({ item }) => item);
+  });
+  eleventyConfig.on("eleventy.after", () => {
+    if (!standardSiteManifest) return;
+    const fs = require("fs");
+    const path = require("path");
+    fs.mkdirSync(path.dirname(standardSite.MANIFEST), { recursive: true });
+    fs.writeFileSync(standardSite.MANIFEST, JSON.stringify(standardSiteManifest, null, 2) + "\n");
   });
   eleventyConfig.addCollection("blogesp", function(collection) {
     return collection.getFilteredByGlob("./src/posts/20*/*.md")

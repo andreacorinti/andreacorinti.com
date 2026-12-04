@@ -1,0 +1,11 @@
+---
+eleventyAllowMissingExtension: true
+layout: false
+eleventyExcludeFromCollections: true
+eleventyComputed:
+  permalink: "{% if standardSiteConfig.publicationUri %}/.well-known/site.standard.publication{% else %}false{% endif %}"
+---
+{#- Standard.site: AT-URI della publication del blog inglese, in chiaro.
+    Il valore sta in src/_data/standardSiteConfig.json; finché è vuoto il file
+    non viene generato. -#}
+{{ standardSiteConfig.publicationUri }}

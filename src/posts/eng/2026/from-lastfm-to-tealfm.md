@@ -10,6 +10,8 @@ lang: en-US
 translation: /posts/da-lastfm-a-tealfm/
 bluesky: "https://bsky.app/profile/andreacorinti.com/post/3n3r4bxf7g22g"
 fediverse: ""
+# Standard.site: post precedente all'attivazione, incluso a mano
+standardSite: true
 ---
 
 <small>_cover image: [His Master's Voice](https://commons.wikimedia.org/wiki/File:His_Master%27s_Voice.jpg) by Francis Barraud, 1898, public domain: Nipper, the first listener in history to get noticed_</small>

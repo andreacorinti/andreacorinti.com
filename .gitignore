@@ -24,3 +24,6 @@ _cache
 
 # PDF del curriculum con mail, telefono e indirizzo completi: solo in locale, mai nel repo né sul sito
 cv-privato/
+
+# Standard.site: elenco dei record generato da 11ty a ogni build (plugins/standard-site)
+.standard-site/
