@@ -146,7 +146,7 @@ _Mastodon e Pleroma che fanno pulizia dello spam, cioè il lavoro (spesso gratui
 **Cosa funziona:**
 
 - comunità piccole con regole proprie, e [istanze tematiche](/posts/istanze-tematiche/) dove trovi subito gente col tuo stesso pallino;
-- moderatori in carne e ossa, spesso vicini alla comunità (e lo spam, rispetto a Bluesky, è quasi un miraggio);
+- moderatori in carne e ossa, spesso vicini alla comunità (e lo spam, rispetto a Bluesky, è quasi un miraggio...almeno, se non siete su mastodon.social o un'altra istanza gargantuesca);
 - se un'istanza diventa tossica le altre possono "staccarla", e nessuno può comprarsi tutto il fediverso in un colpo.
 
 **Cosa non funziona:**
