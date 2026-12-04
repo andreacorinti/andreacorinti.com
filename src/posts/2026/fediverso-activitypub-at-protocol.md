@@ -270,4 +270,4 @@ E fa specie, davvero, che non se ne rendano conto non solo tante persone e tanti
 
 fino al giorno in cui l'algoritmo cambia umore, o la pagina viene sospesa per sbaglio, e a quel punto tocca ricominciare da zero.
 
-<mastodon-comments host="mastodon.social" user="Xabacadabra" tootId="TODO"></mastodon-comments>
+<mastodon-comments host="mastodon.social" user="Xabacadabra" tootId="117728015746363143"></mastodon-comments>
