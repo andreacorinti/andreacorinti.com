@@ -59,4 +59,5 @@ perpetually work in progress...
 | [**Angry Metal Guy**](https://www.angrymetalguy.com/) | One of the few music review sites I follow |
 | [**The Progressive Subway**](https://theprogressivesubway.com/) | Like AMG, but prog-focused and with also very inspiring articles |
 | [**Robert Birming**](https://robertbirming.com/) | Cosy personal blog and home of [Knowember](https://robertbirming.com/knowember/), a lovely way to discover new bloggers |
-| [**Ewan Croft**](https://ewancroft.uk/) | Personal site and blog built on the AT Protocol, by the author of [Malachite](https://malachite.croft.click/) | 
+| [**Ewan Croft**](https://ewancroft.uk/) | Personal site and blog built on the AT Protocol, by the author of [Malachite](https://malachite.croft.click/) |
+| [**David Revoy**](https://www.davidrevoy.com/) | French artist behind _Pepper&Carrot_ and many lovely fediverse mascots, all made with free software and released under Creative Commons | 
