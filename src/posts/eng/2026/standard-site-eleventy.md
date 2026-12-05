@@ -7,15 +7,14 @@ immagine: /img/standard-site-eleventy/bluesky-butterfly.jpg
 tags: ["internet"]
 date: 2026-12-05
 lang: en-US
-bluesky: ""
+bluesky: "https://bsky.app/profile/andreacorinti.com/post/3n3vv4qlbuk27"
 fediverse: ""
 ---
 
 <!-- DA FARE prima del push:
      - screenshot dell'anteprima su Bluesky (un post nuovo che linka un articolo con il record) nella sezione finale;
      - screenshot dei tre articoli sull'account bridged, dal tuo Mastodon, nella sezione su Bridgy Fed;
-     - intro e conclusione: riscrivile come vuoi;
-     - dopo averlo postato su Bluesky, compilare `bluesky:`. -->
+     - intro e conclusione: riscrivile come vuoi. -->
 
 <small>_cover image: the [Bluesky butterfly](https://commons.wikimedia.org/wiki/File:Bluesky_butterfly-logo.svg), public domain, on a sky gradient_</small>
 
