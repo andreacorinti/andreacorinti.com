@@ -32,12 +32,12 @@ module.exports = {
     // da aggiornare a mano ogni tanto, la data compare sulla pagina.
     speedlify: {
       url: "https://www.speedlify.dev/site/www-andreacorinti-com/",
-      date: "26 novembre 2026",
-      dateEn: "26 November 2026",
-      rank: 233,
-      total: "1.136",
-      totalEn: "1,136",
-      perf: 98,
+      date: "5 dicembre 2026",
+      dateEn: "5 December 2026",
+      rank: 92,
+      total: "1.147",
+      totalEn: "1,147",
+      perf: 100,
       a11y: 100,
       best: 100,
       seo: 100
