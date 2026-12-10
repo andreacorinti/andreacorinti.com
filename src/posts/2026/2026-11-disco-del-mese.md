@@ -66,3 +66,5 @@ Questo è il loro decimo disco, omonimo e uscito in totale indipendenza, diretta
 Ma beh, ogni tanto ci vuole anche questo!
 
 Mi è piaciuta molto _The Guardian Lie_, ma devo riascoltarmelo quando capita che è un bel sottofondo a prescindere
+
+<mastodon-comments host="mastodon.social" user="Xabacadabra" tootId="117761881377404291"></mastodon-comments>
