@@ -1,17 +1,31 @@
 ---
 layout: postita
 title: "Disco del Mese - Novembre 2026"
-subtitle: "TODO: disco vincitore"
-sommario: "TODO"
-immagine: https://f4.bcbits.com/img/a0279403368_10.jpg
+subtitle: "HYPNO5E - Trame Noire"
+sommario: "Anche qui in ritardo, ma ci siamo! Il disco del mese va agli HYPNO5E con Trame Noire!"
+immagine: /img/archivio/musica/2026-11-disco-del-mese-cover.jpg
 tags: ["musica"]
-date: 2026-11-30
+date: 2026-12-10
 lang: it-IT
 ---
 
 [_**Ottobre 2026**_](/posts/2026-10-disco-del-mese/)
 
-TODO: intro
+Anche qui in ritardo, ma ci siamo!
+
+Il disco del mese va agli HYPNO5E con _Trame Noire_!
+
+Prog francese, da Montpellier, e parecchio interessante: un metal progressivo molto cinematografico, che alterna muri di chitarre e lunghe parti sospese, con cinque tracce per una quarantina di minuti (la titletrack sfiora i dieci).
+
+Non il solito prog, e forse per questo alla fine mi sento di metterlo in cima:
+
+### Daedric Shryne - Galactic Pain
+
+![Daedric Shryne - Galactic Pain](https://f4.bcbits.com/img/a0969556048_10.jpg)
+
+Simpatici crucchi da Amburgo che suonano proprio da heavy tedesco dei bei tempi (non di rado ho ripensato ai miei cari vecchi Blind Guardian e a tutta quella scuola lì, ma inserite "gruppo heavy tedesco anni '80-'90" e capite subito che la risma è quella)...
+
+Poi si chiamano Daedric Shryne e cioè, il mio cuore di Lorkhan nella Red Mountain di Vvardenfell ha sussultato: musicalmente è l'usato sicuro e tutto, ma mi sono piaciuti molto!
 
 ### Once Upon A Winter - One Last Walk
 
@@ -23,11 +37,13 @@ Tutto parte dal progetto solista di Ilias Kakanis, che qui suona chitarre, canta
 
 Dei loro lavori forse ho apprezzato di più [_Pain and other pleasures_](https://onceuponawinter.bandcamp.com/album/pain-and-other-pleasures) del 2019, ma c'è sempre tanto di interessante e originale.
 
-### HYPNO5E - Trame Noire
+### Rosetta - Temporal Lapse
 
-![HYPNO5E - Trame Noire](https://f4.bcbits.com/img/a2608126471_10.jpg)
+![Rosetta - Temporal Lapse](https://f4.bcbits.com/img/a0819380105_10.jpg)
 
-Prog francese, da Montpellier, e parecchio interessante: un metal progressivo molto cinematografico, che alterna muri di chitarre e lunghe parti sospese, con cinque tracce per una quarantina di minuti (la titletrack sfiora i dieci) che vanno ascoltate tutte d'un fiato, altro che playlist.
+Post-metal da Philadelphia, in giro dal 2003 e qui al primo disco lungo dopo _Utopioid_ del 2017: tanta atmosfera, muri di chitarre e pezzi lunghi che si prendono tutto il tempo che vogliono (_Curl Up and Deny_ arriva a otto minuti)...
+
+Interessante, non c'è che dire, anche se non mi ha particolarmente galvanizzato, ma forse sono io che non ero nel mood giusto: da riascoltare con calma, magari in una di quelle serate grigie in cui va giù meglio.
 
 ### Thrakian - The Way
 
