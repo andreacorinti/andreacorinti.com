@@ -103,3 +103,5 @@ Lo so: in teoria questa rubrica sarebbe nata per parlare _bene_ di nuovi dischi,
 una produzione di plastica, una collaborazione con Anders Fridén (In Flames) dove nessuno mi sembra crederci davvero tranne l'etichetta, alcune melodie interessanti (_We Will Not Disband_ potenzialmente molto bella) soffocate da un ovattato che boh, pare preso dai Coldplay con timidi tentativi di djent qui e la.
 
 Mo so cosa state pensando perché l'internet è fatto così, ma ci tengo a precisare che non sto assolutamente dicendo _"che album di merda"_, probabilmente è anche colpa mia che avevo alzato un po' troppo l'asticella delle aspettative, oppure di questo mese davvero colmo di uscite fantastiche.
+
+[_**Dicembre 2024**_](/posts/disco-del-mese-12-2024/)

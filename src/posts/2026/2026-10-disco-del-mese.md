@@ -74,3 +74,5 @@ Assurdo pensare che sia stato registrato in single take, e anche se non è esatt
 Bel black metal atmosferico vecchio stampo (strano vengano da Washington e non dalla Norvegia).
 
 Non è proprio il mio genere per l'abbondanza di scream (di mio sono più da growl belli bassi), ma strumentalmente è molto bello e interessante, con atmosfere ampie e stratificate che meritano più di un ascolto.
+
+[_**Novembre 2026**_](/posts/2026-11-disco-del-mese/)

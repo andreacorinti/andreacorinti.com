@@ -83,3 +83,4 @@ i Villagers of Ioannina City tornano dopo 7 anni, ma sul momento mi ha preso dec
 
 (magari ci torno sopra e cambio idea, vedremo!)
 
+[_**Ottobre 2026**_](/posts/2026-10-disco-del-mese/)
