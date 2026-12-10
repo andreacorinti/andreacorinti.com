@@ -17,7 +17,9 @@ Il disco del mese va agli HYPNO5E con _Trame Noire_!
 
 Prog francese, da Montpellier, e parecchio interessante: un metal progressivo molto cinematografico, che alterna muri di chitarre e lunghe parti sospese, con cinque tracce per una quarantina di minuti (la titletrack sfiora i dieci).
 
-Non il solito prog, e forse per questo alla fine mi sento di metterlo in cima:
+Non il solito prog, e forse per questo alla fine mi sento di metterlo in cima: c'è death, roba evocativo transalpina a cui i francesi oramai ci hanno abituato, momenti atmosferici come detto molto cinematografici.
+
+Da riascoltare ancora un po', ma disco davvero interessante e coinvolgente!
 
 ### Daedric Shryne - Galactic Pain
 
