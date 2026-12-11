@@ -8,12 +8,9 @@ tags: ["videogiochi"]
 date: 2026-12-11
 lang: en-US
 translation: /posts/the-game-awards-2026/
-bluesky: ""
+bluesky: "https://bsky.app/profile/andreacorinti.com/post/3n4eyprgftk2t"
 fediverse: ""
 ---
-
-<!-- DA FARE prima del push:
-     - bluesky URL in front matter after posting. -->
 
 As I wrote many times, personally I don't care at all about awards, but stepping out of my own little discourse and looking at how the videogame industry moves (and the whole circus around it) it's clear they must be taken into account...
 
