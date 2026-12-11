@@ -10,9 +10,6 @@ lang: it-IT
 translation: /posts/my-take-on-the-game-awards-2026/
 ---
 
-<!-- DA FARE prima del push:
-     - tootId nel tag mastodon-comments in fondo. -->
-
 Come ho scritto molte volte, a me dei premi personalmente non frega nulla, ma uscendo dal mio discorso personale e considerando come si muove l'industria videoludica (e tutto il cucuzzaro) è chiaro che vanno tenuti in considerazione...
 
 ed è altrettanto chiaro che le ingerenze economiche, politiche e societarie hanno il loro peso, oltre al mero discorso della critica (vale per tutto eh, dagli Oscar a Sanremo).
@@ -131,4 +128,4 @@ Oh, Cyberpunk è sempre un gran setting, e _I'm Afraid of Americans_ di Bowie e 
 
 Devo ancora vedere altri trailer, quindi se c'è qualcosa di particolarmente memorabile che manca all'appello fatemi sapere, che recupero appena posso!
 
-<mastodon-comments host="mastodon.social" user="Xabacadabra" tootId="TODO"></mastodon-comments>
+<mastodon-comments host="mastodon.social" user="Xabacadabra" tootId="117766778557634226"></mastodon-comments>
