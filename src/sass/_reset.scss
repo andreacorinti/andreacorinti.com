@@ -113,6 +113,12 @@ img {
   height: auto;
 }
 
+/* Same for <video> in posts (e.g. a 1278×720 clip in a narrow column). */
+video {
+  max-width: 100%;
+  height: auto;
+}
+
 /* iframes (YouTube embeds etc.) never overflow the viewport on narrow
    screens. YouTube embeds specifically keep their 16:9 ratio instead of
    being squashed — unlike img, height="315" on an iframe doesn't scale
