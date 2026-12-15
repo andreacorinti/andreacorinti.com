@@ -47,7 +47,6 @@
     "npm-run-all2": "^8.0.4",
     "postcss": "^8.5.26",
     "postcss-scss": "^4.0.9",
-    "recursive-copy": "^2.0.14",
     "sass": "^1.103.1",
     "stylelint": "^17.14.1",
     "stylelint-config-standard": "^40.0.0",
@@ -63,5 +62,8 @@
     "eleventy-plugin-toc": "^1.1.5",
     "markdown-it-footnote": "^4.0.0",
     "slugify": "^1.6.9"
+  },
+  "overrides": {
+    "css-what": "^8.1.0"
   }
 }

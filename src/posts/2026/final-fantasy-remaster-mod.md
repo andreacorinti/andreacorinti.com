@@ -81,7 +81,7 @@ Immagine stirata per riempire il 16:9, sprite ridisegnati in HD sopra fondali ri
 <figcaption>La stessa colonna nella versione Steam (a sinistra) e a pixel puliti (a destra). Immagini: Lars Doucet, <a href="https://www.fortressofdoors.com/doing-an-hd-remake-the-right-way-ffvi-edition/">Fortress of Doors</a></figcaption>
 </figure>
 
-Quella vicenda, grazie al cielo, ci ha portato fino alle splendide Pixel Remaster: prodotti fatti con cura e dovizia, mi sento di dire, e se non erro con Square Enix ben dentro al progetto invece di delegare tutto ad altri team che evidentemente non hanno l'accortezza e le risorse per lavorare come si deve.
+Quella vicenda, grazie al cielo, ci ha portato fino alle splendide Pixel Remaster (ne parlavo [qui](/posts/final-fantasy-pixel-remaster-switch-2/)): prodotti fatti con cura e dovizia, mi sento di dire, e se non erro con Square Enix ben dentro al progetto invece di delegare tutto ad altri team che evidentemente non hanno l'accortezza e le risorse per lavorare come si deve.
 
 Giusto per rendere l'idea, ecco l'ottimo lavoro fatto con la Pixel Remaster di Final Fantasy VI:
 

@@ -85,7 +85,7 @@ The picture stretched to fill 16:9, sprites redrawn in HD over backgrounds left 
 
 That whole story, thank heavens, led us all the way to the splendid Pixel Remasters: products made with care and attention, I feel like saying, and if I'm not wrong with Square Enix well inside the project instead of handing everything to other teams that evidently don't have the care and the resources to work properly.
 
-Just to give you the idea, here's Final Fantasy VI in the Pixel Remaster, from a post of mine on Bluesky a few days ago:
+Just to give you the idea, here's the great job done on the Final Fantasy VI Pixel Remaster:
 
 <blockquote class="bluesky-embed" data-bluesky-uri="at://did:plc:pftjufgriyqcvqys2av3q3o6/app.bsky.feed.post/3n4lbozpvqk2y" data-bluesky-cid="bafyreias3pfwaktqo4hueskx7etloclgz2fhsmzx6jj5dk6qcwtdsotvna"><p lang="en">Every time I rewatch this scene from Final Fantasy VI it hits way harder than it has any right to:<br><br>It's one of the moments that convinced me video games could be real art. <br><br>(Now excuse me, I'm going to go cry a little 😭)</p>&mdash; Xab (<a href="https://bsky.app/profile/andreacorinti.com">@andreacorinti.com</a>) <a href="https://bsky.app/profile/andreacorinti.com/post/3n4lbozpvqk2y">December 13, 2026</a></blockquote>
 
