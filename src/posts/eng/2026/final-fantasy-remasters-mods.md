@@ -8,7 +8,7 @@ tags: ["videogiochi"]
 date: 2026-12-15
 lang: en-US
 translation: /posts/final-fantasy-remaster-mod/
-bluesky: ""
+bluesky: "https://bsky.app/profile/andreacorinti.com/post/3n4qbgqvfdc2k"
 fediverse: ""
 ---
 

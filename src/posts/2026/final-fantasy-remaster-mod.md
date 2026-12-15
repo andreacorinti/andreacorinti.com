@@ -119,4 +119,4 @@ Non è una guida, ma se volete metterci le mani questi sono i punti di partenza 
 - **Final Fantasy IX**: [Memoria Engine](https://www.nexusmods.com/finalfantasy9/mods/3), la riscrittura del motore fatta dalla community, e la [Moguri Mod](https://www.nexusmods.com/finalfantasy9/mods/32) per il rifacimento grafico;
 - **Final Fantasy X**: l'[External File Loader](https://www.nexusmods.com/finalfantasyxx2hdremaster/mods/150) come prerequisito, poi le mod di vyacharin che ripristinano i modelli PS2, quelle del video (per esempio [Tidus](https://www.nexusmods.com/finalfantasyxx2hdremaster/mods/228) e [Auron](https://www.nexusmods.com/finalfantasyxx2hdremaster/mods/232)), e volendo [FMVs Remastered](https://www.nexusmods.com/finalfantasyxx2hdremaster/mods/121) per i filmati.
 
-<mastodon-comments host="mastodon.social" user="Xabacadabra" tootId="TODO"></mastodon-comments>
+<mastodon-comments host="dopolavo.ro" user="xab" tootId="117792177984131796"></mastodon-comments>
