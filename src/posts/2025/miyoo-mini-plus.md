@@ -57,25 +57,9 @@ Vero. E infatti Pokémon Cristallo, per fare un esempio recente, me lo sono rigi
 
 Ma come direbbe quel maestro di frasi fatte figone di Auron, così è davvero tutta un'altra storia.
 
-### Mechdiy 
-
-Ho comprato la Miyoo + SD da 128 giga direttamente da quei fighi di [Mechdiy](https://mechdiy.com/) e posso solo che parlarne bene: 
-
-1. Se comprate la Miyoo da AliExpress o Amazon, vi ritroverete con ogni probabilità una SD scabercia da buttare
-
-2. Potete acquistare una buona SD a parte (i Mechdiy mi hanno mandato una Sandisk), installarvi OnionOS eccetera, ma avere subito la "pappa pronta" è davvero una manna 
-
-sfortunatamente non mi pagano per far loro pubblicità eh, ma se riuscite a rimediare qualche codice sconto spendete relativamente poco in più e vi salvate diversi mal di testa, specie se non siete smanettoni (ma anche se lo siete)
-
 ### Smanettamenti
 
-Personalmente l'unica cosa che ho fatto finora è metterci Final Fantasy VIII in italiano: 
-
-<iframe src="https://livellosegreto.it/@xabacadabra/114023886789248007/embed" class="mastodon-embed" style="max-width: 100%; border: 0" width="400" allowfullscreen="allowfullscreen"></iframe><script src="https://livellosegreto.it/embed.js" async="async"></script>
-
-Più in la eventualmente farò lo stesso con Final Fantasy IX, anche se ovviamente è più uno sfizio personale da malato considerando che lo schermino è molto più funzionale a Game Boy / SNES e via dicendo.
-
-Oltre a ciò, parlando di impostazioni di Retroarch, l'unico accorgimento che segnalo è questo qui:
+Parlando di impostazioni di Retroarch, l'unico accorgimento che segnalo è questo qui:
 
 <iframe src="https://livellosegreto.it/@xabacadabra/114035528356020627/embed" class="mastodon-embed" style="max-width: 100%; border: 0" width="400" allowfullscreen="allowfullscreen"></iframe><script src="https://livellosegreto.it/embed.js" async="async"></script>
 

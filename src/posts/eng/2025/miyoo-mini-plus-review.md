@@ -61,25 +61,9 @@ True. And in fact I replayed all of Pokémon Crystal there not long ago, enjoyin
 
 But as Auron, master of cool one-liners, would put it: this is a whole other story.
 
-### Mechdiy
-
-I bought the Miyoo plus a 128 GB SD card directly from the great guys at [Mechdiy](https://mechdiy.com/), and I can only say good things about them:
-
-1. If you buy the Miyoo from AliExpress or Amazon, chances are you'll end up with a crappy SD card that's only good for the bin
-
-2. You can buy a good SD card separately (Mechdiy sent me a SanDisk), install OnionOS and so on, but having everything ready out of the box is a real blessing
-
-Sadly they don't pay me to advertise them, eh, but if you can find a discount code you'll spend a bit more and save yourself a few headaches, especially if you're not a tinkerer (but even if you are)
-
 ### Tinkering
 
-Personally, the only thing I've done so far is put the Italian version of Final Fantasy VIII on it (the one I grew up with, pure nostalgia):
-
-<iframe src="https://livellosegreto.it/@xabacadabra/114023886789248007/embed" class="mastodon-embed" style="max-width: 100%; border: 0" width="400" allowfullscreen="allowfullscreen"></iframe><script src="https://livellosegreto.it/embed.js" async="async"></script>
-
-Later on I might do the same with Final Fantasy IX, even though it's obviously more of a sick personal whim, considering the little screen is much better suited to Game Boy, SNES and so on.
-
-Other than that, talking about RetroArch settings, the only tweak worth mentioning is this one (the toots are in Italian, sorry):
+Talking about RetroArch settings, the only tweak worth mentioning is this one (the toots are in Italian, sorry):
 
 <iframe src="https://livellosegreto.it/@xabacadabra/114035528356020627/embed" class="mastodon-embed" style="max-width: 100%; border: 0" width="400" allowfullscreen="allowfullscreen"></iframe><script src="https://livellosegreto.it/embed.js" async="async"></script>
 
