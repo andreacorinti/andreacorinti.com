@@ -19,7 +19,7 @@ I'm Andrea Corinti, aka Xab, a self-proclaimed "Italian Web World Citizen". Born
   <p class="freelance-box__piva"><span>VAT no. (P.IVA)</span> <strong>04319490134</strong></p>
 </div>
 
-In my spare time I develop [AldusRSS](/projects/aldusrss/).
+In my spare time I keep a few [personal projects](/projects/) going: apps, books and small experiments, mostly out of curiosity.
 
 I also build small static websites with Eleventy: [**work with me**](/work-with-me/).
 

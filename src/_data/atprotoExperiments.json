@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "sky-solitaire",
+    "name": "Sky Solitaire",
+    "date": "2026-12-16",
+    "status": { "it": "Online", "en": "Live" },
+    "description": {
+      "it": "Il solitario Klondike nel browser: partita del giorno, niente pubblicità, risultati salvati nel tuo PDS.",
+      "en": "Classic Klondike in the browser: daily game, no ads, results saved to your own PDS."
+    },
+    "image": "/img/esperimenti-atproto/sky-solitaire.jpg",
+    "imageAlt": {
+      "it": "Quattro carte da gioco a ventaglio su un tavolo verde scuro, con la scritta Sky Solitaire.",
+      "en": "Four playing cards fanned out on a dark green table, with the words Sky Solitaire."
+    },
+    "links": [
+      { "label": { "it": "Gioca", "en": "Play" }, "url": "https://andreacorinti.tngl.io/solitaire/" },
+      { "label": { "it": "Codice", "en": "Source" }, "url": "https://tangled.org/andreacorinti.com/atproto-playground/tree/main/solitaire" },
+      { "label": "at-store", "url": "https://atstore.fyi/products/solitaire" },
+      { "label": "ATmosphere Games", "url": "https://atmosphere.games/andreacorinti.com/sky-solitaire" },
+      { "label": "Bluesky", "url": "https://bsky.app/profile/skysolitaire.bsky.social" }
+    ]
+  },
+  {
+    "slug": "standard-site-eleventy",
+    "name": "Standard.site per Eleventy",
+    "nameEn": "Standard.site for Eleventy",
+    "date": "2026-12-05",
+    "status": { "it": "Online", "en": "Live" },
+    "description": {
+      "it": "Il plugin fatto in casa che pubblica i post inglesi del blog come record standard.site sull'AT Protocol: niente nuova piattaforma, il blog resta su Eleventy e Netlify.",
+      "en": "The homemade plugin that publishes the blog's English posts as Standard.site records on the AT Protocol: no new platform, the blog stays on Eleventy and Netlify."
+    },
+    "image": "/img/standard-site-eleventy/bluesky-butterfly.jpg",
+    "imageAlt": {
+      "it": "La farfalla di Bluesky su un cielo sfumato.",
+      "en": "The Bluesky butterfly on a sky gradient."
+    },
+    "links": [
+      { "label": { "it": "Articolo (in inglese)", "en": "Article" }, "url": "/posts/standard-site-eleventy/" },
+      { "label": { "it": "Codice", "en": "Source" }, "url": "https://tangled.org/andreacorinti.com/standard-site-eleventy" }
+    ]
+  }
+]

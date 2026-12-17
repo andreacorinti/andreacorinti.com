@@ -11,7 +11,7 @@
       {%- set navAttiva = '' %}
       {%- if u == '/' %}{% set navAttiva = 'home' %}
       {%- elif u.startsWith('/blog') or u.startsWith('/categoria') or u.startsWith('/posts') %}{% set navAttiva = 'blog' %}
-      {%- elif u.startsWith('/projects') or u.startsWith('/progetti') %}{% set navAttiva = 'projects' %}
+      {%- elif u.startsWith('/projects') or u.startsWith('/progetti') or u.startsWith('/en/projects') %}{% set navAttiva = 'projects' %}
       {%- elif u.startsWith('/about') or u.startsWith('/en/about') %}{% set navAttiva = 'about' %}
       {%- elif u.startsWith('/contact') %}{% set navAttiva = 'contact' %}{% endif %}
       <ul class="tdbc-sitenav__navlist tdbc-list-unstyled">

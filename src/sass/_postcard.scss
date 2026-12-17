@@ -374,3 +374,13 @@
     text-decoration: underline;
   }
 }
+
+/* Esperimenti atproto: i link di ogni scheda (gioca, codice, cataloghi...) */
+.atproto-experiments__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}

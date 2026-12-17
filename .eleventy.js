@@ -201,7 +201,11 @@ module.exports = function (eleventyConfig) {
     (chapters || []).filter((c) => c.data.book === book));
 
   eleventyConfig.addCollection("progetti", function(collection) {
-    return collection.getFilteredByGlob("./src/posts/progetti/*.md").reverse();
+    // le versioni inglesi dei progetti (lang en-*) hanno la loro pagina ma
+    // niente card: nella pagina Progetti compare solo l'italiano
+    return collection.getFilteredByGlob("./src/posts/progetti/*.md")
+      .filter((p) => !String(p.data.lang || "").startsWith("en"))
+      .reverse();
   });
 
   eleventyConfig.addPassthroughCopy("./src/css");

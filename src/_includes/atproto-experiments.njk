@@ -1,0 +1,33 @@
+{%- comment -%}
+  Schede degli esperimenti atproto, dal più recente: i dati stanno tutti in
+  _data/atprotoExperiments.json, per aggiungerne uno basta un blocco lì.
+  Uso: {% include 'atproto-experiments.njk', l: 'it' %} (oppure l: 'en').
+  Stesso stile delle card del blog (_postcard.scss). Niente righe vuote: la
+  pagina è markdown e una riga vuota chiuderebbe il blocco HTML.
+{%- endcomment -%}
+{%- assign esperimenti = atprotoExperiments | sort: 'date' | reverse -%}
+<ul class="post-grid atproto-experiments">
+{%- for e in esperimenti -%}
+{%- assign nome = e.name -%}{%- if l == 'en' and e.nameEn -%}{%- assign nome = e.nameEn -%}{%- endif -%}
+{%- assign alt = e.imageAlt[l] %}
+  <li class="post-card">
+    <div class="post-card__media">
+      {% cardImage e.image, alt, forloop.index %}
+    </div>
+    <div class="post-card__body">
+      <div class="post-card__meta">
+        <span class="post-card__cat">{{ e.status[l] }}</span>
+        <time datetime="{{ e.date }}">{% if l == 'en' %}{{ e.date | dateDisplay: 'en-US' }}{% else %}{{ e.date | dateDisplay }}{% endif %}</time>
+      </div>
+      <h3 class="post-card__title">{{ nome }}</h3>
+      <p class="post-card__summary">{{ e.description[l] }}</p>
+      <ul class="atproto-experiments__links">
+      {%- for link in e.links -%}
+        {%- assign etichetta = link.label[l] | default: link.label %}
+        <li><a href="{{ link.url }}">{{ etichetta }}<span class="tdbc-visually-hidden"> – {{ nome }}</span></a></li>
+      {%- endfor %}
+      </ul>
+    </div>
+  </li>
+{%- endfor %}
+</ul>

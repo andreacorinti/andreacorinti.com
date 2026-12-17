@@ -18,7 +18,7 @@ Sono Andrea Corinti, in arte Xab, autoproclamato "Italian Web World Citizen". Na
   <p class="freelance-box__piva"><span>P.IVA</span> <strong>04319490134</strong></p>
 </div>
 
-Nel tempo libero sviluppo [AldusRSS](/projects/aldusrss/).
+Nel tempo libero porto avanti un po' di [progetti personali](/projects/): app, libri e piccoli esperimenti, fatti più per curiosità che per altro.
 
 Realizzo anche piccoli siti statici con 11ty: [**lavora con me**](/lavora-con-me/).
 
