@@ -107,3 +107,5 @@ oppure, per stare alla cultura pop più vicina al discorso, il classico Thomas A
 Oggi internet e il mondo reale sono pressappoco la stessa cosa, in un minestrone gigante, commercializzato e passivo (lo dico spesso: i reel di Instagram e TikTok somigliano più alla televisione che a un "social", ce li guardiamo da spettatori, pubblicità compresa).
 
 Se poi penso a quanto politica, complottismo, polarizzazione e altre cose nefaste abbiano attecchito e siano cresciute anche grazie al web, mi rendo conto di quanto il mio rapporto con internet sia cambiato drasticamente, e di quanto ora lo veda in modo molto più pessimista che in passato.
+
+<mastodon-comments host="dopolavo.ro" user="xab" tootId="117806496100723373"></mastodon-comments>
