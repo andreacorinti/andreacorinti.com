@@ -8,7 +8,7 @@ tags: ["internet"]
 date: 2026-12-18
 lang: en-US
 translation: /posts/amici-di-internet-xkcd/
-bluesky: ""
+bluesky: "https://bsky.app/profile/andreacorinti.com/post/3n4wnaa375s24"
 fediverse: ""
 ---
 
