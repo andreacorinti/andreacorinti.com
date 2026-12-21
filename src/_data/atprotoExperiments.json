@@ -1,5 +1,24 @@
 [
   {
+    "slug": "sky-tiers",
+    "name": "Sky Tiers",
+    "date": "2026-12-21",
+    "status": { "it": "Online", "en": "Live" },
+    "description": {
+      "it": "Tier list nel browser: scrivi i nomi, le copertine di film, serie, giochi, dischi e libri si trovano da sole, e le liste si pubblicano nel tuo PDS.",
+      "en": "Tier lists in the browser: type the names, covers for films, series, games, albums and books are found for you, and your lists are published to your own PDS."
+    },
+    "image": "/img/esperimenti-atproto/sky-tiers.jpg",
+    "imageAlt": {
+      "it": "Una tier list di quadri famosi divisi tra S, A e B, con la scritta Sky Tiers e il logo a nuvola.",
+      "en": "A tier list of famous paintings sorted into S, A and B, with the words Sky Tiers and the cloud logo."
+    },
+    "links": [
+      { "label": { "it": "Provalo", "en": "Try it" }, "url": "https://andreacorinti.tngl.io/tierlist/" },
+      { "label": { "it": "Codice", "en": "Source" }, "url": "https://tangled.org/andreacorinti.com/atproto-playground/tree/main/tierlist" }
+    ]
+  },
+  {
     "slug": "sky-solitaire",
     "name": "Sky Solitaire",
     "date": "2026-12-16",
