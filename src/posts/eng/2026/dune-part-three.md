@@ -9,7 +9,7 @@ tags: ["film-serie"]
 date: 2026-12-22
 lang: en-US
 translation: /posts/dune-parte-tre/
-bluesky: ""
+bluesky: "https://bsky.app/profile/andreacorinti.com/post/3n57qz6vmgs2s"
 fediverse: ""
 ---
 
