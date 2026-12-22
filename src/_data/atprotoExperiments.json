@@ -15,7 +15,8 @@
     },
     "links": [
       { "label": { "it": "Provalo", "en": "Try it" }, "url": "https://andreacorinti.tngl.io/tierlist/" },
-      { "label": { "it": "Codice", "en": "Source" }, "url": "https://tangled.org/andreacorinti.com/atproto-playground/tree/main/tierlist" }
+      { "label": { "it": "Codice", "en": "Source" }, "url": "https://tangled.org/andreacorinti.com/atproto-playground/tree/main/tierlist" },
+      { "label": "at-store", "url": "https://atstore.fyi/products/skytiers" }
     ]
   },
   {
