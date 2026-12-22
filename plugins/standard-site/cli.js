@@ -25,7 +25,7 @@ const PUBLICATION = {
     "Posts in English from Andrea Corinti's blog: internet, video games, music and other chatter from an Italian Web World citizen.",
   preferences: { showInDiscover: true },
 };
-const ICON = path.join(__dirname, "../../src/img/avatar-bluesky.jpg");
+const ICON = path.join(__dirname, "../../src/img/avatar-publication.jpg");
 
 async function dry() {
   if (!fs.existsSync(site.MANIFEST)) {
