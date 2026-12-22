@@ -42,3 +42,5 @@ In generale, finale un po' moscio (ma sarà davvero la fine?) e un film certamen
 Morale? Un po' è colpa di Villeneuve, che mi piace tanto ma che solo con _Dune - Parte Due_ mi ha fatto innamorare davvero, e un po' del materiale di partenza del buon Frank Herbert, che per me era già di suo più deboluccio e lisergico, troppo per stare in piedi bene quanto la parte iniziale.
 
 E non parliamo di cosa combina Leto II... tanto al cinema non lo vedremo mai!
+
+<mastodon-comments host="dopolavo.ro" user="xab" tootId="117827032826585710"></mastodon-comments>
