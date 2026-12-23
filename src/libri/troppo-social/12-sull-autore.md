@@ -22,5 +22,5 @@ Oggi lavora come freelance nei contenuti e nel supporto e-learning, e scrive sul
 ## Contatti
 
 - Sito web: <https://www.andreacorinti.com>
-- Fediverso: <https://mastodon.social/@Xabacadabra>
+- Fediverso: <https://dopolavo.ro/@xab>
 - Bluesky: <https://bsky.app/profile/andreacorinti.com>

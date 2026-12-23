@@ -7,7 +7,7 @@ title: Contact
 
 <p class="contact-intro">Scrivimi pure, in italiano o in inglese: rispondo appena posso! <span lang="en">Feel free to write in English too!</span></p>
 
-<noscript><p class="contact-intro">Il modulo funziona solo con JavaScript attivo (è il suo antispam): in alternativa scrivimi <a href="https://mastodon.social/@Xabacadabra">su Mastodon</a> o <a href="https://bsky.app/profile/andreacorinti.com">su Bluesky</a>. <span lang="en">The form needs JavaScript (it's how it keeps spam out): otherwise, message me on Mastodon or Bluesky.</span></p></noscript>
+<noscript><p class="contact-intro">Il modulo funziona solo con JavaScript attivo (è il suo antispam): in alternativa scrivimi <a href="https://dopolavo.ro/@xab">su Mastodon</a> o <a href="https://bsky.app/profile/andreacorinti.com">su Bluesky</a>. <span lang="en">The form needs JavaScript (it's how it keeps spam out): otherwise, message me on Mastodon or Bluesky.</span></p></noscript>
 
 <form class="contact-form" name="contact" method="POST" netlify-honeypot="bot-field" data-netlify="true">
   <input type="hidden" name="form-name" value="contact">

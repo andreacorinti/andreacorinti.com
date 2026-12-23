@@ -6,4 +6,4 @@ templateEngineOverride: njk
 eleventyExcludeFromCollections: true
 --- 
 
-https://mastodon.social/@Xabacadabra
+https://dopolavo.ro/@xab

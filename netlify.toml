@@ -47,7 +47,7 @@
   # followed from any instance. Change the target if the account moves.
   [[redirects]]
     from = "/.well-known/webfinger"
-    to = "https://mastodon.social/.well-known/webfinger?resource=acct:Xabacadabra@mastodon.social"
+    to = "https://dopolavo.ro/.well-known/webfinger?resource=acct:xab@dopolavo.ro"
     status = 302
     force = true
 

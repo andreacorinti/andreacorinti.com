@@ -22,5 +22,5 @@ Today he works as a freelancer in e-learning content and support, and writes on 
 ## Contact
 
 - Website: <https://www.andreacorinti.com>
-- Fediverse: <https://mastodon.social/@Xabacadabra>
+- Fediverse: <https://dopolavo.ro/@xab>
 - Bluesky: <https://bsky.app/profile/andreacorinti.com>

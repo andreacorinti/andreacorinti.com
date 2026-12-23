@@ -56,7 +56,7 @@ Alcune cose arrivano da fuori e non dipendono da me:
 
 ## Segnalare un problema
 
-Se qualcosa non funziona con il vostro lettore di schermo, con la tastiera o in qualsiasi altro modo, scrivetemi dal [modulo dei contatti](/contact/), oppure mandatemi un messaggio [su Mastodon](https://mastodon.social/@Xabacadabra) o [su Bluesky](https://bsky.app/profile/andreacorinti.com): ditemi in che pagina e cosa succede, e lo sistemo appena posso.
+Se qualcosa non funziona con il vostro lettore di schermo, con la tastiera o in qualsiasi altro modo, scrivetemi dal [modulo dei contatti](/contact/), oppure mandatemi un messaggio [su Mastodon](https://dopolavo.ro/@xab) o [su Bluesky](https://bsky.app/profile/andreacorinti.com): ditemi in che pagina e cosa succede, e lo sistemo appena posso.
 
 ## Date
 

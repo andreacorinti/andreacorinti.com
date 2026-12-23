@@ -30,7 +30,7 @@ Non mi fa impazzire, ma per le cose di lavoro sono anche su [LINKEDIN](https://w
 
 Volete chiedermi qualcosa in particolare?
 
-[**Scrivetemi qui**](/contact/), oppure mandatemi un post <a href="https://mastodon.social/@Xabacadabra" rel="me">dal fediverso</a> o <a href="https://bsky.app/profile/andreacorinti.com" rel="me">da Bluesky</a>.
+[**Scrivetemi qui**](/contact/), oppure mandatemi un post <a href="https://dopolavo.ro/@xab" rel="me">dal fediverso</a> o <a href="https://bsky.app/profile/andreacorinti.com" rel="me">da Bluesky</a>.
 
 E qui trovate alcuni dei miei siti preferiti del web: [**Xab's Bookmarks**](/bookmarks/).
 

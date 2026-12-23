@@ -33,7 +33,7 @@ I'm not exactly a fan, but for work stuff I'm also on [LINKEDIN](https://www.lin
 
 Want to ask something in particular?
 
-[**Contact me here**](/contact/), or send me a post <a href="https://mastodon.social/@Xabacadabra" rel="me">on the fediverse</a> or <a href="https://bsky.app/profile/andreacorinti.com" rel="me">on Bluesky</a>.
+[**Contact me here**](/contact/), or send me a post <a href="https://dopolavo.ro/@xab" rel="me">on the fediverse</a> or <a href="https://bsky.app/profile/andreacorinti.com" rel="me">on Bluesky</a>.
 
 And here you can find some of my favourite sites on the web: [**Xab's Bookmarks**](/bookmarks/).
 
