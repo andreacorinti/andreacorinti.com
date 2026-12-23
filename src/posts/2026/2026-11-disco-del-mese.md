@@ -67,4 +67,6 @@ Ma beh, ogni tanto ci vuole anche questo!
 
 Mi è piaciuta molto _The Guardian Lie_, ma devo riascoltarmelo quando capita che è un bel sottofondo a prescindere
 
+[_**Dicembre 2026**_](/posts/2026-12-disco-del-mese/)
+
 <mastodon-comments host="mastodon.social" user="Xabacadabra" tootId="117761881377404291"></mastodon-comments>
