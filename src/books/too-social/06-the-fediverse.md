@@ -9,7 +9,7 @@ translation: "/libri/troppo-social/il-fediverso/"
 nota: "Note: updated in November 2026 to fix an inaccuracy about Bluesky."
 ---
 
-As mentioned here and there in previous chapters, the Fediverse is a group of many decentralized, and mostly (though not exclusively) open-source social platforms, joined together by the ActivityPub protocol — the same one used, just to be clear, by Meta's **Threads**. **Bluesky**, on the other hand, runs on its own protocol, the AT Protocol, although bridges like Bridgy Fed let the two worlds talk to each other anyway.
+As mentioned here and there in previous chapters, the Fediverse is a group of many decentralized, and mostly (though not exclusively) open-source social platforms, joined together by the ActivityPub protocol, the same one used, just to be clear, by Meta's **Threads**. **Bluesky**, on the other hand, runs on its own protocol, the AT Protocol, although bridges like Bridgy Fed let the two worlds talk to each other anyway.
 
 ## I don't understand what you mean by *"decentralized social media"*
 
@@ -29,11 +29,11 @@ Now, to be clear:
 
 since these are tools available to anyone, you can find all kinds of things there, for better or worse.
 
-Behind Donald Trump's *Truth Social*, for instance, is Mastodon — the most famous of these programs, originally spread partly thanks to anarchist and communist collectives who have decidedly little in common with Trump.
+Behind Donald Trump's *Truth Social*, for instance, is Mastodon, the most famous of these programs, originally spread partly thanks to anarchist and communist collectives who have decidedly little in common with Trump.
 
 ## Ok, got it. But going back to what we were saying before: how exactly are these Fediverse platforms supposed to be more virtuous when it comes to dopamine addiction?
 
-In part, some of the same issues just carry right over — no point denying it.
+In part, some of the same issues just carry right over, no point denying it.
 
 But there's one really important distinction:
 
@@ -71,7 +71,7 @@ it's basically the same conversation we could have about Linux and its distribut
 
 True, and in fact I'm reasonably convinced the Fediverse will always remain a relatively small environment…
 
-But I don't think that's a bad thing — quite the opposite:
+But I don't think that's a bad thing, quite the opposite:
 
 it's a return to the internet communities of the late '90s and early 2000s, with small numbers and a more mindful, more *human* use of the web.
 

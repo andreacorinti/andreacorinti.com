@@ -20,7 +20,7 @@ I consider them a fundamental part of who I became as a person, and, why not, of
 
 I haven't hidden it, but this book is often pretty self-referential, and I hope you'll forgive me for that:
 
-if it is, it's because it's mainly meant to speak to my own *tribe* — the people who, for purely generational and social reasons, went through gaming adventures similar to mine.
+if it is, it's because it's mainly meant to speak to my own *tribe*, the people who, for purely generational and social reasons, went through gaming adventures similar to mine.
 
 But beyond that, there's also a half-hearted ambition to help people a bit older than that understand certain dynamics, people who'd like to step into the world of their kids or grandkids to understand why they spend 50% of their day on *Fortnite* and its relatives.
 

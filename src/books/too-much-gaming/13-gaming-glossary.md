@@ -55,7 +55,7 @@ Besides explaining some terms used in this book, you'll find a few other more or
 
 **Beat 'em up:** a genre of fighting games such as *Street Fighter*, *Tekken*, or *Soul Calibur*. Originally a classic arcade genre, today it remains hugely relevant in online competitive gaming.
 
-**Experience points**: also called XP / EXP, in RPGs (see below) and plenty of other games, these represent a character's growth — accumulating them lets a character level up and become more powerful. They're usually earned by defeating enemies or completing certain quests.
+**Experience points**: also called XP / EXP, in RPGs (see below) and plenty of other games, these represent a character's growth: accumulating them lets a character level up and become more powerful. They're usually earned by defeating enemies or completing certain quests.
 
 **PVE:** short for *Player Versus Environment*, referring to games or modes where the player faces off against AI opponents.
 

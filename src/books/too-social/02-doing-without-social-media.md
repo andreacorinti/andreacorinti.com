@@ -43,11 +43,11 @@ It's a feeling that's especially intense during adolescence, but which character
 
 That, unfortunately, is a whole different matter that deserves every bit of understanding.
 
-Whether you're a social media manager working on behalf of others, or someone who needs to promote content, products, or creative work, I realize that hanging around those places is, for you, basically physiological — fundamentally necessary to bring home the bacon.
+Whether you're a social media manager working on behalf of others, or someone who needs to promote content, products, or creative work, I realize that hanging around those places is, for you, basically physiological, fundamentally necessary to bring home the bacon.
 
-What you could do, though, is *limit* your use of social media to a work context — something that actually happens more often than you'd think.
+What you could do, though, is *limit* your use of social media to a work context, something that actually happens more often than you'd think.
 
-After all, if social media is your job, they're probably not places you'd want to hang out in during your free time too — **in a certain sense it would be like living in your office.**
+After all, if social media is your job, they're probably not places you'd want to hang out in during your free time too: **in a certain sense it would be like living in your office.**
 
 On this topic, I warmly recommend this great post by Kenobit: [*Strategies for Defending Your Time from Instagram*](https://log.livellosegreto.it/kenobit/strategie-per-la-difesa-del-tempo-da-instagram).
 
@@ -65,7 +65,7 @@ Great point.
 
 You're welcome!
 
-What you're saying really is a fundamental feature of the social web, and it goes way back — it was the golden age of themed forums in the late '90s and early 2000s:
+What you're saying really is a fundamental feature of the social web, and it goes way back: it was the golden age of themed forums in the late '90s and early 2000s:
 
 topics and conversations (*topic*, *thread*) where friendships and socially fulfilling exchanges were born.
 
@@ -95,7 +95,7 @@ I'll try.
 
 Pasolini, talking about television, once said:
 
-> "Television is a mass medium, and a mass medium can only commodify and alienate us. \[...\] The moment someone watches you on screen, they have a relationship to us that runs from inferior to superior — a frighteningly undemocratic relationship." [^2]
+> "Television is a mass medium, and a mass medium can only commodify and alienate us. \[...\] The moment someone watches you on screen, they have a relationship to us that runs from inferior to superior, a frighteningly undemocratic relationship." [^2]
 
 essentially, **the same thing happens with content creators who have millions of followers, speaking to an audience that is theoretically on the same level (they're all users of the same platform), but in practice made up of spectators** in a position of inferiority dictated by that numerical (and consequently economic) status.
 
@@ -121,7 +121,7 @@ it's not a matter of freedom of expression, because it's their toy, and they can
 
 Simply put, **a return to the old-school websites** where authors actually own their own content and are free to present it however they like (within the limits of the law).
 
-Right now, thinking along those lines is fairly utopian, because social platforms are the primary distribution channel for online marketing — the key to reaching an audience.
+Right now, thinking along those lines is fairly utopian, because social platforms are the primary distribution channel for online marketing, the key to reaching an audience.
 
 It's no accident that **many social platforms have always undermined the use of external links**, trying to keep users from ever leaving their own ecosystem.
 
@@ -167,7 +167,7 @@ But something authentic and personal doesn't necessarily have to be beautiful, h
 
 In fact, the idea that you should have "performance anxiety" before posting something, for fear of not living up to the standard you see around you (especially on Instagram), is yet another sign of just how toxic and stifling social media can be.
 
-## But if I share something that does well, people are more likely to notice me and interact with me. I don't want to post without ever getting likes or comments — I'd get depressed from missing that endorphin hit…
+## But if I share something that does well, people are more likely to notice me and interact with me. I don't want to post without ever getting likes or comments, I'd get depressed from missing that endorphin hit…
 
 Aside from the fact that it's by no means guaranteed that something viral will catch the interest of your own circle (who, as we said, might've already seen that stuff a hundred times), you know what?
 

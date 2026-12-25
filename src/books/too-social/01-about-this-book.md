@@ -53,4 +53,4 @@ Good!
 
 Before we reason about how much we're spied on, about how **we hand over our data and even our most intimate information to mega-corporations ready to resell it to target us with ads based on our tastes**, I think we should start from these three questions.
 
-In short: before looking at the whole global picture, let's try to limit ourselves to the *personal* one — which is nonetheless not a simple exercise at all.
+In short: before looking at the whole global picture, let's try to limit ourselves to the *personal* one, which is still no simple exercise.

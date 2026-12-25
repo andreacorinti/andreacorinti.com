@@ -14,7 +14,7 @@ And it's no coincidence that this same period saw the spread of the single most 
 
 **the smartphone.**
 
-BlackBerrys, the LG Prada, but above all the first iPhone in 2007, laid the foundations for the web we know today — namely, **an internet that's browsed more on mobile than on PC**.[^17]
+BlackBerrys, the LG Prada, but above all the first iPhone in 2007, laid the foundations for the web we know today, namely **an internet that's browsed more on mobile than on PC**.[^17]
 
 Not only that:
 
@@ -70,7 +70,7 @@ plenty of young people who were born and raised with smartphones are consciously
 
 For a deeper dive, I recommend reading the BBC's interesting article [*Not smart but clever? The return of 'dumbphones'*](https://www.bbc.com/news/business-60763168).[^18]
 
-## I still see this as little more than yet another nostalgia-driven marketing move though — maybe even carried out through social media itself!
+## I still see this as little more than yet another nostalgia-driven marketing move though... maybe even carried out through social media itself!
 
 And you're right, no argument there:
 
@@ -98,7 +98,7 @@ The classic mechanism at work here is *reward*: doing something that triggers a 
 
 The smartphone, being constantly with us, amplifies the whole social media dynamic precisely because it guarantees a "dopamine hit" immediately and with relatively little effort, dramatically intensifying the dependency social media has built its business model on.
 
-## But what can we do? I don't want, and can't afford, a *dumbphone* — too many things run through a smartphone these days!
+## But what can we do? I don't want, and can't afford, a *dumbphone*, too many things run through a smartphone these days!
 
 Sadly true.
 

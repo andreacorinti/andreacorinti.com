@@ -36,7 +36,7 @@ There, I discovered an entire community dedicated to gaming abstinence:
 
 ![A meme about living the PC gaming dream](/img/libri/too-much-gaming/file10.png)
 
-It wasn't much of a surprise — abstinence is pretty trendy on Reddit. You can find entire communities dedicated to:
+It wasn't much of a surprise: abstinence is pretty trendy on Reddit. You can find entire communities dedicated to:
 
 *fasting* (intermittent fasting)
 
@@ -79,13 +79,13 @@ Given how widespread this has become, it's worth asking whether the label "gamer
 
 According to Elle McCarthy (a vice president at Electronic Arts), gaming has become so common and widespread that the term "gamer" no longer really means anything.[^24]
 
-Maybe it's a little early to say that (at least in some corners of the world), but before long the gamer will be as common as the twentieth-century TV viewer — probably even more so: I think that's also why terms like "*casual gamer*" and "*pro gamer*" were coined in the first place.
+Maybe it's a little early to say that (at least in some corners of the world), but before long the gamer will be as common as the twentieth-century TV viewer, probably even more so: I think that's also why terms like "*casual gamer*" and "*pro gamer*" were coined in the first place.
 
 If everyone plays, then the *tribe* of gamers stops existing as such, because it now includes basically all of humanity, so anyone who wants to stand out from the crowd has to invent new terms.
 
 This dynamic shows up in a lot of group-forming phenomena (television, music, fashion, etc.), but among gamers it's always led to particularly intense forms:
 
-the need to feel part of a clearly defined, and physiologically "hierarchical," community — tied to levels, trophies, experience points, and status. It's no accident that, since the earliest days of online gaming, we've talked casually about associations, guilds, and *clans*.
+the need to feel part of a clearly defined, and physiologically "hierarchical," community, tied to levels, trophies, experience points, and status. It's no accident that, since the earliest days of online gaming, we've talked casually about associations, guilds, and *clans*.
 
 Getting back to my research, from Reddit I soon landed on GameQuitters, a self-described *"Video Game Addiction Support Community"* founded by content creator Cameron Adair.
 
@@ -116,7 +116,7 @@ Setting the psycho-technological angle aside, I think to find the underlying cau
 between widespread job insecurity, anxiety, fierce competitiveness, and the long shadow of the 2007-2013 Great Recession, that latent need to *escape reality* has become more and more common.
 
 At the same time, video games have become relatively cheap, varied, and therefore accessible.  
-Today, all it takes is a few euros and an old laptop (or a smartphone) to game — something unthinkable in the '90s or even the early 2000s.
+Today, all it takes is a few euros and an old laptop (or a smartphone) to game, something unthinkable in the '90s or even the early 2000s.
 
 I think the situation is a bit like the relationship between cinema and the 1929 economic crash:
 
@@ -280,7 +280,7 @@ during those fourteen years, the world's most important consoles (PlayStation, X
 
 > There are 312 million PC gamers in China. By 2023, analysts predict that number will reach 354 million, surpassing the entire population of the United States and generating an estimated \$16 billion in revenue.[^34]
 
-Arcades and mobile gaming rode the same wave, finding extraordinarily fertile ground in the People's Republic — perfect conditions for developers and game studios to grow too.
+Arcades and mobile gaming rode the same wave, finding extraordinarily fertile ground in the People's Republic, perfect conditions for developers and game studios to grow too.
 
 Through all this, Chinese teams today sit firmly at the top of the *esports* rankings, which in the country aren't just played, but followed even more closely than conventional sports.[^35]
 
@@ -302,7 +302,7 @@ Talking with kids and teenagers, and asking around among their parents, I realiz
 
 Obviously I already knew how incredibly popular *Fortnite* was, but I hadn't quite grasped how, in some ways, it transcends the very concept of a video game:
 
-in certain circles, *"I don't play Fortnite"* isn't just the modern equivalent of *"I don't have a PlayStation"* back in 1997 — it sounds more like *"I don't have a PlayStation, a Nintendo 64, or a PC, I don't watch TV, and I hate soccer too."*
+in certain circles, *"I don't play Fortnite"* isn't just the modern equivalent of *"I don't have a PlayStation"* back in 1997, it sounds more like *"I don't have a PlayStation, a Nintendo 64, or a PC, I don't watch TV, and I hate soccer too."*
 
 And yes, in theory we're talking about a *single* video game, and yet for a lot of preteens, not playing *Fortnite* means being completely cut off from the world, as if it somehow absorbed the importance of several different media all at once (in this sense, I think of it as the gaming equivalent of Instagram or TikTok).
 
@@ -324,9 +324,9 @@ The debate around the game has drawn in not just advocacy groups, but government
 
 a couple of years ago, for example, a member of the British royal family went as far as calling for the game to be banned outright, citing its addictive effects.[^39]
 
-So we're a long way from the controversy that surrounded *Grand Theft Auto III* back in 2001 (which, in some ways, may have even contributed to its success) — we're talking about a completely new phenomenon, without the openly "criminal" veneer of Rockstar Games' series.
+So we're a long way from the controversy that surrounded *Grand Theft Auto III* back in 2001 (which, in some ways, may have even contributed to its success): we're talking about a completely new phenomenon, without the openly "criminal" veneer of Rockstar Games' series.
 
-The core of the controversy around *Fortnite* isn't really about violence, but is baked right into its merits — namely, just how much players love spending their free time on it:
+The core of the controversy around *Fortnite* isn't really about violence, but is baked right into its merits, namely just how much players love spending their free time on it:
 
 according to *Business Insider*, *Fortnite*'s success comes above all from its adaptability, the way the game has essentially turned itself into a kind of ongoing *service*.[^40]
 
@@ -376,7 +376,7 @@ This "aesthetics of repetition" translates into a distortion of time: when we fo
 
 This is especially interesting because, as already noted, no other hobby demands a comparable price in time to that of video games.
 
-> the player is called upon to live both the time of the game and the time of the act of playing — and since these two temporal levels are irreducible to one another, despite being concurrent, the player perceives time in an unstable, bipolar way, constantly oscillating between the two levels.
+> the player is called upon to live both the time of the game and the time of the act of playing, and since these two temporal levels are irreducible to one another, despite being concurrent, the player perceives time in an unstable, bipolar way, constantly oscillating between the two levels.
 
 Beyond time as such, we also need to factor in *concentration* and *engagement*.
 
@@ -492,7 +492,7 @@ And it's easy to see the appeal, especially when you actually are.
 
 ![Black-and-white illustration of an old soldier with a bandana and a grey beard](/img/libri/too-much-gaming/file16.jpg)
 
-[^20]: People born between 1966 and 1979 (Generation X) and those born between 1980 and 1996 (Generation Y) — the latter also known as *millennials.*
+[^20]: People born between 1966 and 1979 (Generation X) and those born between 1980 and 1996 (Generation Y), the latter also known as *millennials.*
 
 [^21]: Stefano Triberti, Luca Argenton - *Psicologia dei videogiochi. Come i mondi virtuali influenzano mente e comportamento*, Apogeo (bold mine).
 

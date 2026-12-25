@@ -25,7 +25,7 @@ I'd say I do a bit of everything, but my goal is to become an oncology psycholog
 
 You're absolutely right, and actually there's a lot of talk right now about having a "primary-care psychologist" available to everyone (I'm actually writing an article about exactly that).
 
-Unfortunately, at the national level there's a ton of resistance, though thankfully that sometimes eases up at the local level: where I live, for instance, a proposal for exactly this kind of primary-care psychologist program was approved unanimously — the idea is that within a year or two a lot of psychologists will be trained and placed into community health centers, extending that kind of support across the healthcare system more broadly.
+Unfortunately, at the national level there's a ton of resistance, though thankfully that sometimes eases up at the local level: where I live, for instance, a proposal for exactly this kind of primary-care psychologist program was approved unanimously: the idea is that within a year or two a lot of psychologists will be trained and placed into community health centers, extending that kind of support across the healthcare system more broadly.
 
 Right now, if someone doesn't have the means to pay for therapy privately, I'll be honest, I'm not sure I'd recommend they go through the public system:
 
@@ -115,7 +115,7 @@ After all, if they didn't stimulate it, we wouldn't even see the negative pathol
 
 Exactly, and that's really tied to time, and it's very relative, like you said, precisely because a three-hour gaming session at fifteen is one thing, and at thirty it's another, and it's natural that it starts raising some real questions for you.
 
-It's actually pretty interesting, too — I read a lot of interviews with kids (sometimes ones who did end up developing an actual disorder) who learned English thanks to video games.
+It's actually pretty interesting, too: I read a lot of interviews with kids (sometimes ones who did end up developing an actual disorder) who learned English thanks to video games.
 
 Obviously, that's because, in a multiplayer environment, to interact with whichever Japanese or American player you're teamed up with, you're forced to get comfortable with the universal language you can communicate in, so you end up really motivated to learn English.
 
@@ -139,13 +139,13 @@ Obviously the hikikomori phenomenon originated in Japan, where the numbers are g
 
 In my own country, estimated cases are in the tens of thousands, and relative to the size of the population, that's a genuinely concerning number too.
 
-What we experienced during the pandemic is a different matter — there was a real *need* to escape, because being cooped up at home with your family, especially for teenagers who had no other outlet (even the much-hated experience of school itself), became a genuine necessity.
+What we experienced during the pandemic is a different matter: there was a real *need* to escape, because being cooped up at home with your family, especially for teenagers who had no other outlet (even the much-hated experience of school itself), became a genuine necessity.
 
 For adults it's more complicated, it would need its own study, but we're definitely talking about a different mechanism, even though the need to escape reality is definitely present here too.
 
 Keep in mind that hikikomori onset happens between ages 10 and 40, but the highest incidence is between 15 and 19, exactly where that escapist need you mentioned matters most. The underlying idea is finding something in the virtual world that the real world isn't giving you.
 
-People assume someone with social phobia shuts themselves away because they want nothing to do with the world, but that's a huge misconception. The reality is these are people who *want* to live in this world, but don't know how. And the only tools and people that let them do that are online, because online offers a different way of perceiving their needs without being bombarded with judgment — a conversation, in other words, that isn't reduced to *"so what did you get on your math test?"*
+People assume someone with social phobia shuts themselves away because they want nothing to do with the world, but that's a huge misconception. The reality is these are people who *want* to live in this world, but don't know how. And the only tools and people that let them do that are online, because online offers a different way of perceiving their needs without being bombarded with judgment, in other words a conversation that isn't reduced to *"so what did you get on your math test?"*
 
 **Crystal clear, and I firmly believe that "fear of judgment" is closely tied to what you're describing. There's also the fact that, thanks to the internet, we now have the ability to actually choose: before, you had to "make do" and find friends who happened to be nearby, starting with the usual classmates… thinking about it, it's kind of the same point I make about video games:**
 
@@ -159,7 +159,7 @@ Being able to choose your own games and friends can be bad on one hand, because 
 
 To this day I have several online friends who let me get to know other regional cultures without ever leaving my hometown: I met a very dear friend online from another city when I was fifteen, and interacting with someone my own age from somewhere else was a huge cultural exchange for me.
 
-**Especially because a couple of decades ago, the differences between different cities and regions were felt much more sharply than today — back when the world was still "analog," certain distances really made themselves felt.**
+**Especially because a couple of decades ago, the differences between different cities and regions were felt much more sharply than today: back when the world was still "analog," certain distances really made themselves felt.**
 
 Exactly! So basically, on one hand it's a positive phenomenon, but it can genuinely get worse through all those escapism mechanisms you were talking about. We've got the good and the bad, like with everything.
 
@@ -177,7 +177,7 @@ humans are social animals, none of us are anyone in isolation.
 
 Sure, there's also the whole idea that to be well with others, we first need to be well on our own, but the social component is *extremely* important.
 
-The '29 crash, like you said, is a good example because you had people losing their jobs: some managed to grit their teeth and get through it, some ended up taking their own lives, and the kids growing up in that apocalyptic setting — how could they lift their spirits?
+The '29 crash, like you said, is a good example because you had people losing their jobs: some managed to grit their teeth and get through it, some ended up taking their own lives, and the kids growing up in that apocalyptic setting, how could they lift their spirits?
 
 By going to the movies, finding a reason to watch a film together… so dreaming, but doing it together, because cinema is also a huge social gathering phenomenon.
 
@@ -195,7 +195,7 @@ On the bright side, a lot of organizations have popped up dealing with social is
 
 **Coming back to the future, in this scenario, what do you expect from tomorrow's video games?**
 
-**In recent years, we've seen the medium evolve enormously — gaming has, in a sense, contaminated other media and been contaminated right back, everything's become cross-media:**
+**In recent years, we've seen the medium evolve enormously: gaming has, in a sense, contaminated other media and been contaminated right back, everything's become cross-media:**
 
 **we've had the gamification of education, of social media, of music, and so on. At the same time, a lot of games have started basing their revenue on the "loot box" lottery, with developers trying to "trap" players inside their creations and metaverses.**
 
@@ -205,19 +205,19 @@ video games have always mirrored society's needs, so we'd need to understand whi
 
 Let's be honest: if video games didn't offer an alternative to reality, and therefore an outlet for needs that, like you said, society itself *doesn't* meet, nobody would play them.
 
-Something like *League of Legends*, technology aside, would have been almost inconceivable thirty years ago, because a lot of ideas have changed since: think, for instance, of the idea of playing a character with a sexual orientation that doesn't necessarily match your own — those are needs born out of today's reality, from 2000 to 2020.
+Something like *League of Legends*, technology aside, would have been almost inconceivable thirty years ago, because a lot of ideas have changed since: think, for instance, of the idea of playing a character with a sexual orientation that doesn't necessarily match your own, those are needs born out of today's reality, from 2000 to 2020.
 
 Over the next twenty years, video games will probably end up including a huge range of possibilities that society itself will keep denying elsewhere.
 
 On the technical side, we've had shooters, we've had *Animal Crossing*… it's hard to know what else game studios will come up with in the future, and it makes sense that, in the meantime, that whole "instant reward" mechanic you mentioned carries a lot of weight, since that's exactly what leads to genuine gambling addiction.
 
-I think we'll see a lot more learning-based games: even now, interactive whiteboards get used a lot, which take into account that kids are naturally wired for a certain kind of interactivity — an extremely reactive brain that's going to matter a lot for future video games too.
+I think we'll see a lot more learning-based games: even now, interactive whiteboards get used a lot, which take into account that kids are naturally wired for a certain kind of interactivity, an extremely reactive brain that's going to matter a lot for future video games too.
 
 And the big classic themes will always stick around too, the ones dealing with war, death… but personally, if I had to think about the games I'd spend hours and hours on, I'd talk about ones that span a lot of different, even radically different things: in cinematic terms, think of something like the Marvel universe and how it folds in so many genres with such different tones.
 
 **In a sense, you've partly described the future of *battle royale* games… if we look at *Fortnite*, we could genuinely call it a "virtual universe" more than a video game in the conventional sense.**
 
-**That's interesting for society as a whole, just think about it from an economic angle, where brands like Disney tend to promote themselves on *Fortnite* exactly the way they would on TV or in magazines — which, if anything, get relegated to a more secondary role now, precisely because they no longer carry the same weight with the target audience:**
+**That's interesting for society as a whole, just think about it from an economic angle, where brands like Disney tend to promote themselves on *Fortnite* exactly the way they would on TV or in magazines, which if anything get relegated to a more secondary role now, precisely because they no longer carry the same weight with the target audience:**
 
 **these days, a teenage girl is more likely to buy a Fortnite skin than to go looking for a print teen magazine at the newsstand.**
 
@@ -225,7 +225,7 @@ Absolutely, I think that's inevitable, and it's an angle I see as pretty negativ
 
 Not so much the development of video games themselves, which, in expanding their own horizons, still comes back to that same problem-solving mechanic that takes us all the way back to Zelda's chickens (and therefore a form of discovery and learning):
 
-the trouble is, if these universes become the only stage where kids learn about themselves, where they find a sense of belonging, then we're facing a genuine tragedy… if we had a magic wand to rebalance the virtual and the real, I think we'd end up with something that adds real value — a source of dialogue, exchange, experimentation.
+the trouble is, if these universes become the only stage where kids learn about themselves, where they find a sense of belonging, then we're facing a genuine tragedy… if we had a magic wand to rebalance the virtual and the real, I think we'd end up with something that adds real value, a source of dialogue, exchange, experimentation.
 
 **I think that's really the challenge of the future:**
 
@@ -241,7 +241,7 @@ It's genuinely worrying, because it means kids end up building their sense of se
 
 In fact, sometimes being athletic and good at sports can even be seen as a *flaw*, because the world of sports has become so extremely competitive… now, I'm part of the circus world, so my own reality is pretty much the polar opposite of that, and in fact I've seen a lot of kids come into the circus precisely because it's not a competitive environment.
 
-It's as if being on a sports team automatically has to mean reaching a level of performance where you *win*, where you come in first, and there's no longer room for the flip side of *"I'm the nerd, I'm on the computer, you're the athlete, so we both excel, just in two different worlds"* — no!
+It's as if being on a sports team automatically has to mean reaching a level of performance where you *win*, where you come in first, and there's no longer room for the flip side of *"I'm the nerd, I'm on the computer, you're the athlete, so we both excel, just in two different worlds"*... no!
 
 You have to excel at *whatever you do*.
 
@@ -253,13 +253,13 @@ sure, you can platinum it 600 times and feel like a badass, but everyone can sti
 
 **Right, and there's a whole angle tied to online games that genuinely worries me if we connect it to recent news about the metaverse:**
 
-**in a way, I think it's actually more worrying than "classic" bullying, precisely because it projects a physical need onto something virtual and intangible that, in practice, stays firmly in the hands of individual private companies — the same companies that can "kill" your character or ban your account entirely at their own discretion:**
+**in a way, I think it's actually more worrying than "classic" bullying, precisely because it projects a physical need onto something virtual and intangible that, in practice, stays firmly in the hands of individual private companies, the same companies that can "kill" your character or ban your account entirely at their own discretion:**
 
-**you don't actually own anything, so your image as a winner, as a champion, or whatever it is, is never really yours — it belongs to whichever company made the game.**
+**you don't actually own anything, so your image as a winner, as a champion, or whatever it is, is never really yours, it belongs to whichever company made the game.**
 
 That mechanism is tragic, and it's exactly what triggers cyberbullying, because if you actually owned something, you'd be a bully in a different way:
 
-the very fact that character *isn't yours*, that you don't own anything, somehow means you have to dominate the other person in a different way — by insulting them, by crushing them as an opponent, enemy, or even teammate.
+the very fact that character *isn't yours*, that you don't own anything, somehow means you have to dominate the other person in a different way, by insulting them, by crushing them as an opponent, enemy, or even teammate.
 
 You used exactly the right word: intangible. If I don't own anything, how do I assert myself over someone else?
 
@@ -267,7 +267,7 @@ I inevitably have to destroy "something" belonging to the other person, so that 
 
 It's a mechanism that's simplistic, senseless, and dangerous, one game companies probably underestimate, maybe because it's really a whole chain of causes rooted in our society, which is what ends up letting all that rot show through.
 
-**And in fact, we see this same aggression, this same drive to crush other people, constantly on social media too, or in the workplace — we've basically got a twisted, warped version of capitalism applied to technological development.**
+**And in fact, we see this same aggression, this same drive to crush other people, constantly on social media too, or in the workplace: we've basically got a twisted, warped version of capitalism applied to technological development.**
 
 **Stepping outside that topic, there's another question I'd like to ask you: like I asked the other friend I interviewed, I'd love your "female" perspective on the gaming world.**
 
@@ -279,7 +279,7 @@ for instance, with gaming addiction, suicide is more likely among women than men
 
 The change is real and tangible, because video games, even in their "bad" side, have actually always been kind of genderless, precisely because hiding behind a screen let a girl play online under a male nickname, and vice versa.
 
-Today, the fact that video games aren't a male-only world anymore, like you said, is broadly accepted, but it'll really sink in for the generations after ours: and if you think about it, those extreme cases you mentioned are the toxic product of time and experience — a blog post or Reddit thread from a guy attacking women is unlikely to come from an eighteen-year-old, it's much more likely to come from someone in their thirties or forties.
+Today, the fact that video games aren't a male-only world anymore, like you said, is broadly accepted, but it'll really sink in for the generations after ours: and if you think about it, those extreme cases you mentioned are the toxic product of time and experience: a blog post or Reddit thread from a guy attacking women is unlikely to come from an eighteen-year-old, it's much more likely to come from someone in their thirties or forties.
 
 After all, nobody's born racist or sexist, the problem creeps in as you grow up.
 
@@ -299,7 +299,7 @@ I'm actually a pretty big scaredy-cat when it comes to video games, so I made a 
 
 I also find it really fascinating how, in the more recent entries, you get to switch sides and experience the perspective of the human invading another planet, instead of the classic alien invader.
 
-**Really fascinating, I agree! But let's indulge ourselves — go ahead and name the other game too.**
+**Really fascinating, I agree! But let's indulge ourselves, go ahead and name the other game too.**
 
 Well, *Final Fantasy*… how could anyone from our generation not say *Final Fantasy*?
 

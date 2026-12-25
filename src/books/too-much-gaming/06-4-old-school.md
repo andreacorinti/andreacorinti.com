@@ -60,7 +60,7 @@ For example, the gorgeous Netflix series *Arcane* gave a solid narrative backbon
 
 launched in 2009, *League of Legends* was a prime example of that "regression" toward pure playability combined with the social features we just discussed: essentially, a game whose setting was little more than a backdrop and whose "story" was an excuse to stage pure, unfiltered gameplay.
 
-Through *Arcane*, *League of Legends* has now undergone a deep narrative transformation — one that, however, played out in a different medium altogether: television.
+Through *Arcane*, *League of Legends* has now undergone a deep narrative transformation, which however played out in a different medium altogether: television.
 
 Along similar lines, the Unreal Engine was used to build *The Matrix Awakens*, a video game that served as a lead-in to the film *The Matrix Resurrections*.
 
@@ -72,7 +72,7 @@ Other important cinematic crossovers come from a Japanese game studio:
 
 Square Enix (then Squaresoft) tried the Hollywood route in 2001 with the flop *Final Fantasy: The Spirits Within*, then came back to it in 2005 with *Final Fantasy VII: Advent Children* (the crown jewel of the *"Compilation of Final Fantasy VII"* project), and again in 2016 with *Kingsglaive: Final Fantasy XV*, a prequel to the series' fifteenth mainline entry.
 
-Alongside these artistic crossovers, the previously mentioned *esports*, *game streaming*, and other developments flourished in an increasingly fluid industry — one no longer tied to any single reference platform: by 2022, you can play the same title on PC, console, or smartphone.
+Alongside these artistic crossovers, the previously mentioned *esports*, *game streaming*, and other developments flourished in an increasingly fluid industry, no longer tied to any single reference platform: by 2022, you can play the same title on PC, console, or smartphone.
 
 As a result, it's almost impossible to find a kid in the developed world who hasn't tried at least one video game in their life.
 
@@ -133,11 +133,11 @@ Today, it's easy, understandable, and in a sense *fair* to be picky.
 
 On the flip side, being picky, combined with the overabundance mentioned above, brings with it a vague expectation of finding lightning in a bottle every single time, maybe within the first half hour of play: being able to buy pretty much any game anywhere, at any time (often at genuinely competitive prices), the player reserves the right to be impatient.
 
-Kojima knows a thing or two about that — with *Death Stranding*, he had to face a reception that was perhaps colder than expected:
+Kojima knows a thing or two about that: with *Death Stranding*, he had to face a reception that was perhaps colder than expected:
 
 *Death Stranding*, for whoever's writing this, is a wonderful game, but understandably not for everyone: it's slow-paced, and its narrative and gameplay are both extremely far removed from today's frenetic trends.
 
-So it's no surprise if a player sitting on a massive backlog can't quite find the patience to give it the attention it deserves — that's completely fair.
+So it's no surprise if a player sitting on a massive backlog can't quite find the patience to give it the attention it deserves, and that's completely fair.
 
 Then there's the whole universe of guides, tutorials, and gameplay videos: rather than rack your brain over a puzzle, get lost in a map, or hunt down secrets, easter eggs, and mysteries, it's easy to lazily give in to a quick look on *YouTube*, *Twitch*, or *GameFAQs*.
 
@@ -155,7 +155,7 @@ thanks to digital connectivity, a teenager into indie games might find more in c
 
 It's a phenomenon that characterizes pretty much every medium, and our society as a whole:
 
-> If we add what's available online to what's on TV, we quickly understand why, quite rightly, we can now talk about an era of communicative abundance — an abundance that brings with it the issue of information overload
+> If we add what's available online to what's on TV, we quickly understand why, quite rightly, we can now talk about an era of communicative abundance, an abundance that brings with it the issue of information overload
 >
 > \[…\]
 >

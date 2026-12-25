@@ -28,7 +28,7 @@ Hi! So:
 
 and last year I finished a saxophone qualification too.
 
-Right now I'm a permanent music-instrument teacher at a middle school, and I run a bunch of civic-education projects — for instance, I'm in charge of the local youth council program.
+Right now I'm a permanent music-instrument teacher at a middle school, and I run a bunch of civic-education projects: for instance, I'm in charge of the local youth council program.
 
 On top of that, I teach instrument lessons, orchestra conducting, and early music education for younger kids, adult music education at a couple of private schools, and I also play in an orchestra.
 
@@ -66,13 +66,13 @@ Lately a weekly estimate isn't really doable: I manage two or three hours a mont
 
 **Two or three hours a month? That little?**
 
-Yeah, my work schedule doesn't allow for much more. Then, sure, there are periods when I manage to play more — summer, when I work less, vacation time… in those cases I might even play two or three hours a day.
+Yeah, my work schedule doesn't allow for much more. Then, sure, there are periods when I manage to play more (summer, when I work less, vacation time)… in those cases I might even play two or three hours a day.
 
 Keep in mind I bought myself *Civilization VI* because it was on sale, but I already know I won't get to try it before December 8th.
 
 **I can relate, in my own small way: I definitely have more free time than you do, but I often buy games I don't even have time to install.**
 
-**But let's say, hypothetically, you suddenly had more free time — how much would your gaming hours go up?**
+**But let's say, hypothetically, you suddenly had more free time, how much would your gaming hours go up?**
 
 Oh, well, I'd get to *at least* three hours a day! Maybe more, but I've noticed lately that I can only really play "well" for a couple hours at most before I start getting tired: I can't pull the marathon sessions I used to as a kid.
 
@@ -94,7 +94,7 @@ When I used to teach music, I actually ran a lot of quizzes through an online pl
 
 Let's say it's a multiple-choice quiz system, where you've got two devices: one that projects the questions, and one you use to answer through colored buttons. It works both remotely and in a computer lab, there are competitions, response times, scores, even little *quests*.
 
-**I can confirm that, even though I work in a technical field, this kind of system really seems to pay off. But talking specifically about the musical side of things — where something like *Rocksmith* hands you an instrument with the idea of "playing" it — what's your take? Do you think it's just fun messing around for its own sake, or can games like that seriously help from a teaching standpoint too?**
+**I can confirm that, even though I work in a technical field, this kind of system really seems to pay off. But talking specifically about the musical side of things, where something like *Rocksmith* hands you an instrument with the idea of "playing" it, what's your take? Do you think it's just fun messing around for its own sake, or can games like that seriously help from a teaching standpoint too?**
 
 Keep in mind kids are mostly glued to their phones, so honestly I've recommended those Rayark titles I mentioned, which are pretty similar in concept to *Guitar Hero*, or the various *Just Dance* games too: they're all pretty useful for rhythm. Students get really into it, and it's a way to help them get better at staying on beat, even if we're not talking about especially precise software.
 
@@ -110,7 +110,7 @@ Sure, if you put them in front of an EWI they have fun, but that's different. I 
 
 **Nope, you've got me there!**
 
-It's an actual wind instrument — hook it up to an audio interface (over Bluetooth these days) and you can make it produce any kind of sound.
+It's an actual wind instrument: hook it up to an audio interface (over Bluetooth these days) and you can make it produce any kind of sound.
 
 **Ah, so it's like a MIDI keyboard in a sense: you hook it up to a PC and, through software, give it whatever "voice" you want.**
 
@@ -118,7 +118,7 @@ Exactly, but unlike a keyboard, it's a real instrument, so you control certain m
 
 **Interesting, now I want one!**
 
-**Stepping outside the music world for a second — I'd love to get your perspective as a woman for another angle on gaming: today, women gamers are a well-established reality, but until a few years ago the industry seemed like a kind of male monopoly, maybe because of a distortion in how gaming gets talked about. From your experience, how many women gamers do you know?**
+**Stepping outside the music world for a second, I'd love to get your perspective as a woman for another angle on gaming: today, women gamers are a well-established reality, but until a few years ago the industry seemed like a kind of male monopoly, maybe because of a distortion in how gaming gets talked about. From your experience, how many women gamers do you know?**
 
 Very few, actually, when I tell my female colleagues (or women my age in general) that I love video games, they always give me a weird look *(laughs)* and call me a tomboy, so I think the bias is still pretty deep-rooted, at least outside of younger people.
 
@@ -138,7 +138,7 @@ No, well, I've got several middle-school kids who play *Genshin Impact* and show
 
 **…and I bet they're thrilled about it!**
 
-Yeah, they're absolutely delighted to have a *nerdy teacher!* Anyway, so, even though there's sure to be a good chunk of creeps out there too, I can tell you the girls have a blast with it: they all play the female character, while the boys tend to switch back and forth… but that level of attention to accessories, outfit colors, weapon colors, showing up for an event just to get a cute accessory — a boy generally doesn't have that.
+Yeah, they're absolutely delighted to have a *nerdy teacher!* Anyway, so, even though there's sure to be a good chunk of creeps out there too, I can tell you the girls have a blast with it: they all play the female character, while the boys tend to switch back and forth… but that level of attention to accessories, outfit colors, weapon colors, showing up for an event just to get a cute accessory... a boy generally doesn't have that.
 
 **So in those elements you find that the developer specifically had a female audience in mind.**
 
@@ -166,7 +166,7 @@ Take a game like *Fortnite*, for instance, where kids talk in chat: if everyone'
 
 Pretty much, yeah, or you end up at a friend's house who has the top-of-the-line console:
 
-at that point, whoever owns the device becomes the leader, because having the PlayStation means holding the power of *"I'll invite you — I won't invite you."* It happened a ton at my old school: right when the PS4 had just come out, the kid who'd just gotten one acted exactly like that.
+at that point, whoever owns the device becomes the leader, because having the PlayStation means holding the power of *"I'll invite you, I won't invite you."* It happened a ton at my old school: right when the PS4 had just come out, the kid who'd just gotten one acted exactly like that.
 
 **Something pretty similar happened back in our day too.**
 
@@ -214,19 +214,19 @@ I mean, we're talking about people who spend their time enjoyably pursuing a pas
 
 Obviously someone who binge-watches TV shows nonstop also gets seen as wasting their time, but when it comes to cartoons and video games (media still read as something childish), the stigma is much stronger.
 
-**Absolutely true, though if you think about it, despite all this bias, it's not that rare these days to find an article in a mainstream newspaper about Studio Ghibli or Evangelion — animated works with real artistic scope, ones that made it into movie theaters and therefore earned a "mature" treatment: with video games, it seems really hard to see that same kind of treatment, and when there's even a bit of effort, it usually just focuses on the tech side, ignoring all that cultural influence we've been talking about.**
+**Absolutely true, though if you think about it, despite all this bias, it's not that rare these days to find an article in a mainstream newspaper about Studio Ghibli or Evangelion, animated works with real artistic scope, ones that made it into movie theaters and therefore earned a "mature" treatment: with video games, it seems really hard to see that same kind of treatment, and when there's even a bit of effort, it usually just focuses on the tech side, ignoring all that cultural influence we've been talking about.**
 
 Keep in mind that when we talk about Studio Ghibli, we're talking about something that's been granted an artistic legacy that the rest of the anime landscape really hasn't gotten at all.
 
-People talk about Evangelion, for instance, because it made a boatload of money, not for its artistic value or its Kabbalah references — but generally speaking, these are exceptions.
+People talk about Evangelion, for instance, because it made a boatload of money, not for its artistic value or its Kabbalah references, but generally speaking these are exceptions.
 
-**I don't know about that — personally, I think Hideaki Anno put the Kabbalah stuff into Evangelion mostly because it "looked cool," but I don't think it would be that strange to find a newspaper article analyzing the work and highlighting themes like depression, escapism, and so on.**
+**I don't know about that, personally I think Hideaki Anno put the Kabbalah stuff into Evangelion mostly because it "looked cool," but I don't think it would be that strange to find a newspaper article analyzing the work and highlighting themes like depression, escapism, and so on.**
 
 **Think about your own point, actually: the very fact that a Studio Ghibli film gets (rightly) recognized as a work of art is already a huge deal.**
 
 **I don't think there's a video game that's been "accepted" to that same degree by our mainstream media.**
 
-Like I said, I think it's exactly because gaming is seen as an alienating experience, and therefore never entirely positive — at least that's the sense I get from reading around and talking to people.
+Like I said, I think it's exactly because gaming is seen as an alienating experience, and therefore never entirely positive, or at least that's the sense I get from reading around and talking to people.
 
 As for exceptions, I did happen to read a nice article on an online outlet about *Journey*, but mostly because it was treated more like a film than a video game… after all, you can finish it in two or three hours, and, sticking with the theme of your book, you don't spend too much time on it.
 
@@ -240,7 +240,7 @@ When you're playing you can't really do anything else; watching a movie, you'll 
 
 **Same goes for me! On that note, I'd like to bring up a few things I've been researching lately, which you can probably speak to far more authoritatively than I can:**
 
-**back in the '30s in the United States, the Payne Fund Studies were launched — research projects meant to analyze the influence movies were having on children and teenagers.  
+**back in the '30s in the United States, the Payne Fund Studies were launched, research projects meant to analyze the influence movies were having on children and teenagers.  
   
 Movies offered what were effectively perceived as behavioral models, and some studies showed just how much kids' habits and dependencies were shaped by them (who knows how many people started smoking thanks to Humphrey Bogart!)**
 
@@ -260,7 +260,7 @@ I mean, Piaget wasn't an idiot, and he always argued that before age fourteen th
 
 But when you're older, you're still mediated by abstract thought. Sure, it can still stir up some underlying aggression in you, you might start snapping at people… but a kid doesn't have that mediation at all, precisely because their abstract-thinking brain hasn't developed yet, they're missing those *filters*.
 
-Obviously a fourteen- or fifteen-year-old today isn't exactly sensory-deprived — if anything, it's the opposite, they're overstimulated. Thinking about that, it makes sense that everything should be pushed a bit later, and that families always need to stay involved.
+Obviously a fourteen- or fifteen-year-old today isn't exactly sensory-deprived: if anything it's the opposite, they're overstimulated. Thinking about that, it makes sense that everything should be pushed a bit later, and that families always need to stay involved.
 
 But little kids… little kids just don't have a clue, plain and simple! I see it: between the first and third year of middle school, there's a huge range. I won't even tell you what I see in the last year of elementary school…
 
@@ -308,7 +308,7 @@ The lineup changes every time, depending on where they're performing.
 
 **In a way, unlike film or TV soundtracks, video game music has ended up clearly shaping the sound of several music genres: I'm thinking, for instance, of artists who incorporate synthesized sounds inspired by the audio chips of old consoles.**
 
-Honestly, from a strictly compositional standpoint there's nothing new there — those kinds of experiments were already happening back in the '50s and '60s in certain avant-garde music schools.
+Honestly, from a strictly compositional standpoint there's nothing new there, those kinds of experiments were already happening back in the '50s and '60s in certain avant-garde music schools.
 
 All of that applies to people composing video game music today too, even in dedicated courses… actually, there are specific courses on video game music now:
 

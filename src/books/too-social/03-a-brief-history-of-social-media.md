@@ -95,7 +95,7 @@ Someone's seen Fincher's *The Social Network*, huh?
 
 Well, basically, yes.
 
-Gossip aside, Mark Zuckerberg was a brilliant Harvard student — one of the most important universities in the world — and Harvard itself was the cultural soil where Facebook was able to sprout and thrive.
+Gossip aside, Mark Zuckerberg was a brilliant student at Harvard, one of the most important universities in the world, and Harvard itself was the cultural soil where Facebook was able to sprout and thrive.
 
 In short, Zuck was a programming prodigy who found himself with the right idea, at the right time, in the right place.
 
@@ -113,7 +113,7 @@ if we want to be a bit mischievous about it, it sounds a little like the bat-max
 
 > You either die a hero, or you live long enough to see yourself become the villain.
 
-Actually, there's another element that's so obvious it's rarely mentioned — one that I don't think Mark himself was even fully aware of.
+Actually, there's another element that's so obvious it's rarely mentioned, and I don't think Mark himself was even fully aware of.
 
 ## And I guess now you'll tell me what that is
 
@@ -129,7 +129,7 @@ In fact, as a European, I'd like to stress the US factor, echoing what Julian As
 
 > Facebook is totally centralized. Twitter is totally centralized. So is Google. They're all in the United States, all controllable by whoever holds coercive power [^7]
 
-Of course, there are specific historical and geopolitical reasons that made the development of these hugely powerful companies natural in that particular setting — much like the reasons that made Florence the Silicon Valley of the 15th century.
+Of course, there are specific historical and geopolitical reasons that made the development of these hugely powerful companies natural in that particular setting, just like the reasons that made Florence the Silicon Valley of the 15th century.
 
 What I'd mostly like to stress is **just how much the socio-cultural context of the United States shaped the handful of people who ended up influencing the entire globe.**
 
@@ -137,7 +137,7 @@ What I'd mostly like to stress is **just how much the socio-cultural context of 
 
 Agreed, and I realize that going into detail on that would take us too far from the topic of this book:
 
-the point is the sheer reach of these tools (think about how much they must have simplified intelligence work) relative to their geographic concentration: TikTok, from this point of view, is a real anomaly — but we'll get to that in a couple of chapters.
+the point is the sheer reach of these tools (think about how much they must have simplified intelligence work) relative to their geographic concentration: TikTok, from this point of view, is a real anomaly (but we'll get to that in a couple of chapters).
 
 Back to Facebook: I could bring up plenty of controversial episodes about Zuckerberg's creation (now part of the Meta universe), but I'll just recommend [The Guardian's Facebook Files](https://www.theguardian.com/news/series/facebook-files) and mention **the infamous Cambridge Analytica affair**, where the profiling of accounts and use of the resulting data appears to have influenced the 2016 US election and Brexit.[^8]
 
@@ -147,7 +147,7 @@ Actually no, or at least not exactly.
 
 I'll admit it:
 
-I've had a *terrible* opinion of Facebook since its earliest days, but I find its origins, and young Zuckerberg's journey, genuinely fascinating — however brilliant he was, I doubt he fully realized at the time that he was about to become a revolutionary figure in communication.
+I've had a *terrible* opinion of Facebook since its earliest days, but I find its origins, and young Zuckerberg's journey, genuinely fascinating: however brilliant he was, I doubt he fully realized at the time that he was about to become a revolutionary figure in communication.
 
 In fact, I think the money and power that came from Facebook ended up cannibalizing that guy, who's now completely hollowed out and filled up by his own creation.
 

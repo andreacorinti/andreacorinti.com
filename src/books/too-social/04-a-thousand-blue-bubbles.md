@@ -33,7 +33,7 @@ To sum it up, we could say that:
 
 ## But these things happened even before social media existed
 
-Certainly, at least in part — it just takes a basic grounding in sociology to understand that *framing* is an issue as old as the world:
+Certainly, at least in part: it just takes a basic grounding in sociology to understand that *framing* is an issue as old as the world:
 
 > When an individual is engaged in a framed activity, he retains some control over his immediate spontaneous involvement in it. This control can vary from boredom at one extreme (which may itself be a defensive response to an engrossing activity) to full absorption at the other. \[...\] When, for whatever reason, the individual breaks off the framed activity and realizes he has done so, the character of his engagement and belief changes suddenly. Whatever reservations he had about the activity are suddenly cut off, and, at least momentarily, he is likely to become intensely involved in his situation. [^13]
 
@@ -124,7 +124,7 @@ If one of your posts gets taken down by Facebook, if you can't monetize a YouTub
 
 Simply put, **it's not your toy**.
 
-A social platform isn't a public service — it's the product of a private company, to which you're effectively handing over control of your entire online experience and all of its related content.
+A social platform isn't a public service, it's the product of a private company, to which you're effectively handing over control of your entire online experience and all of its related content.
 
 ## Let's not exaggerate though, I have rights!
 

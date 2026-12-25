@@ -50,7 +50,7 @@ I think there's a similar feeling behind the publishing world's invention of the
 
 In the same way, the equation childish/juvenile product = immature and shallow also exists for video games, where it's often necessary to restate the obvious:
 
-plenty of video games aren't designed with kids in mind at all — in fact, they're specifically age-rated accordingly.
+plenty of video games aren't designed with kids in mind at all, in fact they're specifically age-rated accordingly.
 
 ![A phone showing an age-rating classification system for apps](/img/libri/too-much-gaming/file2.png)
 
@@ -66,7 +66,7 @@ Take, for instance, this excerpt from a lovely interview with a historian discus
 >
 > \[…\]
 >
-> That magazine, in the '60s and '70s, played a fundamental role — alongside a handful of prominent intellectuals of the time — in introducing comics culture more broadly.
+> That magazine, in the '60s and '70s, played a fundamental role (alongside a handful of prominent intellectuals of the time) in introducing comics culture more broadly.
 >
 > That culture, which today we might no longer even call "pop" and which we now all agree to consider high culture, was back then a subject of debate and doubt among parents and psychologists dealing with kids glued to their comic books.[^2]
 
@@ -76,13 +76,13 @@ Basically, the flawed assumption starts from treating media aimed at children an
 
 National newspaper headline, March 2019
 
-I'm afraid video games, though, still haven't found their own equivalent of that kind of cultural rehabilitation — not even close.
+I'm afraid video games, though, still haven't found their own equivalent of that kind of cultural rehabilitation, not even close.
 
 Without underselling the important advocacy work of various academics, journalists, comic-book writers turned games commentators, and long-running specialty magazines, it has to be said that gaming media has only rarely managed to catch the attention of the wider public in a way that highlighted the cultural impact of video games.
 
 To be clear:
 
-this isn't a story specific to any one country — it's an international issue, tightly bound up with contemporary media culture as a whole.
+this isn't a story specific to any one country, it's an international issue, tightly bound up with contemporary media culture as a whole.
 
 Picking the comic-vs-video-game comparison back up, it's worth quoting what Hideo Kojima, the celebrated game designer behind *Metal Gear Solid* and *Death Stranding*, once observed:
 
@@ -102,7 +102,7 @@ Despite the widespread adoption of smartphones and the digitization of everyday 
 
 It's worth noting, though, that despite this technological gap, the general population in a lot of these places isn't nearly as alienated from gaming as one might expect:
 
-as mentioned, this is fundamentally a communication problem — a matter of perception shaped by how mainstream media tells the story, but also by how gaming-specific media tells it.
+as mentioned, this is fundamentally a communication problem, a matter of perception shaped by how mainstream media tells the story, but also by how gaming-specific media tells it.
 
 We also have to reckon with yet another one of those polarizing, all-or-nothing dynamics that seem to have taken over just about everything these days.
 
@@ -116,13 +116,13 @@ The actor's comments (which he later claimed were taken out of context[^5]) spar
 
 ![Bar chart of global video game revenue from 1970 to 2022: an early peak in the early '80s, a crash in the middle of the decade, then almost constant growth up to about 190 billion dollars in 2022](/img/libri/too-much-gaming/file4.png)
 
-> Growth of the video game industry's revenue over time — research by GamingScan.com, using data from Pelham Smithers and Bloomberg
+> Growth of the video game industry's revenue over time, research by GamingScan.com, using data from Pelham Smithers and Bloomberg
 
 It seems clear that, as long as *the world's leading entertainment industry*[^6] keeps getting treated like a yo-yo when things go well and a scapegoat when they don't, this same back-and-forth will just keep repeating itself.
 
 ![Business page of an Italian newspaper, 19 January 2022, headlined “Microsoft gets into video games: 75 billion for Activision”](/img/libri/too-much-gaming/file5.png)
 
-> A major national newspaper ran the headline *"Microsoft is getting into video games"* in early 2022 — referring to the company that launched the Xbox back in 2000, more than twenty years earlier.
+> A major national newspaper ran the headline *"Microsoft is getting into video games"* in early 2022, referring to the company that launched the Xbox back in 2000, more than twenty years earlier.
 
 Add this media short-circuit to the digital divide already mentioned, and you find not just the root of the communication problem, but also one possible explanation for why some national video game industries have historically struggled to take off.
 
@@ -184,17 +184,17 @@ In the same way, when we talk about "video games" as a category, we might be tal
 
 This problem has been analyzed quite well by media scholars in the field:
 
-> the term remains, even today, inevitably tied — at the level of collective perception — to something childish, self-contained, unproductive, and therefore, one might conclude, ill-suited to highlighting the deeper qualities of the video game as a medium.[^12]
+> the term remains, even today, inevitably tied (at the level of collective perception) to something childish, self-contained, unproductive, and therefore, one might conclude, ill-suited to highlighting the deeper qualities of the video game as a medium.[^12]
 
 The lack of better definitions is fairly normal if you consider how quickly it's all evolved relative to its young history.
 
 Born in the United States in the years after World War II, it wasn't until the '70s (the era of *Pong*) that video games saw their first real boom, reaching full maturity in the '80s and '90s, and then exploding in the new millennium thanks to the internet finally going mainstream.
 
-At the same time, the small tribe of gamers grew exponentially with every passing generation: gaming is inseparable from a remarkable communal aspect — that of *gamers* (a term I'll keep using throughout this book[^13]), a community among the most prominent players in the vast *fan culture* mapped out by Henry Jenkins in his book *Convergence Culture*.
+At the same time, the small tribe of gamers grew exponentially with every passing generation: gaming is inseparable from a remarkable communal aspect, that of *gamers* (a term I'll keep using throughout this book[^13]), a community among the most prominent players in the vast *fan culture* mapped out by Henry Jenkins in his book *Convergence Culture*.
 
-Gamers of the early 2000s were in fact among the main pioneers and champions of the modern concept of *fandom*, which, with the rise of social networks, would go on to become a cornerstone of all contemporary entertainment: back in the early days of web communities (forums, chat rooms, blogs), gamers established themselves as the leading producers of *grassroots* content — amateur material, made "from below" and disconnected from corporate logic.
+Gamers of the early 2000s were in fact among the main pioneers and champions of the modern concept of *fandom*, which, with the rise of social networks, would go on to become a cornerstone of all contemporary entertainment: back in the early days of web communities (forums, chat rooms, blogs), gamers established themselves as the leading producers of *grassroots* content, amateur material made "from below" and disconnected from corporate logic.
 
-Through *fan art*, *fan fiction*, and especially *mods* (modifications of commercial video games made by ordinary fans), whole scenes emerged so vast and long-lived that they often ended up standing entirely on their own, independent of the original game they were based on — a phenomenon I consider similar to the *Do It Yourself* ethic of punk culture: to name one striking example, the global hits *Dota 2* and *League of Legends* both trace back to *Defense of the Ancients*, a custom "map" for *Warcraft III* created by a few fans of Blizzard's game.
+Through *fan art*, *fan fiction*, and especially *mods* (modifications of commercial video games made by ordinary fans), whole scenes emerged so vast and long-lived that they often ended up standing entirely on their own, independent of the original game they were based on, a phenomenon I consider similar to the *Do It Yourself* ethic of punk culture: to name one striking example, the global hits *Dota 2* and *League of Legends* both trace back to *Defense of the Ancients*, a custom "map" for *Warcraft III* created by a few fans of Blizzard's game.
 
 Creativity and industry aside, consider how crucial this communal aspect was in forming friendships and bonds between the '80s and '90s:
 

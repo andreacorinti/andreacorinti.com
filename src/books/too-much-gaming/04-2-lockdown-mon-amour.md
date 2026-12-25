@@ -32,7 +32,7 @@ I'm convinced that the lockdown so many people experienced as hell was actually 
 
 People who, incredibly, suddenly had a solid excuse to isolate themselves the way they'd always done (or at least always wanted to):
 
-whether out of temperament or neurosis, asociality and agoraphobia are probably something we'll keep dealing with more and more in the modern world — just think of the *hikikomori* phenomenon[^14] in Japan.
+whether out of temperament or neurosis, asociality and agoraphobia are probably something we'll keep dealing with more and more in the modern world: just think of the *hikikomori* phenomenon[^14] in Japan.
 
 As for me, long past my most intense bout of agoraphobia, armed with my "COVID excuse," I ended up sinking around sixty hours into *Dark Souls 3* in about three weeks.
 
@@ -76,7 +76,7 @@ To be clear: I'm talking about a kind of unease that can absolutely hit you watc
 
 In this sense, Guy Debord's thinking about television (from '67) still feels disarmingly relevant today:
 
-> We know that the time-saving constantly pursued by modern society — whether in the speed of transportation or the use of instant soup — translates, for the population of the United States, into the simple fact that watching television alone takes up, on average, between three and six hours a day.[^15]
+> We know that the time-saving constantly pursued by modern society (whether in the speed of transportation or the use of instant soup) translates, for the population of the United States, into the simple fact that watching television alone takes up, on average, between three and six hours a day.[^15]
 
 And yet, when we talk about video games, we need to point out that the scale and shape of the whole thing is completely different.
 
@@ -86,7 +86,7 @@ watching a movie takes, on average, about two hours.
 
 What about a book, or a TV series?
 
-Variable timeframes, often long ones, spread out over days or weeks, but managed — and above all *perceived* — in a completely different way.
+Variable timeframes, often long ones, spread out over days or weeks, but managed, and above all *perceived*, in a completely different way.
 
 Let's take a concrete example: you can binge all of *Game of Thrones* in about 70 hours, with individual seasons averaging around ten hours each.[^16]
 

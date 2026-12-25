@@ -36,7 +36,7 @@ I'd say we're there, right?
 
 By 2018 the timing was ripe, and after a whole string of events in China, ByteDance's Douyin (抖音) merged with Musical.ly, another Chinese app founded by Alex Zhu and Luyu Yang that ByteDance had acquired the year before.
 
-ByteDance is an interesting outlier in our story, being the only big social media giant born outside the United States — and, not by coincidence, one that's run into more than a few problems because of it, like [the infamous ban of January 2025](https://apnews.com/article/supreme-court-tiktok-china-speech-national-security-22d672d946b6b4065ae5fb7f3e0d8bed) and President Trump's role in reversing it.
+ByteDance is an interesting outlier in our story, being the only big social media giant born outside the United States, and not by coincidence it has run into more than a few problems because of it, like [the infamous ban of January 2025](https://apnews.com/article/supreme-court-tiktok-china-speech-national-security-22d672d946b6b4065ae5fb7f3e0d8bed) and President Trump's role in reversing it.
 
 TikTok, being the newest arrival and the most popular among younger generations, probably takes that same passivity I mentioned earlier and pushes it even further.
 
