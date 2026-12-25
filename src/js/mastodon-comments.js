@@ -48,6 +48,11 @@ class MastodonComments extends HTMLElement {
     return escapeHtml(s);
   }
 
+  // solo link http(s), già pronti per un attributo (niente javascript: & co.)
+  safeUrl(u) {
+    return /^https?:\/\//i.test(u || "") ? this.escapeHtml(u) : "#";
+  }
+
   user_account(account) {
     // gli account locali hanno acct senza dominio, lo ricavo dall'url
     if (account.acct.includes("@")) return `@${account.acct}`;
@@ -105,19 +110,24 @@ class MastodonComments extends HTMLElement {
     const indent = `min(calc(var(--comment-indent) * ${depth}), 20vw)`;
 
     const account = toot.account;
-    const content = toot.content || "";
+    // l'HTML del toot passa da DOMPurify; se DOMPurify non c'è (bloccato,
+    // non caricato) resta solo il testo, mai HTML grezzo
+    const purify = typeof DOMPurify !== "undefined";
+    const content = purify
+      ? toot.content || ""
+      : this.escapeHtml((toot.content || "").replace(/<br\s*\/?>|<\/p>/gi, "\n").replace(/<[^>]*>/g, "")).replace(/\n/g, "<br>");
 
     const attachmentsHtml = (toot.media_attachments || [])
       .map(a => {
         if (a.type === "image")
-          return `<a href="${a.url}" rel="nofollow"><img src="${a.preview_url}" alt="${this.escapeHtml(a.description)}"></a>`;
+          return `<a href="${this.safeUrl(a.url)}" rel="nofollow"><img src="${this.safeUrl(a.preview_url)}" alt="${this.escapeHtml(a.description)}"></a>`;
         if (a.type === "video")
-          return `<video controls preload="none"><source src="${a.url}"></video>`;
+          return `<video controls preload="none"><source src="${this.safeUrl(a.url)}"></video>`;
         if (a.type === "gifv")
-          return `<video autoplay loop muted playsinline><source src="${a.url}"></video>`;
+          return `<video autoplay loop muted playsinline><source src="${this.safeUrl(a.url)}"></video>`;
         if (a.type === "audio")
-          return `<audio controls preload="none"><source src="${a.url}"></audio>`;
-        return `<a href="${a.url}" rel="nofollow">${this.escapeHtml(a.type)}</a>`;
+          return `<audio controls preload="none"><source src="${this.safeUrl(a.url)}"></audio>`;
+        return `<a href="${this.safeUrl(a.url)}" rel="nofollow">${this.escapeHtml(a.type)}</a>`;
       })
       .join("");
 
@@ -126,11 +136,11 @@ class MastodonComments extends HTMLElement {
         <div class="author">
           <div class="avatar"><img src="${this.escapeHtml(account.avatar_static)}" width="60" alt=""></div>
           <div class="details">
-            <a class="name" href="${account.url}" rel="nofollow">${this.displayName(account)}</a>
-            <a class="user" href="${account.url}" rel="nofollow">${this.user_account(account)}</a>
+            <a class="name" href="${this.safeUrl(account.url)}" rel="nofollow">${this.displayName(account)}</a>
+            <a class="user" href="${this.safeUrl(account.url)}" rel="nofollow">${this.escapeHtml(this.user_account(account))}</a>
           </div>
-          <a class="date" href="${toot.url}" rel="nofollow">
-            <time datetime="${toot.created_at}">${new Date(toot.created_at).toLocaleString(t.locale)}</time>
+          <a class="date" href="${this.safeUrl(toot.url)}" rel="nofollow">
+            <time datetime="${this.escapeHtml(toot.created_at)}">${new Date(toot.created_at).toLocaleString(t.locale)}</time>
           </a>
         </div>
         <div class="content">${content}</div>
@@ -140,9 +150,7 @@ class MastodonComments extends HTMLElement {
 
     // il contenuto dei toot è HTML che arriva da istanze terze
     const div = document.createElement("div");
-    div.innerHTML = typeof DOMPurify !== "undefined"
-      ? DOMPurify.sanitize(html.trim())
-      : html.trim();
+    div.innerHTML = purify ? DOMPurify.sanitize(html.trim()) : html.trim();
     document.getElementById("mastodon-comments-list").appendChild(div.firstChild);
   }
 

@@ -97,6 +97,11 @@ class MisskeyComments extends HTMLElement {
       .replace(/'/g,"&#039;");
   }
 
+  // solo link http(s), già pronti per un attributo (niente javascript: & co.)
+  safeUrl(u) {
+    return /^https?:\/\//i.test(u || "") ? this.escapeHtml(u) : "#";
+  }
+
   user_account(u) {
     return `@${u.username}${u.host ? '@' + u.host : ''}`;
   }
@@ -169,28 +174,30 @@ class MisskeyComments extends HTMLElement {
     const indent = `min(calc(var(--comment-indent) * ${depth}), 20vw)`;
 
     const userName = this.escapeHtml(note.user.name || note.user.username);
-    const content = note.text || "";
+    // le note Misskey sono testo semplice (MFM), non HTML: lo inserisco come
+    // testo, con i ritorni a capo. Prima finiva nella pagina così com'era.
+    const content = this.escapeHtml(note.text || "").replace(/\n/g, "<br>");
 
     const attachmentsHtml = (note.files || [])
       .map(f => {
         if (f.type.startsWith("image/"))
-          return `<img src="${f.url}" alt="">`;
+          return `<img src="${this.safeUrl(f.url)}" alt="">`;
         if (f.type.startsWith("video/"))
-          return `<video controls preload="none"><source src="${f.url}" type="${f.type}"></video>`;
-        return `<a href="${f.url}">${this.escapeHtml(f.name)}</a>`;
+          return `<video controls preload="none"><source src="${this.safeUrl(f.url)}" type="${this.escapeHtml(f.type)}"></video>`;
+        return `<a href="${this.safeUrl(f.url)}">${this.escapeHtml(f.name)}</a>`;
       })
       .join("");
 
     const html = `
       <div class="misskey-comment${note.user.username === this.user && !note.user.host ? " is-mine" : ""}" style="margin-left: ${indent}">
         <div class="author">
-          <div class="avatar"><img src="${note.user.avatarUrl}" width="60"></div>
+          <div class="avatar"><img src="${this.safeUrl(note.user.avatarUrl)}" width="60" alt=""></div>
           <div class="details">
-            <a class="name" href="${this.profileUrl(note.user)}"">${userName}</a>
-            <a class="user" href="${this.profileUrl(note.user)}"">${this.user_account(note.user)}</a>
+            <a class="name" href="${this.safeUrl(this.profileUrl(note.user))}">${userName}</a>
+            <a class="user" href="${this.safeUrl(this.profileUrl(note.user))}">${this.escapeHtml(this.user_account(note.user))}</a>
           </div>
-          <a class="date" href="https://${this.host}/notes/${note.id}">
-            <time datetime="${note.createdAt}">${new Date(note.createdAt).toLocaleString("it-IT")}</time>
+          <a class="date" href="${this.safeUrl(`https://${this.host}/notes/${encodeURIComponent(note.id)}`)}">
+            <time datetime="${this.escapeHtml(note.createdAt)}">${new Date(note.createdAt).toLocaleString("it-IT")}</time>
           </a>
         </div>
         <div class="content">${content}</div>
@@ -199,7 +206,7 @@ class MisskeyComments extends HTMLElement {
     `;
 
     const div = document.createElement("div");
-    div.innerHTML = html.trim();
+    div.innerHTML = typeof DOMPurify !== "undefined" ? DOMPurify.sanitize(html.trim()) : html.trim();
     document.getElementById("misskey-comments-list").appendChild(div.firstChild);
   }
 

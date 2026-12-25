@@ -128,8 +128,12 @@
        (once per widget) — real duplicate JS/CSS, now loaded once.
        Font Awesome (nov. 2026) tolto del tutto: nessun widget usa più le
        sue icone, era un CSS esterno bloccante caricato su ogni post. #}
-    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/2.4.1/purify.min.js" integrity="sha512-uHOKtSfJWScGmyyFr2O2+efpDx2nhwHU2v7MVeptzZoiC7bdF6Ny/CmZhN2AwIK1oCFiVQQ5DA/L9FSzyPNu6Q==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-    <script type="module" src="../../../js/mastodon-comments.js"></script>
+    {# DOMPurify ripulisce l'HTML dei commenti che arriva da istanze terze. In
+       locale (js/vendor/, versione 3.5.2 da npm) invece che da cdnjs: niente
+       richiesta a terzi e niente versione vecchia con falle note. Per
+       aggiornarlo: npm pack dompurify, poi copiare dist/purify.min.js. #}
+    <script defer src="/js/vendor/purify.min.js"></script>
+    <script type="module" src="/js/mastodon-comments.js"></script>
     {%- if content and '<misskey-comments' in content %}
     <script type="module" src="/js/misskey-comments.js"></script>{# solo dove serve #}
     {%- endif %}
