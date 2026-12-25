@@ -10,7 +10,7 @@ date: 2024-01-24
 lang: it-IT
 ---
 
-Provo a chiarire meglio il discorso affrontato in [questo thread](https://livellosegreto.it/@xabacadabra/111799486037497113).
+Provo a chiarire meglio il discorso affrontato in un thread sul fediverso.
 
 ### Palworld è divertente, se non ti piace non giocarlo!
 
@@ -57,7 +57,7 @@ Ha praticamente _rotto_ il mercato, raggiungendo cifre assurde ([più di 7 milio
 
 Magari la bolla esploderà presto, ma per ora parliamo di un fenomeno tanto importante che ne hanno parlato pure [Forbes](https://www.forbes.com/sites/paultassi/2024/01/22/palworld-just-passed-dota-2-as-steams-third-biggest-game-everhow-why/) e il [New York Times](https://www.nytimes.com/2024/01/22/arts/palworld-pokemon-steam-release.html).
 
-E qui arriviamo al mio punto, che sintetizzavo [qui](https://livellosegreto.it/@xabacadabra/111800393809906020) con un esempio cinematografico:
+E qui arriviamo al mio punto, che sintetizzavo così con un esempio cinematografico:
 
 Capisco bene [il tweet al vetriolo](https://twitter.com/mrsambarlow/status/1748833427120402612) (ma manco tanto suvvia) di **Sam Barlow**, riportato un po' a caso nel web spacciandolo come _gran visir di tutti i rosiconi_ dell'industria.
 

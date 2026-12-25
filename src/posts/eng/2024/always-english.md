@@ -26,7 +26,7 @@ _But._
 
 ![Haggard band photo above the band's gothic logo](https://www.haggard.de/images/header.png)
 
-This reflection comes from [this post of mine](https://livellosegreto.it/@xabacadabra/111773715282272926) and the poor **Bergtatt** guys,  whom I hope are doing well and continue to play somewhere in the Norwegian regions...
+This reflection comes from an old post of mine and the poor **Bergtatt** guys,  whom I hope are doing well and continue to play somewhere in the Norwegian regions...
 
 As a kid who was highly interested in the European metal scene, I was disappointed to learn how many Scandinavian, German, and Italian bands used primarily English for their songs. Anyway, I often struggled with this because I enjoy languages.
 

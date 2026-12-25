@@ -9,7 +9,7 @@ date: 2024-01-14
 lang: it-IT
 ---
 
-_recensione postata anche su [ruolatorisolitari.it](https://www.ruolatorisolitari.it/2024/01/14/recensione-1000-anni-da-vampiro/)_
+_recensione postata anche su [ruolatorisolitari.it](https://www.ruolatorisolitari.it/)_
 
 Tagliamo subito la testa al pipistrello: 
 

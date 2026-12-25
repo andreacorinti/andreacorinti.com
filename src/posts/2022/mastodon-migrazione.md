@@ -80,7 +80,7 @@ Tutto fatto, congratulazioni! (Shinji?)
 
 ### Aiuto, non capisco! 
 
-![Nabeshin spara](/img/nabeshin.gif)
+![Nabeshin spara](/img/nabeshin-anim.webp)
 
 Se hai problemi o dubbi, invia pure un commento a questo post:
 

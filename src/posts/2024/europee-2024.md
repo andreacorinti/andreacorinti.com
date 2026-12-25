@@ -12,7 +12,7 @@ lang: it-IT
 
 Mi levo 'sto dente per poi tornare a cose più belle e costruttive: 
 
-Ogni tanto lo riporto perché le statistiche mi piacciono molto, ma partiamo col dire che l'Europa è un continente vecchio, specialmente a meridione ([qui un post che ho fatto su LS a proposito dell'Italia](https://livellosegreto.it/@xabacadabra/112445918889073140))
+Ogni tanto lo riporto perché le statistiche mi piacciono molto, ma partiamo col dire che l'Europa è un continente vecchio, specialmente a meridione (ne avevo scritto anche su LS a proposito dell'Italia)
 
 E, se la gioventù scarseggia numericamente, conta poco polticamente per una mera questione aritmetica. 
 

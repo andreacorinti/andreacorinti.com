@@ -39,7 +39,7 @@ Morale? Piaccia o meno, oggigiorno i videogiochi non è che dominano il settore 
 
 Eppure, forse anche per via dei media d'informazione non proprio aggiornatissimi, **sembra persistere una certa sudditanza psicologica nei confronti del Cinema**, visto quasi sempre come un settore "Alto" rispetto a quello videoludico.
 
-Questo discorso l'ho già affrontato per massima parte [parlando del coinvolgimento del regista **Spike Lee** nella realizzazione di NBA 2K16.](https://xabacadabra.github.io/2015/come-spike-lee-rovino-nba-2k16/)
+Questo discorso l'ho già affrontato per massima parte parlando del coinvolgimento del regista **Spike Lee** nella realizzazione di NBA 2K16.
 
 ## Videogioco & Arte
 
@@ -96,7 +96,7 @@ Ma, anche volendo fare gli ottimisti e aspettarsi opere curate in modo certosino
 
 In fondo, _a che serve?_
 
-Voglio dire: avete presente _Kingsglaive_, il film-prequel di Final Fantasy XV realizzato in computer grafica? <small>(se non sapete di che sto parlando, cliccate pure [qui](https://xabacadabra.github.io/2016/Kingsglaive-Final-Fantasy-XV-Recensione/))</small>
+Voglio dire: avete presente _Kingsglaive_, il film-prequel di Final Fantasy XV realizzato in computer grafica? <small>(se non sapete di che sto parlando, cliccate pure [qui](https://web.archive.org/web/20200927074204/https://xabacadabra.github.io/2016/Kingsglaive-Final-Fantasy-XV-Recensione/))</small>
 
 <img src="/img/archivio/videogiochi/il-cinema-non-altezza-videogiochi-2.jpg" alt="Nyx e un altro Glaive in Kingsglaive: Final Fantasy XV">
 

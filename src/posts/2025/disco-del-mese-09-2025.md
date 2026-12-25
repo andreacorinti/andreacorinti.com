@@ -23,7 +23,7 @@ L'unico guaio?
 
 ![Between The Buried And Me - The Blue Nowhere](https://f4.bcbits.com/img/a0023762103_16.jpg)
 
-Grazie al solito buon [Zel](https://mastodon.social/@Zel@livellosegreto.it/115207269258247933) che lo ha diffuso nel fediverso!
+Grazie al solito buon [Zel](https://web.archive.org/web/20260606053242/https://mastodon.social/@Zel@livellosegreto.it/115207269258247933) che lo ha diffuso nel fediverso!
 
 Disco bello proggone con tratti estremi, psichedelici e occasionali momenti jazzisti ai limite del funky (!), cose assurde e assoli struggenti.
 

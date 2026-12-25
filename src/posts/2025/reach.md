@@ -11,7 +11,7 @@ lang: it-IT
 
 _(l'immagine qui sopra gioca sull'assonanza tra Reach e Ridge, giusto per ribadire che chi scrive è un grande e grosso μαλάκα)_
 
-Questo post mi è stato ispirato da un leggero alterco saltato fuori su Livello Segreto, partito dal discorso fatto da [Archimed3](https://livellosegreto.it/@Archimed3) e altr* riguardo il limite di 500 caratteri vigente nell'istanza (standard per Mastodon)
+Questo post mi è stato ispirato da un leggero alterco saltato fuori su Livello Segreto, partito dal discorso fatto da [Archimed3](https://web.archive.org/web/20250615090322/https://livellosegreto.it/@Archimed3) e altr* riguardo il limite di 500 caratteri vigente nell'istanza (standard per Mastodon)
 
 ### Di Blog, siti web e altre anticaglie 
 

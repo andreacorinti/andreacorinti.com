@@ -113,7 +113,7 @@ Specie se magari di quell'argomento so poco.
 
 ### Perché Livello Segreto
 
-Prima di tutto mi intrigava perché è un ambiente nerd e io, [che la parola nerd in realtà la odio](https://livellosegreto.it/@xabacadabra/109389552232642384), nel bene e nel male finisco 9 volte su 10 per trattare di quel tipo di argomenti lì (del resto, ci bloggo da quasi dieci anni ormai...).
+Prima di tutto mi intrigava perché è un ambiente nerd e io, che la parola nerd in realtà la odio, nel bene e nel male finisco 9 volte su 10 per trattare di quel tipo di argomenti lì (del resto, ci bloggo da quasi dieci anni ormai...).
 
 Roba che giustamente non può fregar di meno ad un sacco di persone: ci sta.
 

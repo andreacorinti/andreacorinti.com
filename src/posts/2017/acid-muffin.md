@@ -19,10 +19,6 @@ Sebbene **dalle sonorità diverse, molte delle radici stilistiche risultano indu
 
 ## Spaghetti Grunge
 
-<figure>
-	<img src="/gallery/acid-muffin/acid-muffin.jpg" alt="Acid Muffin">
-</figure>
-
 Faccio questo parallelo perché lo trovo un fatto abbastanza interessante a livello "sociale": 
 
 forse **i tempi che corrono spingono, con un certa prepotenza, l'incazzatura e la carica depresso-disperata tipica della Seattle di vent'anni fa nell'Italia odierna**, almeno parlando della scena rock underground <small>(cioè quella storicamente più seria)</small>
@@ -46,10 +42,6 @@ Ma attenzione, non fraintendetemi:
 <iframe src="https://embed.spotify.com/?uri=spotify:album:68bBPmQsKP12DT1e3wlRVG&theme=white" width="300" height="380" frameborder="0" allowtransparency="true"></iframe>
 
 ## Bloop
-
-<figure>
-	<img src="/gallery/acid-muffin/bloop.jpg" alt="Acid Muffin">
-</figure>
 
 **Bloop è proprio un gran bel disco.**
 

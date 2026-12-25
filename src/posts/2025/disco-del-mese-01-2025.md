@@ -44,7 +44,7 @@ Vabbè in generale, ascoltatelo tutto:
 
 oltre all'eterna giovinezza di Stanne, Jasper fa venir proprio voglia di riprendere chitarra e tablature.
 
-se invece siete completamente a digiuno di melodeath o avete problemi con il _tizio del growl ™_ (ciao [**Efi**](https://livellosegreto.it/@Effimera!)), credo che questo possa essere un buon punto di partenza per poi recuperare i classici, sia lato Dark Tranquillity che In Flames.
+se invece siete completamente a digiuno di melodeath o avete problemi con il _tizio del growl ™_ (ciao [**Efi**](https://bsky.app/profile/effimera.bsky.social)), credo che questo possa essere un buon punto di partenza per poi recuperare i classici, sia lato Dark Tranquillity che In Flames.
 
 ### Bunsenburner – Reverie
 

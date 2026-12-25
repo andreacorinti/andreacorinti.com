@@ -69,7 +69,7 @@ se vi pesa tanto il culo, probabilmente [non leggerete nemmeno questo lungo post
 
 ### Socialismo
 
-Poco prima delle elezioni mi sono lanciato [in questo sproloquio (con CW!)](https://livellosegreto.it/@xabacadabra/112513442988209443) a cui mi ritrovo sempre a pensare quando saltano fuori queste "piccolezze" tecniche, proprio perché, se non passano manco quelle, mi pare naturale diffidare del prossimo per questioni ben più grandi, pure se si tratta del prossimo più virtuoso come ritengo quello del Fediverso.
+Poco prima delle elezioni mi sono lanciato in uno sproloquio (con CW!) a cui mi ritrovo sempre a pensare quando saltano fuori queste "piccolezze" tecniche, proprio perché, se non passano manco quelle, mi pare naturale diffidare del prossimo per questioni ben più grandi, pure se si tratta del prossimo più virtuoso come ritengo quello del Fediverso.
 
 ### Boost / Reblog
 

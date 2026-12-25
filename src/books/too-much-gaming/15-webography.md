@@ -34,7 +34,7 @@ translation: "/libri/giochi-troppo/sitografia/"
 
 <https://www.thenation.com/article/archive/americas-army-targets-youth/> - 'America's Army' Targets Youth.
 
-<https://www.censis.it/economia/videogiochi-un-settore-economico-forte-crescita-italia-con-un-valore-sociale-da> - Videogiochi: un settore economico in forte crescita in Italia con un valore sociale da incrementare (Censis).
+<https://web.archive.org/web/20251110203959/https://www.censis.it/economia/videogiochi-un-settore-economico-forte-crescita-italia-con-un-valore-sociale-da> - Videogiochi: un settore economico in forte crescita in Italia con un valore sociale da incrementare (Censis).
 
 <https://www.statista.com/> - Statistics on games, film, TV series, etc.
 

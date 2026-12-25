@@ -56,7 +56,7 @@ Non che questo abbia bloccato il discorso videoludico e di cultura pop, intendia
 
 ho partecipato a / visto molte discussioni bellissime anche quest'anno, anche perché fortunatamente il grosso degli account "soliti noti" sono rimasti attivi (anche se talvolta migrati altrove) e in generale nel bilancio della mia esperienza i punti positivi superano di gran lunga quelli negativi: 
 
-a tal proposito, segnalo che ultimamente c'è stato un bell'ampliamento di discorsi musicalmente metallosi grazie a [@Efi](https://livellosegreto.it/@lunarvesperia@retro.pizza) (che è appunto migrata su _retro.pizza_) e [@Zel](https://livellosegreto.it/@Zel)!
+a tal proposito, segnalo che ultimamente c'è stato un bell'ampliamento di discorsi musicalmente metallosi grazie a [@Efi](https://web.archive.org/web/20250618115732/https://livellosegreto.it/@lunarvesperia@retro.pizza) (che è appunto migrata su _retro.pizza_) e [@Zel](https://livellosegreto.it/@Zel)!
 
 ### Comunità
 
@@ -66,7 +66,7 @@ Quello che forse ho percepito meno **è un certo senso comunitario**:
 
 forse perché per nomadismo/tempo non ho modo di partecipare alla Zona Warpa o altri eventi dal vivo come i raduni di [K&S](https://livellosegreto.it/@KSGamingLife), forse perché oramai le dinamiche dei social network ci hanno abiutato a restare chiusi in microbolle che di tanto in tanto al massimo si sfiorano senza mai toccarsi davvero, pure se convivono nello stesso server.
 
-Mi spiace per esempio che la [Warp](https://warp.livellosegreto.it/) pare essersi fermata, o le difficoltà che temo attraversino il progetto Pixel ([qui](https://livellosegreto.it/@ed/113311769136005676) il buon [@Ed](https://livellosegreto.it/@ed) affrontava il discorso) 
+Mi spiace per esempio che la [Warp](https://warp.livellosegreto.it/) pare essersi fermata, o le difficoltà che temo attraversino il progetto Pixel (il buon [@Ed](https://livellosegreto.it/@ed) ne aveva parlato in un thread) 
 
 Poi oh: 
 

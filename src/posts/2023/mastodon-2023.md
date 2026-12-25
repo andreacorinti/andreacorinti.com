@@ -21,22 +21,22 @@ Dico da subito che alla fine del post metterò il link a un toot dove chiunque p
 
 ## Antefatto: Il brandjacking di Mastodon.uno 
 
-Da quanto ho capito, tutto parte [da questo post di di @aural](https://livellosegreto.it/@aural/110583185788240432) che riporta un articolo del blog diorama ([«Astroturfing the italophone fediverse»](https://qua.name/diorama/astroturfing-the-italophone-fediverse))
+Da quanto ho capito, tutto parte [da questo post di di @aural](https://web.archive.org/web/20230703213208/https://livellosegreto.it/@aural/110583185788240432) che riporta un articolo del blog diorama ([«Astroturfing the italophone fediverse»](https://qua.name/diorama/astroturfing-the-italophone-fediverse))
 
 I boost e la diffusione di questo articolo, considerato dall'amministrazione di mastodon.uno come diffamatorio, hanno portato al silenziamento di diversi account (se qualcuno può elencarmeli mi fa un piacere) tra cui quello della stessa @aural.
 
 ### Elenco account bloccati / silenziati su mastodon.uno
 
-- [aural](https://livellosegreto.it/@aural) (bloccato)
+- [aural](https://web.archive.org/web/20240618170209/https://livellosegreto.it/@aural) (bloccato)
 - [oblomov](https://livellosegreto.it/@oblomov@sociale.network) (bloccato)
 - [mau](https://livellosegreto.it/@mau@frenfiverse.net) (silenziato e poi riattivato)
 
 qui sotto alcuni casi segnalati da [LaVi](https://livellosegreto.it/@LaVi) che dovrebbero essere stati sbloccati dopo una sospensione:
 
-- [Snowden](https://sociale.network/@Snowden/110587249174053528)
-- [Sasha](https://sociale.network/@Sasha/110591405693175654)
-- [LasolitaLaura](https://sociale.network/@LasolitaLaura/110586479437799756)
-- [Justin Time](https://livellosegreto.it/@justintime/110583356253050884)
+- Snowden
+- Sasha
+- LasolitaLaura
+- Justin Time
 
 _in aggiornamento_
 
@@ -54,11 +54,11 @@ questo perché secondo me se si prendono provvedimenti senza una previa comunica
 
 Mi si potrà rispondere che il tempo è poco, i moderatori volontari e quindi non possono rispondere ad ogni singolo caso eccetera eccetera...bene, per me non è una scusa, semmai la conferma che _forse_ non si è in grado di gestire una singola istanza con numeri troppo grandi (cosa che non per nulla è successa anche a mastodon.social) perché bloccare senza comunicare per me non è moderazione.
 
-A tal proposito, quoto per filo e per segno [quanto scritto da @gubi](https://livellosegreto.it/@gubi@sociale.network/110592108985546247), admin di sociale.network.
+A tal proposito, quoto per filo e per segno quanto scritto da @gubi, admin di sociale.network.
 
 ## La risposta di filippodb
 
-@filippodb, admin di Mastodon.uno e papà di Devol, [ha scritto questo post](https://livellosegreto.it/@filippodb@mastodon.uno/110586696205397514) 
+@filippodb, admin di Mastodon.uno e papà di Devol, ha scritto un post (non più online) 
 
 una risposta che onestamente mi ha messo parecchio a disagio, come sempre quando si risponde ad una critica dicendo che chi la muove è mosso da invidia o rancore* e, più in generale, si scade nel sempiterno [argumentum ad hominem](https://it.wikipedia.org/wiki/Argumentum_ad_hominem) che per quanto mi riguarda mina qualsiasi discussione.
 
@@ -70,9 +70,9 @@ Mi sento di quotare per filo e per segno [quanto ha scritto Kenobit](https://liv
 
 ## Comunicato ufficiale di Devol
 
-Che mi è piaciuto ancora meno e potete trovare [qui](https://livellosegreto.it/@devol@mastodon.uno/110589775550128434)
+Che mi è piaciuto ancora meno (il toot non è più online)
 
-ho già commentato brevemente come la penso [qui](https://livellosegreto.it/@xabacadabra/110593116717543911) in risposta a un [thread](https://livellosegreto.it/@aural/110592416787161364) dove Laura giustamente ha manifestato la sua paura, più che comprensibile visto che si parla comunque di un grosso gruppo che dichiara di essere pronto a "difendersi" per vie legali:
+ho già commentato brevemente come la penso [qui](https://livellosegreto.it/@xabacadabra/110593116717543911) in risposta a un thread dove Laura giustamente ha manifestato la sua paura, più che comprensibile visto che si parla comunque di un grosso gruppo che dichiara di essere pronto a "difendersi" per vie legali:
 
 quel difendersi lo metto tra virgolette perché in primis non nutro particolare simpatia per le procure, e in secondo luogo un gruppo che spara nel mucchio accusando di diffamazione alcuni ragazzi a cui basterebbe rispondere nel merito del discorso non mi suscita esattamente simpatia.
 
@@ -82,7 +82,7 @@ Come molti, Mastodon l'ho fondamentalmente scoperto grazie a mastodon.uno ([qui 
 
 anche per questo, l'idea che per un toot _sbagliato_ potrei venire silenziato e isolato da loro senza alcuna spiegazione mi mette addosso un certo disagio...senza contare i possibili fraintendimenti: 
 
-dovessi sparire di punto in bianco _senza manco saperlo_, i miei contatti di mastodon.uno potrebbero legittimamente pensare che blocchi/defollow siano partiti da me, che a quanto leggo è un po' quello che è successo [a Snowden](https://livellosegreto.it/@Snowden@sociale.network/110588777317594757).
+dovessi sparire di punto in bianco _senza manco saperlo_, i miei contatti di mastodon.uno potrebbero legittimamente pensare che blocchi/defollow siano partiti da me, che a quanto leggo è un po' quello che è successo a Snowden.
 
 ## Sul Brandjacking 
 
@@ -92,29 +92,25 @@ Ciò che posso dire è che la risposta di devol e il vittimismo da _"gli invidio
 
 ## Aggiornamento di @aural 
 
-Laura mi ha scritto questi messaggi: 
+Laura mi ha scritto tre messaggi (oggi non più online).
 
-- [1](https://livellosegreto.it/@aural/110594383125483472)
-- [2](https://livellosegreto.it/@aural/110594392294170281)
-- [3](https://livellosegreto.it/@aural/110594416821997610)
-
-dove sostanzialmente dà un'altra versione del suo blocco, legata ad uno scontro tra Mastodon.uno e l'istanza bida (il toot incriminato [sarebbe questo](https://livellosegreto.it/@aural/110581546194238317))
+dove sostanzialmente dà un'altra versione del suo blocco, legata ad uno scontro tra Mastodon.uno e l'istanza bida (il toot incriminato non è più online)
 
 L'istanza bida.im è [stata accusata di antisemitismo da parte dell'istanza babka](https://babka.social/@babka/109710237275146935), anche se da quanto mi pare di capire i discorsi presenti su bida.im vertevano più che altro a critiche / sfottò nei confronti dello stato di Israele (legittimamente esecrabili eh, ma una cosa è avere divergenze politiche un'altra accusare di antisemitismo).
 
 Ovviamente se qualcuno dell'amministrazione di Mastodon.uno vuole replicare per chiarire meglio aggiungerò qui sotto la versione che vorranno fornire: come scrivevo a Laura, il problema di prendere provvedimenti senza dare spiegazioni specifiche è proprio quello di dare adito ad eventuali speculazioni dei perché. 
 
-Laura comunque conferma che è certa della motivazione, [comprovata da test e timestamp](https://livellosegreto.it/@aural/110594430768536603).
+Laura comunque conferma che è certa della motivazione, comprovata da test e timestamp.
 
 La faccenda a questo punto si complica perché viene meno tutto il discorso diffamazione, e quindi si arriva ad un silenziamento per _"reato d'opinione"_.
 
 ## Repliche da Mastodon.uno
 
-Per primo mi ha scritto [Scimmia](https://livellosegreto.it/@Madmonkey@mastodon.uno/110594360828662276) che ha spiegato il legittimo punto di vista della moderazione di mastodon.uno e della stanchezza derivata dal dover rispondere a critiche / insulti reiterati. 
+Per primo mi ha scritto Scimmia che ha spiegato il legittimo punto di vista della moderazione di mastodon.uno e della stanchezza derivata dal dover rispondere a critiche / insulti reiterati. 
 
 Siccome è effettivamente impossibile trattare il tema in modo generale (dove comunque abbiamo due opinioni diverse, ma credo comprensibili e rispettabili) ho preferito concentrarmi sul discorso di Laura che potete leggere nel paragrafo sopra.
 
-[Qui è intervenuto Filippo](https://livellosegreto.it/@filippodb@mastodon.uno/110596123414037677), che smentisce di aver mai pinnato il post di Babka e si è concentrato sugli insulti che Laura gli ha effettivamente lanciato contro.
+Qui è intervenuto Filippo, che smentisce di aver mai pinnato il post di Babka e si è concentrato sugli insulti che Laura gli ha effettivamente lanciato contro.
 
 Onestamente i toni di Filippo mi hanno lasciato molto perplesso, ma in ogni modo la discussione è virata su LivelloSegreto, istanza dove si trova l'account di Laura (oltre che il mio, come detto): 
 

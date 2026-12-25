@@ -281,7 +281,9 @@ module.exports = function (eleventyConfig) {
     const tags = content.match(/<img\b[^>]*>/g) || [];
     for (const tag of new Set(tags)) {
       const m = tag.match(/\ssrc="(\/img\/[^"]+)"/);
-      if (!m || m[1].startsWith("/img/optimized/") || /\.(svg|gif)$/i.test(m[1])) continue;
+      // le WebP animate (-anim.webp, ex GIF convertite) restano come sono:
+      // ridimensionarle le appiattirebbe al primo fotogramma
+      if (!m || m[1].startsWith("/img/optimized/") || /\.(svg|gif)$|-anim\.webp$/i.test(m[1])) continue;
       const attrs = {};
       for (const [, k, v] of tag.matchAll(/\s([a-zA-Z:-]+)="([^"]*)"/g)) attrs[k] = v;
       try {
@@ -319,6 +321,14 @@ module.exports = function (eleventyConfig) {
     [/amazon-adsystem\.com/, "Box di Amazon", "Amazon box"],
     [/livellosegreto\.it|mastodon|social\.librem\.one|\/@[^/]+\/\d+\/embed/, "Post Mastodon", "Mastodon post"],
   ];
+  // Sei post vecchi hanno spazi nell'URL (es. /posts/nobuo uematsu-con-tiki-show/):
+  // gli URL restano quelli, ma negli href interni lo spazio diventa %20, così
+  // l'HTML è valido (i browser lo correggevano da soli, i validatori no).
+  eleventyConfig.addTransform("spazi-negli-href", function (content) {
+    if (!(this.page.outputPath || "").endsWith(".html")) return content;
+    return content.replace(/\shref="(\/[^"]*? [^"]*)"/g, (m, u) => ` href="${u.replace(/ /g, "%20")}"`);
+  });
+
   eleventyConfig.addTransform("accessibilita", function (content) {
     if (!(this.page.outputPath || "").endsWith(".html")) return content;
     const en = /<html lang="en/.test(content);
@@ -345,7 +355,8 @@ module.exports = function (eleventyConfig) {
     if (/^\/posts\//.test(this.page.url) && inizio >= 0) {
       const prima = content.slice(0, inizio), dopo = content.slice(fine);
       content = content.slice(inizio, fine);
-      const gif = '<img\\b[^>]*\\ssrc="[^"]*\\.gif[^"]*"[^>]*>';
+      // GIF e WebP animate (-anim.webp, le GIF pesanti convertite): stesso interruttore
+      const gif = '<img\\b[^>]*\\ssrc="[^"]*(?:\\.gif|-anim\\.webp)[^"]*"[^>]*>';
       const box = (x) =>
         `<details open class="gif-toggle"><summary><span class="gif-toggle__hide">${en ? "Hide the GIF" : "Nascondi la GIF"}</span><span class="gif-toggle__show">${en ? "Show the GIF" : "Mostra la GIF"}</span></summary>${x}</details>`;
       // la GIF (o il link che la contiene) da sola in un paragrafo: il

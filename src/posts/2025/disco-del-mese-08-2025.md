@@ -47,7 +47,7 @@ PS: bellissima anche la cover art di Sanaspid!
 
 Anche qui fine Luglio e blabla, ma beh è il mese delle eccezioni suvvia!
 
-Grazie all'ottima dritta di [Zel](https://livellosegreto.it/@Zel/114318818945015537)!
+Grazie all'ottima dritta di Zel!
 
 Splendido Death Metal tecnico e sperimentale che ha coinvolto un sacco di gente importante, quotando [la rece del solito AMG](https://www.angrymetalguy.com/azure-emote-cryptic-aura-review/):
 

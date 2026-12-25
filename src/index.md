@@ -14,7 +14,7 @@ lang: it-IT
 <div class="home-hero">
 <picture class="home-hero__garden"><source media="(prefers-reduced-motion: no-preference)" srcset="/img/gardenight2-once.webp" type="image/webp"><source srcset="/img/gardenight2-striscia.webp" type="image/webp"><img src="/img/gardenight2-striscia.jpg" alt="" width="560" height="223" decoding="async"></picture>
 <div class="home-intro">
-<img class="home-intro__avatar" src="/img/avatar3.jpg" alt="Io con occhiali da sole a specchio, davanti allo Zappeion di Atene" width="96" height="96" decoding="async">
+<img class="home-intro__avatar" src="/img/avatar3-192.jpg" alt="Io con occhiali da sole a specchio, davanti allo Zappeion di Atene" width="96" height="96" decoding="async">
 <div class="home-intro__text">
 <p>Benvenuti nella mia casa digitale! Sono <a href="/about/">Andrea Corinti</a> e qui archivio quello che scrivo e combino in giro per la rete, come se fossimo nel 2003.</p>
 <p class="tdbc-ink--gray" lang="en"><small>Mostly writing in Italian around here. English readers: <a href="/en/about/" hreflang="en">here's who I am</a> and <a href="/categoria/english-0/">what I write in English</a>.</small></p>

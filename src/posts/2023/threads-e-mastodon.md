@@ -50,7 +50,7 @@ Ci sta!
 
 Ma il fediverso probabilmente farà poco al caso tuo, come dice questa immagine che gira da un po':
 
-_immagine presa da [qui](https://livellosegreto.it/@ploum@mamot.fr/111560969987273716)_
+_immagine presa da un toot di ploum, oggi non più online_
 
 almeno che il tuo target non siano fricchettonɜ alternativɜ più o meno fuori di testa, da queste parti ci puoi fare veramente poco.
 
@@ -124,6 +124,6 @@ Sia ben chiaro: non sto facendo un discorso purista coi forconi, anzi, confesso 
 
 Credo fermamente che sia un bene occupare spazi che non ci piacciono e interfacciarsi con realtà diverse dalle nostre bolle (per quanto possibile), pur scendendo a qualche compromesso.
 
-Non vedo però perché farlo da una realtà "pulita" e alternativa come quella del Fediverso: vedi anche la [risposta](https://livellosegreto.it/@xabacadabra/111581074887923039) che ho fatto al thread di [77nn](https://livellosegreto.it/@77nn@goto.77nn.it), che tra le altre cose ha un'istanza fatta in casa, che in prospettiva futura forse potrebbe essere la cosa migliore per tutti assieme a tante piccole istanze-community.
+Non vedo però perché farlo da una realtà "pulita" e alternativa come quella del Fediverso: come scrivevo anche rispondendo al thread di [77nn](https://livellosegreto.it/@77nn@goto.77nn.it), che tra le altre cose ha un'istanza fatta in casa, che in prospettiva futura forse potrebbe essere la cosa migliore per tutti assieme a tante piccole istanze-community.
 
 <mastodon-comments host="livellosegreto.it" user="xabacadabra" tootId="111583812814574245"></mastodon-comments>

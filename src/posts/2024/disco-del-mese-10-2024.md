@@ -44,7 +44,7 @@ PS: sì, la cover art è magnifica, complimenti a Lorenzo Marinezzi!
 
 ### Metaphor: ReFantazio Special Sound Track
 
-Questa per ora è solo una menzione di merito, e a tal proposito ringrazio tantissimo [Efi](https://livellosegreto.it/@lunarvesperia@retro.pizza) ❤️!
+Questa per ora è solo una menzione di merito, e a tal proposito ringrazio tantissimo [Efi](https://web.archive.org/web/20250618115732/https://livellosegreto.it/@lunarvesperia@retro.pizza) ❤️!
 
 Dicevo: 
 

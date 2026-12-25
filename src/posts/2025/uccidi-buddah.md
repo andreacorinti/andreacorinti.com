@@ -11,7 +11,7 @@ lang: it-IT
 
 Ringrazio [CapeTaun](https://livellosegreto.it/@capetaun) per aver riportato quest'ottima ricostruzione dell'orrida vicenda legata a [**Neil Gaiman**](https://archive.is/W1arC). 
 
-Se v'interessa, [qui c'è tutto il thread](https://livellosegreto.it/@capetaun/113821905277209889) su Livello Segreto.
+Se v'interessa, [qui c'è tutto il thread](https://web.archive.org/web/20250714000246/https://livellosegreto.it/@capetaun/113821905277209889) su Livello Segreto.
 
 Questo post in realtà sarà molto più generale:
 

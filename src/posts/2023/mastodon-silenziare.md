@@ -32,7 +32,7 @@ esempio pratico:
 
 * Qui invece lo stesso thread su LivelloSegreto: [https://livellosegreto.it/@xabacadabra/110707010542232435](https://livellosegreto.it/@xabacadabra/110707010542232435)
 
-il link diretto sfortunatamente non funziona, perché da quanto vedo [https://mastodon.uno/@xabacadabra@livellosegreto.it/110707010579274088](https://mastodon.uno/@xabacadabra@livellosegreto.it/110707010579274088) reindirizza automaticamente a LivelloSegreto, ovvero l'istanza "madre" del thread stesso (lo so, che mal di testa).
+il link diretto sfortunatamente non funziona, perché da quanto vedo `https://mastodon.uno/@xabacadabra@livellosegreto.it/110707010579274088` reindirizza automaticamente a LivelloSegreto, ovvero l'istanza "madre" del thread stesso (lo so, che mal di testa).
 
 ## In soldoni
 
@@ -42,13 +42,13 @@ E questo a prescindere dal fatto che gli altri partecipanti _non risultino silen
 
 ## Il client influisce?
 
-[Lorenzo](https://livellosegreto.it/@lsintoni@mastodon.uno), che è utente di mastodon.uno, riesce a visualizzare il thread completo utilizzando il client [Fedilab](https://livellosegreto.it/@apps@toot.fedilab.app)
+Lorenzo, che è utente di mastodon.uno, riesce a visualizzare il thread completo utilizzando il client [Fedilab](https://livellosegreto.it/@apps@toot.fedilab.app)
 
 io utilizzo mastodon solo da browser (firefox sia da PC che da telefono), quindi anche questo aspetto è interessante: forse determinate app "aggirano" i silenziamenti delle istanze? 
 
 Lorenzo del resto può vedere i post di Nikole...ma se i blocchi delle istanze sono aggirabili dai client, la situazione si complica ancora di più!
 
-**Update:** [Lorenzo ha confermato la mia ipotesi](https://livellosegreto.it/@lsintoni@mastodon.uno/110708584486806912), visto che anche lui da browser non riesce a vedere il resto della conversazione dall'intervento di Nikole in poi.
+**Update:** Lorenzo ha confermato la mia ipotesi, visto che anche lui da browser non riesce a vedere il resto della conversazione dall'intervento di Nikole in poi.
 
 ## Considerazioni 
 

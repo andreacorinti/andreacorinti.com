@@ -125,7 +125,7 @@ va bene fare una metropoli ultradettagliata, ma visto che c'è tutto sto spazio,
 
 La parola d'ordine qui dev'essere una: **varietà.**
 
-<small>(No, non [quel genere](https://www.lospettacolo.it/images/2011/12/14/3045.jpg) di varietà.)</small>
+<small>(No, non [quel genere](https://web.archive.org/web/20160307055555/http://www.lospettacolo.it/images/2011/12/14/3045.jpg) di varietà.)</small>
 
 Il più possibile:
 

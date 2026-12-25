@@ -28,7 +28,7 @@ Tutto _The Wolf Changes Its Fur But Not Its Nature_ è bellissimo e personalment
 
 ### Opeth - The Last Will And Testament
 
-Novembre ricco di grandi ritorni, in questo caso in più di un senso visto che è tornato anche _"il tizio del growl"_ (© di [Efi](https://retro.pizza/@lunarvesperia)) per la gioia dello zoccolo duro&puro della fanbase degli Opeth...
+Novembre ricco di grandi ritorni, in questo caso in più di un senso visto che è tornato anche _"il tizio del growl"_ (© di [Efi](https://web.archive.org/web/20241129114211/https://retro.pizza/@lunarvesperia)) per la gioia dello zoccolo duro&puro della fanbase degli Opeth...
 
 Anche se in realtà è una foglia di fico, diciamolo pure: 
 

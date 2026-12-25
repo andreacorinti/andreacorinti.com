@@ -33,7 +33,7 @@ Alla fine credo che il Fediverso sia tipo Batman:
 
 Questo perché il resto del web sociale è particolarmente putrefatto - salvo non ci si rinchiuda in piccole bolle note (gruppi telegram, server discord, gruppi whatsapp, financo i gruppi facebook!).
 
-D'altronde nel discorso bolle rientrano pure le varie istanze che compongono il Fediverso, come [scrive](https://zuppainbottiglia.org/sagraindie02.html) pure [Ben](https://livellosegreto.it/@Benhellis) e sa bene chi frequenta l'ambiente da un pezzo...
+D'altronde nel discorso bolle rientrano pure le varie istanze che compongono il Fediverso, come [scrive](https://zuppainbottiglia.org/) pure [Ben](https://livellosegreto.it/@Benhellis) e sa bene chi frequenta l'ambiente da un pezzo...
 
 Tuttavia, nel Fediverso mi pare sia potenzialmente più facile avere scambi e contaminazioni positive incrociando gente fuori dalle proprie cerchie (laddove nei gruppi di cui sopra in genere ci si conosce già) anche se le criticità dei software derivati da Twitter & Co si fanno sempre sentire ed è davvero complicato riuscire a seguire discussioni interessanti senza perdersi nei meandri delle timeline.
 
@@ -47,7 +47,7 @@ Resto sempre dell'idea che mettere il thread e non il profilo al centro sia un'e
 
 Con l'arrivo dei cari compari [Efi](https://misskey.social/@lunarvesperia) e [Zel](https://misskey.social/@Zel) devo dire che mi trovo sempre meglio: misskey a tratti è un software bislacco e casinaro ma bello proprio per questo, poi mi fa molto piacere ostenti meno pretese "alternative" di Mastodon e parenti (pur di fatto garantendole).
 
-L'istanza poi è tranquilla e piccina, che è un po' la mia dimensione ideale ❤️ e con le emoji posso abusare di gatti quanto mi pare e piace, oltre che di markdown e assenze di limiti di caratteri (che per i thread salvano diversi mal di testa - ciao [Archimede](https://mastodon.social/@Archimed3@mastodon.social), ti sto pensando!)
+L'istanza poi è tranquilla e piccina, che è un po' la mia dimensione ideale ❤️ e con le emoji posso abusare di gatti quanto mi pare e piace, oltre che di markdown e assenze di limiti di caratteri (che per i thread salvano diversi mal di testa - ciao [Archimede](https://mastodon.social/@Archimed3), ti sto pensando!)
 
 ### Morale
 
@@ -58,4 +58,4 @@ Credo fermamente che questo piccolo giardinetto non debba crescere più di tanto
 - [Ed](https://cantina.ragnate.la/fediverso-sagra-indieweb-febbraio-2026/)
 - [77nn](https://77nn.it/2026/02/01/Fediverso-sagra-indie-febbraio.html)
 - [LaVi](https://log.livellosegreto.it/atlaviatlivellosegreto-it/il-fediverso)
-- [Ben](https://zuppainbottiglia.org/sagraindie02.html)
+- [Ben](https://zuppainbottiglia.org/)

@@ -67,7 +67,7 @@ La main quest di Hexxat, in particolare, rappresentava potenzialmente **un'occas
 
 ## Morale
 
-Ultimamente sto provando il recente _Tyranny_ e le mie memorie di <a href="https://xabacadabra.github.io/2016/pillars-of-eternity-recensione/">Pillars of Eternity</a> sono ancora abbastanza fresche, quindi lo posso dire senza mezzi termini:
+Ultimamente sto provando il recente _Tyranny_ e le mie memorie di <a href="https://web.archive.org/web/20200927074206/https://xabacadabra.github.io/2016/pillars-of-eternity-recensione/">Pillars of Eternity</a> sono ancora abbastanza fresche, quindi lo posso dire senza mezzi termini:
 
 Nella scuola dei RPG isometrici, **la saga di Baldur's Gate** è ancora imbattibile.
 

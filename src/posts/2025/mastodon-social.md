@@ -13,7 +13,7 @@ Trascorso qualche giorno [dalla mia migrazione da LS](/posts/arrivederci-segreto
 
 ### Ganci
 
-[Questo post di Ed riguardo Livello Segreto mi è piaciuto molto](https://livellosegreto.it/@ed/114693388826543783), ed effettivamente l'aspetto da "gancio" è quello che in questi anni ho sempre sottovalutato, dando forse fin troppa importanza alla timeline locale nel luogo dove mi trovavo, alla ricerca del famoso senso di community da forum che però è fin troppo utopistico trovare nell'internet odierno.
+Un post di Ed riguardo Livello Segreto mi è piaciuto molto, ed effettivamente l'aspetto da "gancio" è quello che in questi anni ho sempre sottovalutato, dando forse fin troppa importanza alla timeline locale nel luogo dove mi trovavo, alla ricerca del famoso senso di community da forum che però è fin troppo utopistico trovare nell'internet odierno.
 
 ### Istanzine 
 

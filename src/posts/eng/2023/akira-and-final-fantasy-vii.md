@@ -77,7 +77,7 @@ _I know, they look pretty funny!_
 
 In essence, the category of the young **Eikichi Onizuka** (main protagonist of _GTO_ and _Shonan Junai Gumi_), but also, in some ways, "colleagues" of our **Cloud**:
 
-![akira and final fantasy vii](/img/archivio/film-serie/akira-e-final-fantasy-vii-7.gif)
+![akira and final fantasy vii](/img/archivio/film-serie/akira-e-final-fantasy-vii-7-anim.webp)
 
 _If you think about it, we could say that this mini-game might be the first "Bōsōzoku Simulator"_
 

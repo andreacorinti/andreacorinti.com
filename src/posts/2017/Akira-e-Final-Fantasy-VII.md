@@ -73,7 +73,7 @@ _Lo so, a vederli fanno un sacco ridere ma chissà che ne direbbe il Marrabbio d
 
 In buona sostanza, la categoria del giovane **Eikichi Onizuka** (celeberrimo protagonista di _GTO_ e _Shonan Junai Gumi_) ma anche, per certi versi, diretti _colleghi_ del nostro **Cloud**:
 
-![akira e final fantasy vii](/img/archivio/film-serie/akira-e-final-fantasy-vii-7.gif)
+![akira e final fantasy vii](/img/archivio/film-serie/akira-e-final-fantasy-vii-7-anim.webp)
 
 _Questo mini-gioco è a tutti gli effetti uno dei primi "Bōsōzoku Simulator", a voler ben vedere_
 

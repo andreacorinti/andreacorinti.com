@@ -13,7 +13,7 @@ lang: it-IT
 
 ## Messa - The Spin
 
-Questo mese si vince facile visto che [il buon Zel](https://livellosegreto.it/@Zel/114318818945015537) mi ha ricordato l'uscita del nuovo disco dei meravigliosi _doomoni_ (?!) da Cittadella: 
+Questo mese si vince facile visto che il buon Zel mi ha ricordato l'uscita del nuovo disco dei meravigliosi _doomoni_ (?!) da Cittadella: 
 
 il gruppo già mi aveva conquistato col vecchio **Belfry** (2016), ma questo The Spin mi pare decisamente superiore per maturità, produzione e ispirazione.
 

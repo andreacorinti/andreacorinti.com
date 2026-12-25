@@ -99,4 +99,4 @@ PS: a margine Enrico Fonte (cresta rosa) ha proprio una bella voce, vorrei senti
 
 * **Geolier**: io ho un debole per il napoletano e dovrei risentirlo: anche qui, non sono generi che bazzico, però in napoletano un po' mi pigliano. Considerando che è un guaglione giovanissimo, direttamente dalla University of Secondigliano [cit] l'ho trovato molto interessante
 
-* **Gazzelle** : [vedi qui](https://livellosegreto.it/@xabacadabra/111891150272463417)
+* **Gazzelle** : [vedi qui](https://web.archive.org/web/20240415225254/https://livellosegreto.it/@xabacadabra/111891150272463417)

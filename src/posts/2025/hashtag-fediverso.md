@@ -86,7 +86,7 @@ Come ormai saprete adoro Final Fantasy e ovviamente seguo l'hashtag **#FinalFant
 
 Bene, visto che i post sul tema sono pochini e nella mia Home finisco per perdermeli, di recente ho impostato una colonna dello splendido client [**phanpy**](https://phanpy.social/) in modo da avere una timeline dedicata all'argomento. 
 
-Per dire, tra le altre cose ieri [ho interagito con un account francese parlando di Chrono Trigger!](https://livellosegreto.it/@xabacadabra/113891988510453269) 
+Per dire, tra le altre cose ieri [ho interagito con un account francese parlando di Chrono Trigger!](https://web.archive.org/web/20251006095346/https://livellosegreto.it/@xabacadabra/113891988510453269) 
 
 Io il francese non lo conosco, ho risposto in italiano ed è stata una buona occasione per sfruttare la funzione "traduci".
 

@@ -24,7 +24,7 @@ By looking at the situation in **Ventimiglia**, on the French-Italian border, I 
 
 **Paper Please.**
 
-<figure class="post-figure"><img src="https://cdn-images-1.medium.com/max/800/0*NGx1N_pk677QMAHn.jpg" alt="French police lined up next to their vans at the French-Italian border" loading="lazy" decoding="async"><figcaption><em>France–Italy border, Ventimiglia. <a href="https://www.lastampa.it/2015/06/12/italia/cronache/la-francia-blocca-gli-ingressi-dei-migranti-emergenza-anche-a-ventimiglia-nuHp4dqTMZJ4XLBymuQhYO/pagina.html">(source)</a></em></figcaption></figure>
+<figure class="post-figure"><img src="https://cdn-images-1.medium.com/max/800/0*NGx1N_pk677QMAHn.jpg" alt="French police lined up next to their vans at the French-Italian border" loading="lazy" decoding="async"><figcaption><em>France–Italy border, Ventimiglia. <a href="https://web.archive.org/web/20151213122607/http://www.lastampa.it/2015/06/12/italia/cronache/la-francia-blocca-gli-ingressi-dei-migranti-emergenza-anche-a-ventimiglia-nuHp4dqTMZJ4XLBymuQhYO/pagina.html">(source)</a></em></figcaption></figure>
 
 <figure class="post-figure"><img src="https://cdn-images-1.medium.com/max/800/0*GvWAHq56N6pM5_lA.jpg" alt="Migrants waiting by the road at the border crossing, under the EU sign for France" loading="lazy" decoding="async"><figcaption><em>France–Italy border, Ventimiglia. <a href="https://www.osservatoriorepressione.info/ventimiglia-lacrimogeni-sui-migranti-fuga-verso-la-francia/">(source)</a></em></figcaption></figure>
 
