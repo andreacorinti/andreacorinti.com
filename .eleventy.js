@@ -100,6 +100,14 @@ module.exports = function (eleventyConfig) {
     return posts.filter((p) => !doppione(p));
   };
   // url della traduzione inglese di un post italiano, se pubblicata ("" se no)
+  // Nome per le View Transitions (transizioni tra pagine, _transitions.scss):
+  // la copertina della card (home, archivi) e quella in testa al post hanno lo
+  // stesso nome, così il browser la "sposta" da una pagina all'altra. Deve
+  // essere un identificatore CSS valido e unico nella pagina: cover-<slug>.
+  const vtName = (slug) =>
+    "cover-" + String(slug || "").toLowerCase().normalize("NFD").replace(/[^a-z0-9-]+/g, "-").replace(/^-+|-+$/g, "");
+  eleventyConfig.addFilter("vtName", vtName);
+
   eleventyConfig.addFilter("traduzioneInglese", (translation) =>
     translation && urlInglesiTradotti.has(translation) ? translation : "");
 
@@ -406,6 +414,8 @@ module.exports = function (eleventyConfig) {
       fetchpriority: "high",
       decoding: "async",
     };
+    // stessa copertina della card che ha portato qui (vedi vtName)
+    if (this.page && this.page.fileSlug) commonAttrs.style = `view-transition-name: ${vtName(this.page.fileSlug)}`;
 
     const plainImg = () =>
       `<img src="${src}" ${Object.entries(commonAttrs)

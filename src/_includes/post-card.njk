@@ -14,7 +14,7 @@
 {%- assign cat = '' -%}
 {%- for t in post.data.tags -%}{%- if cat == '' and t != 'english' and categorie[t] -%}{%- assign cat = t -%}{%- endif -%}{%- endfor -%}
       <li class="post-card{% if cat != '' %} cat-btn--{{ cat }}{% endif %}"{% if inglese %} lang="en"{% endif %}>
-        <div class="post-card__media">
+        <div class="post-card__media" style="view-transition-name: {{ post.fileSlug | vtName }}">
           {% cardImage post.data.immagine, post.data.title, indice %}
           {%- if inglese and bandierina %}<span class="post-card__flag" lang="en"><span aria-hidden="true">🇬🇧</span>English</span>{% endif %}
         </div>

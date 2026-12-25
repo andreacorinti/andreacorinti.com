@@ -1,0 +1,54 @@
+// Transizioni, tutte in CSS (niente JavaScript) e solo per chi non ha chiesto
+// di ridurre il movimento. Dove il browser non le supporta, semplicemente non
+// succede niente.
+@media (prefers-reduced-motion: no-preference) {
+  // 1. Dissolvenza tra le pagine del sito (View Transitions tra documenti:
+  //    Chrome, Edge, Safari 18.2+). La copertina di una card e quella in testa
+  //    al post hanno lo stesso view-transition-name (filtro vtName in
+  //    .eleventy.js), quindi passando dalla home o dagli archivi a un post la
+  //    copertina si sposta e si allarga al suo posto.
+  @view-transition {
+    navigation: auto;
+  }
+
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation-duration: 200ms;
+  }
+
+  ::view-transition-group(*) {
+    animation-duration: 320ms;
+    animation-timing-function: cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+
+  // 2. In home le card entrano una dopo l'altra (solo all'apertura: fill
+  //    "backwards", poi tornano normali e l'hover funziona come sempre)
+  @keyframes home-rise {
+    from {
+      transform: translateY(12px);
+      opacity: 0;
+    }
+  }
+
+  .home-main {
+    .post-card--featured,
+    .home-more__item {
+      animation: home-rise 360ms cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+    }
+
+    .home-more__item:nth-child(1) { animation-delay: 70ms; }
+    .home-more__item:nth-child(2) { animation-delay: 140ms; }
+    .home-more__item:nth-child(3) { animation-delay: 210ms; }
+  }
+
+  // 3. Le sezioni più in basso compaiono mentre si scorre (animazioni legate
+  //    allo scroll: Chrome, Edge, Safari 26). Altrove sono già lì, ferme.
+  @supports (animation-timeline: view()) {
+    .home-section .post-card,
+    .home-net > * {
+      animation: home-rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 70%;
+    }
+  }
+}

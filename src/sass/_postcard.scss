@@ -141,8 +141,12 @@
     line-height: 1;
     text-transform: uppercase;
 
+    // la regola generale di time (_typography.scss) mette padding: 2vh e
+    // font-size: smaller, pensati per la data in testa ai post: qui la data
+    // finiva staccata dall'etichetta. Solo il ritocco per Teko.
     time {
-      padding-top: 0.2em; // Teko siede alto rispetto al box: allinea al timbro
+      padding: 0.2em 0 0; // Teko siede alto rispetto al box: allinea al timbro
+      font-size: inherit;
     }
   }
 

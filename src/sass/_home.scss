@@ -1,0 +1,206 @@
+// Home (src/index.md): colonna unica larga quanto le card, così testo, card
+// e sezioni stanno sullo stesso filo invece di sporgere uno rispetto all'altro.
+.home-main {
+  max-width: calc(60rem + 2rem); // 60rem di contenuto + il padding del container
+}
+
+// Testata: il giardino di notte in una fascia bassa del colore del suo cielo
+// (#04050a), che in tema scuro sfuma ai lati e in basso nel fondo della pagina;
+// in tema chiaro resta una finestra scura con gli angoli arrotondati. La foto
+// del benvenuto sale a cavallo del bordo inferiore, come nei profili social.
+.home-hero {
+  margin: 0 0 2rem;
+}
+
+.home-hero__garden {
+  display: flex;
+  justify-content: center;
+  height: 180px;
+  background: #04050a;
+  mask-image:
+    linear-gradient(to right, transparent, #000 12%, #000 88%, transparent),
+    linear-gradient(to bottom, #000 70%, transparent);
+  mask-composite: intersect;
+
+  // anche l'immagine sfuma ai lati: il suo cielo non è uniforme e senza
+  // si vedeva la giunzione con la fascia
+  img {
+    width: auto;
+    max-width: none;
+    height: 100%;
+    mask-image: linear-gradient(to right, transparent, #000 18%, #000 82%, transparent);
+  }
+
+  :root[data-theme="light"] & {
+    border-radius: 6px;
+    mask-image: none;
+  }
+
+  @media (width < 600px) {
+    height: 120px;
+  }
+}
+
+// la foto del benvenuto sale sul bordo della fascia
+.home-hero .home-intro {
+  position: relative;
+  margin: -48px 0 0;
+
+  @media (width < 600px) {
+    margin-top: -32px;
+  }
+}
+
+.home-hero .home-intro__avatar {
+  border: 3px solid var(--tdbc-bg);
+  box-shadow: 0 0 0 2px #3a3a3a;
+
+  :root[data-theme="light"] & {
+    box-shadow: 0 0 0 2px var(--tdbc-text);
+  }
+}
+
+// il testo del benvenuto parte sotto la fascia, non sopra l'immagine
+.home-hero .home-intro__text {
+  padding-top: 56px;
+
+  @media (width < 600px) {
+    padding-top: 36px;
+  }
+}
+
+// Benvenuto con l'avatar accanto, come le homepage personali di una volta.
+// Su telefono l'avatar resta piccolo a sinistra, il testo gli scorre accanto.
+.home-intro {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.25rem;
+  margin: 0 0 2rem;
+
+  &__avatar {
+    flex: 0 0 auto;
+    width: 96px;
+    height: 96px;
+    border: 2px solid var(--tdbc-card-line, #3a3a3a);
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  &__text p:last-child {
+    margin-bottom: 0;
+  }
+
+  // su telefono l'avatar va a sinistra e il testo gli gira intorno, invece
+  // di restare in una colonna stretta accanto
+  @media (width < 600px) {
+    display: block;
+
+    &__avatar {
+      width: 64px;
+      height: 64px;
+      margin: 0.3rem 0.9rem 0.4rem 0;
+      float: left;
+    }
+
+    &::after {
+      display: block;
+      clear: both;
+      content: "";
+    }
+  }
+}
+
+// le sezioni sotto gli ultimi post (progetti, in giro per la rete)
+.home-section {
+  margin: 3.5rem 0 0;
+
+  &__title {
+    margin: 0 0 1.25rem;
+    padding-left: 0.9rem;
+    border-left: 4px solid var(--tdbc-nav-mark);
+    font-family: Teko, sans-serif;
+    font-size: 2.2rem;
+    font-weight: normal;
+    line-height: 1;
+  }
+}
+
+// le card dei progetti: copertina intera (i libri sono verticali o quadrati)
+// sul fondo del suo colore, al posto del ritaglio delle card dei post
+.home-projects {
+  margin-bottom: 1.5rem;
+
+  .home-projects__media {
+    background: var(--tdbc-home-cover-bg, var(--tdbc-surface));
+
+    .post-card__img {
+      object-fit: contain;
+      padding: 0.75rem;
+    }
+  }
+
+  // un'immagine vera (non una copertina): ritaglio pieno come nelle card dei post
+  .home-projects__card--photo .home-projects__media .post-card__img {
+    padding: 0;
+    object-fit: cover;
+  }
+
+  .post-card__title {
+    font-size: 1.6rem;
+  }
+
+  // su telefono in orizzontale (copertina a sinistra): tre card verticali
+  // una sotto l'altra erano quasi due schermate di scroll
+  @media (width < 600px) {
+    gap: 1.25rem;
+
+    .home-projects__card {
+      flex-direction: row;
+    }
+
+    .home-projects__media {
+      flex: 0 0 34%;
+      border-right: 2px solid var(--tdbc-card-line);
+      border-bottom: 0;
+      aspect-ratio: auto;
+    }
+
+    .home-projects__media .post-card__img {
+      padding: 0.4rem;
+    }
+
+    .post-card__body {
+      padding: 0.8rem;
+    }
+
+    .post-card__flag {
+      display: none; // nell'angolo di una copertina così piccola copre tutto: resta lang="en"
+    }
+  }
+}
+
+// In giro per la rete: icone più piccole di prima (erano 96px a metà pagina)
+.home-net {
+  text-align: center;
+
+  .home-section__title {
+    text-align: left;
+  }
+
+  .social ul {
+    margin: 0;
+    padding: 0;
+  }
+
+  .social svg {
+    width: 64px;
+
+    @media (width < 600px) {
+      width: 48px;
+    }
+  }
+
+  &__links {
+    margin: 1rem 0 0;
+  }
+}
