@@ -32,3 +32,5 @@ Alla voce Dickie Allen (che nella storia fa il cattivo) e Alex Teyen dei Black T
 E quindi niente, grazie a chi in questi anni ha letto, ascoltato e consigliato, e soprattutto a [Efi](https://bsky.app/profile/effimera.bsky.social) e [Zel](https://bsky.app/profile/matteozel.bsky.social), che mi hanno passato una quantità di dritte imbarazzante: senza di loro metà di questa rubrichella non sarebbe mai esistita!
 
 Ci si risente sui singoli dischi 🤘
+
+<mastodon-comments host="dopolavo.ro" user="xab" tootId="117835113192614022"></mastodon-comments>
