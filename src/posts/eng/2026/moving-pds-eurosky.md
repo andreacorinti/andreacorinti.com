@@ -9,7 +9,7 @@ tags: ["internet"]
 date: 2026-12-29
 lang: en-US
 translation: /posts/migrazione-pds-eurosky/
-bluesky: ""
+bluesky: "https://mu.social/profile/andreacorinti.com/post/3n5tco3czes2i"
 fediverse: ""
 ---
 
