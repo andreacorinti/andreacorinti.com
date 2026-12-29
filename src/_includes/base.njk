@@ -15,9 +15,10 @@
 {# Pages without their own `immagine` fell back to /previews/{slug}.png,
    a path nothing in this project ever generates — a permanently-broken
    social preview image on every page that hits this branch (homepage,
-   about, contact, projects...). Falls back to the site's own avatar
-   (already used elsewhere, e.g. the homepage) instead of a dead link. #}
-{%- set pageSocialImg %}{{ meta.url }}/img/avatar-bluesky.jpg{% endset -%}
+   about, contact, projects...). Falls back to a generic card: the pixel
+   "AC" on black, same mark as the standard.site publication icon
+   (src/img/avatar-publication.jpg), redrawn at 1200x630. #}
+{%- set pageSocialImg %}{{ meta.url }}/img/og-default.png{% endset -%}
 <head>
     <!-- Generated from the 11ty Netlify Jumpstart: https://github.com/5t3ph/11ty-netlify-jumpstart -->
 
@@ -85,7 +86,7 @@
     {%- set isPost = layout and (layout == 'postita' or layout == 'posteng' or layout == 'postesp') %}
     <meta property="og:type" content="{% if isPost %}article{% else %}website{% endif %}" />
     <meta property="og:site_name" content="{{ meta.siteName }}" />
-    <meta property="og:image:alt" content="{% if ogImageAlt %}{{ ogImageAlt }}{% else %}{{ pageOgTitle | safe }}{% endif %}" />
+    <meta property="og:image:alt" content="{% if ogImageAlt %}{{ ogImageAlt }}{% elif not ogImage and not immagine %}{% if lang and lang.startsWith('en') %}The initials AC in white pixels on a black background{% else %}Le iniziali AC in pixel bianchi su sfondo nero{% endif %}{% else %}{{ pageOgTitle | safe }}{% endif %}" />
     {%- set ogLocale %}{% if lang and lang.startsWith('en') %}en_US{% elif lang and lang.startsWith('es') %}es_ES{% else %}it_IT{% endif %}{% endset %}
     <meta property="og:locale" content="{{ ogLocale }}" />
     {%- if translation %}
