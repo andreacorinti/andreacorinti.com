@@ -192,12 +192,12 @@ class BlueskyComments extends HTMLElement {
     respondToVisibility(this, this.loadComments.bind(this));
   }
 
-  // https://bsky.app/profile/<handle|did>/post/<rkey>
+  // https://bsky.app/profile/<handle|did>/post/<rkey> (o mu.social, stesso percorso)
   parseUrl(raw, fallbackDid) {
     const url = safeUrl((raw || "").trim());
     if (!url) return null;
     const m = new URL(url).pathname.match(/^\/profile\/([^/]+)\/post\/([a-z0-9]+)\/?$/i);
-    if (!m || !/^(www\.)?bsky\.app$/.test(new URL(url).hostname)) return null;
+    if (!m || !/^((www\.)?bsky\.app|mu\.social)$/.test(new URL(url).hostname)) return null;
     const actor = decodeURIComponent(m[1]);
     const did = actor.startsWith("did:") ? actor : fallbackDid;
     if (!did || !did.startsWith("did:")) return null;
