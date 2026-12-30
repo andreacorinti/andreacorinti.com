@@ -26,7 +26,7 @@ Realizzo anche piccoli siti statici con 11ty: [**lavora con me**](/lavora-con-me
 
 Qui trovate il mio [**curriculum professionale**](/curriculum/) online.
 
-Non mi fa impazzire, ma per le cose di lavoro sono anche su [LINKEDIN](https://www.linkedin.com/in/andrea-corinti/) e sul mio [profilo sviluppatore di Google Play](https://play.google.com/store/apps/dev?id=4741208109915095861).
+Non mi fa impazzire, ma per le cose di lavoro sono anche su [LINKEDIN](https://www.linkedin.com/in/andrea-corinti/) (anche se mi piace molto di più il mio profilo su [Sifa](https://sifa.id/p/andreacorinti.com), che sta sull'Atmosphere) e sul mio [profilo sviluppatore di Google Play](https://play.google.com/store/apps/dev?id=4741208109915095861).
 
 Volete chiedermi qualcosa in particolare?
 
@@ -37,6 +37,8 @@ E qui trovate alcuni dei miei siti preferiti del web: [**Xab's Bookmarks**](/boo
 Se vi piace quello che scrivo e vi va di sostenermi, potete [offrirmi un caffè su Ko-fi]({{ meta.kofi }}).
 
 {% include 'social.njk' %}
+
+<p class="rss-follow"><a href="/feed.xml" class="rss" aria-hidden="true" tabindex="-1"><svg class="rss-follow__icon" viewBox="0 0 50 50" aria-hidden="true" focusable="false"><g transform="translate(-374.2178,-62.2364)"><path d="M414.718,103.736c0-22.092-17.908-40-40-40v8c17.673,0,32,14.326,32,32H414.718z M398.717,103.736c0-13.256-10.744-23.999-23.999-23.999v7.997c8.836,0,16.001,7.166,16.001,16.002H398.717z M382.718,103.736c0-4.418-3.582-8-8-8v8H382.718z"/></g></svg></a> <span>Se volete restare aggiornati, seguite il blog via <a href="/feed.xml" type="application/rss+xml">RSS</a> (c'è anche il <a href="/feed-en.xml" type="application/rss+xml" hreflang="en" lang="en">feed in inglese</a>).</span></p>
 
 ## Licenza e tecnologia
 

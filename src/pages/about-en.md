@@ -29,7 +29,7 @@ This blog is written mostly in Italian, but you'll find everything I write in En
 
 Here's my online [**professional resume**](/resume/).
 
-I'm not exactly a fan, but for work stuff I'm also on [LINKEDIN](https://www.linkedin.com/in/andrea-corinti/) and on my [Google Play developer profile](https://play.google.com/store/apps/dev?id=4741208109915095861).
+I'm not exactly a fan, but for work stuff I'm also on [LINKEDIN](https://www.linkedin.com/in/andrea-corinti/) (even if I like my [Sifa](https://sifa.id/p/andreacorinti.com) profile way more, which lives on the Atmosphere) and on my [Google Play developer profile](https://play.google.com/store/apps/dev?id=4741208109915095861).
 
 Want to ask something in particular?
 
@@ -40,6 +40,8 @@ And here you can find some of my favourite sites on the web: [**Xab's Bookmarks*
 If you enjoy what I write and feel like supporting me, you can [buy me a coffee on Ko-fi]({{ meta.kofi }}).
 
 {% include 'social.njk' %}
+
+<p class="rss-follow"><a href="/feed-en.xml" class="rss" aria-hidden="true" tabindex="-1"><svg class="rss-follow__icon" viewBox="0 0 50 50" aria-hidden="true" focusable="false"><g transform="translate(-374.2178,-62.2364)"><path d="M414.718,103.736c0-22.092-17.908-40-40-40v8c17.673,0,32,14.326,32,32H414.718z M398.717,103.736c0-13.256-10.744-23.999-23.999-23.999v7.997c8.836,0,16.001,7.166,16.001,16.002H398.717z M382.718,103.736c0-4.418-3.582-8-8-8v8H382.718z"/></g></svg></a> <span>If you want to stay updated, follow the blog via <a href="/feed-en.xml" type="application/rss+xml">RSS</a> (there's also an <a href="/feed.xml" type="application/rss+xml" hreflang="it">Italian feed</a>).</span></p>
 
 ## License & Tech
 

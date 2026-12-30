@@ -62,6 +62,8 @@ Questi, per esempio, sono gli ultimi post del mio blog (ce ne sono {{ collection
 </ul>
 <p class="home-more__all"><a class="cat-btn cat-btn--tutti" href="/blog-0/">Tutti i post</a></p>
 
+{% set rssLead = "Per non perdervi i prossimi, seguite" %}{% include 'rss-follow.njk' %}
+
 <section class="home-section" aria-labelledby="home-progetti">
 <h2 id="home-progetti" class="home-section__title">Progetti e saggi</h2>
 {#- i saggi (copertina intera su fondo del suo colore) e gli esperimenti

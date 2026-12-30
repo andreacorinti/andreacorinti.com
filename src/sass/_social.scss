@@ -76,6 +76,57 @@
     fill: var(--tdbc-link-hover);
 }
 
+.tealfm {
+  fill: #14b8a6;
+}
+
+.tealfm:hover {
+  fill: var(--tdbc-link-hover);
+}
+
+// Sifa: colori dell'icona ufficiale, variante scura di default (il sito
+// parte scuro) e chiara con il tema chiaro.
+.sifa {
+  .sifa__at {
+    fill: #4385be;
+  }
+
+  .sifa__diamond {
+    fill: none;
+    stroke: #fffcf0;
+  }
+
+  .sifa__chevron {
+    fill: none;
+    stroke: #8b7ec8;
+  }
+
+  :root[data-theme="light"] & {
+    .sifa__at {
+      fill: #205ea6;
+    }
+
+    .sifa__diamond {
+      stroke: #100f0f;
+    }
+
+    .sifa__chevron {
+      stroke: #5e409d;
+    }
+  }
+
+  &:hover {
+    .sifa__at {
+      fill: var(--tdbc-link-hover);
+    }
+
+    .sifa__diamond,
+    .sifa__chevron {
+      stroke: var(--tdbc-link-hover);
+    }
+  }
+}
+
 .rss{
   fill: orange;
 }

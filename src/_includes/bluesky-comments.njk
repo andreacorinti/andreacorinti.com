@@ -3,9 +3,9 @@
    Con il campo assente o vuoto non viene stampato nulla, e base.njk non carica
    nemmeno lo script. #}
 {%- if bluesky %}
-<section class="comments-bluesky" aria-label="Bluesky">
+<section class="comments-bluesky" aria-label="Atmosphere">
   <bluesky-comments url="{{ bluesky }}" did="{{ meta.bluesky.did }}">
-    <noscript><p>{% if lang and lang.startsWith('en') %}Enable JavaScript to see the comments, or <a href="{{ bluesky }}">read them on Bluesky</a>.{% else %}Per visualizzare i commenti abilita JavaScript, oppure <a href="{{ bluesky }}">leggili su Bluesky</a>.{% endif %}</p></noscript>
+    <noscript><p>{% if lang and lang.startsWith('en') %}Enable JavaScript to see the comments, or <a href="{{ bluesky }}">read them on the original post</a>.{% else %}Per visualizzare i commenti abilita JavaScript, oppure <a href="{{ bluesky }}">leggili sul post originale</a>.{% endif %}</p></noscript>
   </bluesky-comments>
 </section>
 {%- endif %}

@@ -1,6 +1,6 @@
 import { injectCommentStyles, respondToVisibility, isEnglishPage, fediverseIdentities, startHidden, settleComments, hideComments } from "./comments-common.js";
 
-// Commenti da Bluesky: legge le risposte pubbliche a un post tramite l'API
+// Commenti dall'Atmosphere (AT Protocol: Bluesky, mu.social...): legge le risposte pubbliche a un post tramite l'API
 // pubblica dell'AppView (nessun login, nessuna dipendenza) e le rende con lo
 // stesso markup e le stesse classi dei commenti Mastodon.
 //
@@ -16,31 +16,31 @@ const NO_UNAUTH = "!no-unauthenticated";
 
 const t = isEnglishPage()
   ? {
-      title: "Comments from Bluesky",
-      intro: "You can comment from Bluesky by replying to ",
+      title: "Comments from the Atmosphere",
+      intro: "You can comment with your Atmosphere (AT Protocol) account by replying to ",
       introLink: "this post",
-      reply: "Reply on Bluesky",
+      reply: "Reply",
       loading: "Loading comments...",
-      error: "Couldn't load comments from Bluesky right now.",
-      notFound: "The Bluesky post for these comments can't be found.",
-      badUrl: "The Bluesky link for this post isn't valid.",
+      error: "Couldn't load the comments right now.",
+      notFound: "The post for these comments can't be found.",
+      badUrl: "The comments link for this post isn't valid.",
       hidden: (n) => n === 1
-        ? "1 reply is only visible on Bluesky."
-        : `${n} replies are only visible on Bluesky.`,
+        ? "1 reply is only visible when logged in."
+        : `${n} replies are only visible when logged in.`,
       locale: "en-US",
     }
   : {
-      title: "Commenti da Bluesky",
-      intro: "Puoi commentare da Bluesky rispondendo a ",
+      title: "Commenti dall'Atmosphere",
+      intro: "Puoi commentare con il tuo account dell'Atmosphere (AT Protocol) rispondendo a ",
       introLink: "questo post",
-      reply: "Rispondi su Bluesky",
+      reply: "Rispondi",
       loading: "Caricamento commenti...",
-      error: "Al momento non riesco a caricare i commenti da Bluesky.",
-      notFound: "Il post Bluesky di questi commenti non si trova.",
-      badUrl: "Il link Bluesky di questo post non è valido.",
+      error: "Al momento non riesco a caricare i commenti.",
+      notFound: "Il post di questi commenti non si trova.",
+      badUrl: "Il link ai commenti di questo post non è valido.",
       hidden: (n) => n === 1
-        ? "1 risposta visibile solo su Bluesky."
-        : `${n} risposte visibili solo su Bluesky.`,
+        ? "1 risposta visibile solo a chi ha fatto l'accesso."
+        : `${n} risposte visibili solo a chi ha fatto l'accesso.`,
       locale: "it-IT",
     };
 
@@ -255,7 +255,7 @@ class BlueskyComments extends HTMLElement {
     return node && node.$type === "app.bsky.feed.defs#threadViewPost" && node.post;
   }
 
-  // conta un ramo intero, per il messaggio "N risposte visibili solo su Bluesky"
+  // conta un ramo intero, per il messaggio "N risposte visibili solo a chi ha fatto l'accesso"
   countBranch(node) {
     if (!this.isViewablePost(node)) return 0;
     return 1 + (node.replies || []).reduce((n, r) => n + this.countBranch(r), 0);

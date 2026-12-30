@@ -73,9 +73,9 @@ Migrare il PDS è facile, ma non così liscio come spesso si lascia credere, qui
 
 Per il resto è tutto come prima: stesso handle, stessi follower, stesse app... solo che adesso i miei dati stanno in Germania, come i miei cari Blind Guardian, quindi sono felice e per l'occasione mi riascolterò _Lost in the Twilight Hall_ 😌
 
-### Bluesky, Atmosfera, mu eccetera
+### Bluesky, Atmosphere, mu eccetera
 
-Ultima cosa: il thread dove raccontavo la migrazione in diretta (quello qui sotto) lo trovate anche su [mu.social](https://mu.social/profile/andreacorinti.com/post/3n5t3vtjr4k24), l'app di Eurosky, anche se è esattamente lo stesso post che vedete su Bluesky, perché alla fine l'account è uno e le app per leggerlo sono tante... e più ci penso più mi viene da parlare di _Atmosfera_ (la _Atmosphere_, come la chiamano in giro) invece che di Bluesky, un po' come si fa con Mastodon e il fediverso: ci devo ancora ragionare, ma intanto il primo passo l'ho fatto!
+Ultima cosa: il thread dove raccontavo la migrazione in diretta (quello qui sotto) lo trovate anche su [mu.social](https://mu.social/profile/andreacorinti.com/post/3n5t3vtjr4k24), l'app di Eurosky, anche se è esattamente lo stesso post che vedete su Bluesky, perché alla fine l'account è uno e le app per leggerlo sono tante... e più ci penso più mi viene da parlare di _Atmosphere_ invece che di Bluesky, un po' come si fa con Mastodon e il fediverso: ci devo ancora ragionare, ma intanto il primo passo l'ho fatto!
 
 <blockquote class="bluesky-embed" data-bluesky-uri="at://did:plc:pftjufgriyqcvqys2av3q3o6/app.bsky.feed.post/3n5t3vtjr4k24" data-bluesky-cid="bafyreicyh3q7weg2ew7vydioee4k7ikyqnodv6zd7qlf2ahdoncksu6vd4"><p lang="en">Moved my atproto account to @eurosky.social today. Identity, handle, posts, follows and all my app records came along fine, followers didn&#x27;t notice a thing. The images, though, didn&#x27;t make it</p>&mdash; <a href="https://bsky.app/profile/did:plc:pftjufgriyqcvqys2av3q3o6?ref_src=embed">Xab (@andreacorinti.com)</a> <a href="https://bsky.app/profile/did:plc:pftjufgriyqcvqys2av3q3o6/post/3n5t3vtjr4k24?ref_src=embed">2026-12-29T16:41:51.314Z</a></blockquote>
 <script async src="https://embed.bsky.app/static/embed.js" charset="utf-8"></script>
