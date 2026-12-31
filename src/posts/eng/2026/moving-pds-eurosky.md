@@ -45,7 +45,7 @@ Eurosky has a tool made on purpose, [EU-HAUL](https://move.eurosky.tech/): you l
 
 _But._
 
-I open [atmochi](https://atmochi.pet/), [Ari Gonzalez](https://bsky.app/profile/kingsloth.arigonzalez.dev)'s app where you take care of a little virtual pet (which is really adorable, congrats!), and my pet, Moguri, is gone: «Could not find blob»... and to think that [Efi](https://bsky.app/profile/effimera.myatproto.social) had even watered my plants (thanks Efi!)
+I open [atmochi](https://atmochi.pet/), [Ari Gonzalez](https://bsky.app/profile/kingsloth.arigonzalez.dev)'s app where you take care of a little virtual pet (which is really adorable, congrats!), and my pet, Moguri, is gone: «Could not find blob»... and to think that [Efi](https://bsky.app/profile/effimera.bsky.social) had even watered my plants (thanks Efi!)
 
 <figure class="post-figure"><img src="/img/migrazione-pds-eurosky/atmochi-blob-mancante.png" alt="atmochi with an empty background where the pet should be and the message «Could not find blob» followed by the image code, with a «Reload» button below"><figcaption>Moguri, where are you?</figcaption></figure>
 

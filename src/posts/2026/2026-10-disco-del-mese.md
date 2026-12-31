@@ -15,7 +15,7 @@ In spaventoso ritardo, e conseguentemente sarà così anche per novembre e dicem
 
 Prima di tutto un grazie enorme a [Zel](https://misskey.social/@Zel): questo mese quasi tutto quello che trovate qui sotto arriva dai suoi consigli, e mi ha fatto scoprire un sacco di bella roba!
 
-Il disco del mese però va ai Dream Unending con _Certain Uncertainties_, e qui il grazie va a [Efi](https://bsky.app/profile/effimera.myatproto.social) per la segnalazione!
+Il disco del mese però va ai Dream Unending con _Certain Uncertainties_, e qui il grazie va a [Efi](https://bsky.app/profile/effimera.bsky.social) per la segnalazione!
 
 Death metal progressivo dalle tinte black, con un growlone doom bello cavernoso e un sacco di soluzioni molto particolari, tra aperture quasi jazz e blues che non ti aspetteresti mai in un disco del genere (in generale, è tutto qualcosa di estremamente originale e difficile da catalogare).
 

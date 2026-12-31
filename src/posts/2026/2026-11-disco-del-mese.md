@@ -51,7 +51,7 @@ Interessante, non c'è che dire, anche se non mi ha particolarmente galvanizzato
 
 ![Thrakian - The Way](https://f4.bcbits.com/img/a2656440805_10.jpg)
 
-Extra-mese anche questo, ma vabbè: sono gli ultimi scampoli della rubrichella (per l'anno prossimo credo che passerò a post singoli per i dischi che mi colpiscono di più), quindi tanto vale chiudere in bellezza, e grazie a [Efi](https://bsky.app/profile/effimera.myatproto.social) per la segnalazione!
+Extra-mese anche questo, ma vabbè: sono gli ultimi scampoli della rubrichella (per l'anno prossimo credo che passerò a post singoli per i dischi che mi colpiscono di più), quindi tanto vale chiudere in bellezza, e grazie a [Efi](https://bsky.app/profile/effimera.bsky.social) per la segnalazione!
 
 Sludge / post-metal da Cardiff, ma con le radici sulle sponde bulgare del Mar Nero: è il loro debutto, quattro tracce lunghe per poco più di mezz'ora in cui l'immaginario mitologico si impasta con fatiche molto più personali e presenti, tra riff pesantissimi e aperture melodiche (con _Ancient Glory_ che da sola supera i dodici minuti).
 

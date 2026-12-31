@@ -43,7 +43,7 @@ Eurosky ha uno strumento apposta, [EU-HAUL](https://move.eurosky.tech/): accedi,
 
 _Però._
 
-Apro [atmochi](https://atmochi.pet/), l'app di [Ari Gonzalez](https://bsky.app/profile/kingsloth.arigonzalez.dev) dove ti prendi cura di un animaletto virtuale (che è davvero carinissima, complimenti!), e il mio pet, Moguri, non c'è più: «Could not find blob»... e dire che [Efi](https://bsky.app/profile/effimera.myatproto.social) mi aveva pure innaffiato le piante (grazie Efi!)
+Apro [atmochi](https://atmochi.pet/), l'app di [Ari Gonzalez](https://bsky.app/profile/kingsloth.arigonzalez.dev) dove ti prendi cura di un animaletto virtuale (che è davvero carinissima, complimenti!), e il mio pet, Moguri, non c'è più: «Could not find blob»... e dire che [Efi](https://bsky.app/profile/effimera.bsky.social) mi aveva pure innaffiato le piante (grazie Efi!)
 
 <figure class="post-figure"><img src="/img/migrazione-pds-eurosky/atmochi-blob-mancante.png" alt="atmochi con lo sfondo vuoto al posto del pet e il messaggio «Could not find blob» seguito dal codice dell'immagine, sotto un pulsante «Reload»"><figcaption>Moguri, dove sei finito?</figcaption></figure>
 
