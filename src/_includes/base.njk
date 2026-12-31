@@ -63,7 +63,8 @@
     <link rel="alternate" hreflang="{{ otherLangCode }}" href="{{ translationAbsUrl }}" />
     <link rel="alternate" hreflang="x-default" href="{{ itUrl }}" />
     {%- endif %}
-    <link rel="icon" href="{{ '/favicon.png' | url }}" />
+    {#- favicon: icona dedicata per singole pagine (es. Esperimenti atproto, la @ in pixel) #}
+    <link rel="icon" href="{{ (favicon or '/favicon.png') | url }}" />
     <link rel="preload" href="{{ '/fonts/teko.woff2' | url }}" as="font" type="font/woff2" crossorigin="anonymous">
     <link href="{{ '/css/style.css' | url }}?v={% assetHash '/css/style.css' %}" rel="stylesheet" />
     <link href="https://dopolavo.ro/@xab" rel="me">
