@@ -73,6 +73,10 @@ E poi c'è il collo di bottiglia vero, cioè i limiti di scrittura dei server di
 
 Con tutti questi scrobble, quindi, l'importazione andrà avanti per diversi giorni: mentre scrivo siamo al 7% (sì, avete letto bene). Quando avrò finito, eventualmente, aggiornerò qui il post per dirvi quanto tempo ci ho messo davvero.
 
+### Aggiornamento: finito!
+
+31 dicembre 2026, giusto in tempo per chiudere l'anno: l'importazione è finita! Altro che dozzina di giorni, tra una tappa e l'altra c'è voluto quasi un mese, ma adesso su teal.fm c'è tutto, dal primo scrobble del 4 marzo 2010 (_The Curse of Fëanor_ dei Blind Guardian, e direi che poteva andarmi molto peggio!) fino a quelli di oggi: **141.721 ascolti**, compresi quelli nuovi che nel frattempo ha continuato a copiare Rocksky.
+
 ## Scrobble in mirror (ovvero: Last.fm più teal.fm)
 
 L'idea era semplice: continuare a mandare gli ascolti a Last.fm e, in contemporanea, pure a teal.fm. Nella pratica è stato un piccolo giro dell'oca.
@@ -127,7 +131,7 @@ ratelimit-policy: 35000;w=86400
 
 Tradotto: tetto di 35.000 punti nelle 24 ore (`w=86400`, in secondi), punti rimasti zero, e `ratelimit-reset` dice quando si sblocca (si converte in data e ora con `date -d @1796290882`). Malachite si era mangiato tutto il budget giornaliero, e a Rocksky non restavano nemmeno le briciole!
 
-Se invece volete solo vedere quanti ascolti sono già finiti nel vostro account, senza password né terminale, basta un explorer pubblico dell'AT Protocol come [pdsls.dev](https://pdsls.dev/): si cerca il proprio handle e si apre la collezione `fm.teal.alpha.feed.play`, dove Malachite e Rocksky salvano gli scrobble.
+Se invece volete solo vedere quanti ascolti sono già finiti nel vostro account, senza password né terminale, basta un explorer pubblico dell'AT Protocol come [pdsls.dev](https://pdsls.dev/): si cerca il proprio handle e si apre la collezione `fm.teal.feed.play` (quando ho scritto il post si chiamava ancora `fm.teal.alpha.feed.play`), dove Malachite e Rocksky salvano gli scrobble.
 
 Morale: d'ora in poi l'importazione la fermo un po' prima, verso i 10.000 ascolti al giorno, così resta qualche migliaio di punti libero per Rocksky e per i miei post (che è più lenta, ma vabbè).
 

@@ -77,6 +77,10 @@ And then there's the real bottleneck, the write limits of Bluesky's servers: 5,0
 
 With this many scrobbles, the import will keep going for several days: as I write this we're at 7% (yep, you read that right). Once it's done I might update the post here to tell you how long it actually took.
 
+### Update: it's done!
+
+December 31, 2026, just in time to close the year: the import is over! So much for a dozen days, between one stage and the other it took almost a month, but now everything is on teal.fm, from my very first scrobble on March 4, 2010 (_The Curse of Fëanor_ by Blind Guardian, and I'd say it could have gone much worse!) up to today's ones: **141,721 plays**, including the new ones that Rocksky kept mirroring in the meantime.
+
 ## Mirrored scrobbles (aka: Last.fm plus teal.fm)
 
 The idea was simple: keep sending my plays to Last.fm and, at the same time, to teal.fm too. In practice it turned into a little side quest.
@@ -131,7 +135,7 @@ ratelimit-policy: 35000;w=86400
 
 In short: a cap of 35,000 points in 24 hours (`w=86400`, in seconds), zero points left, and `ratelimit-reset` tells you when it unlocks (you can turn it into a date and time with `date -d @1796290882`). Malachite had eaten the whole daily budget, and not even crumbs were left for Rocksky!
 
-If instead you just want to see how many plays already landed in your account, with no password or terminal, a public AT Protocol explorer like [pdsls.dev](https://pdsls.dev/) is enough: search your handle and open the `fm.teal.alpha.feed.play` collection, where Malachite and Rocksky save the scrobbles.
+If instead you just want to see how many plays already landed in your account, with no password or terminal, a public AT Protocol explorer like [pdsls.dev](https://pdsls.dev/) is enough: search your handle and open the `fm.teal.feed.play` collection (when I wrote this post it was still called `fm.teal.alpha.feed.play`), where Malachite and Rocksky save the scrobbles.
 
 Moral of the story: from now on I'll stop the import a bit earlier, around 10,000 plays a day, so a few thousand points stay free for Rocksky and for my posts (it's slower, but oh well).
 
