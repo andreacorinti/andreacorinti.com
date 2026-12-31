@@ -13,7 +13,7 @@ fediverse: ""
 
 <small>_cover image: Michelle Yeoh as Olwen in Blade Runner 2099, the one reason I might come back, official still from Prime Video via [About Amazon](https://www.aboutamazon.com/news/entertainment/blade-runner-2099-prime-video)_</small>
 
-It's all [Zel](https://bsky.app/profile/matteozel.bsky.social) and [Efi](https://bsky.app/profile/effimera.bsky.social)'s fault, who sent me ahead as the guinea pig (thanks guys, really!), like the poor party member you push first into the dark room to check for traps... no traps in the end, but not much treasure either
+It's all [Zel](https://bsky.app/profile/matteozel.bsky.social) and [Efi](https://bsky.app/profile/effimera.myatproto.social)'s fault, who sent me ahead as the guinea pig (thanks guys, really!), like the poor party member you push first into the dark room to check for traps... no traps in the end, but not much treasure either
 
 Anyway, [Blade Runner 2099](https://www.aboutamazon.com/news/entertainment/blade-runner-2099-prime-video) landed on Prime Video on November 25 with all eight episodes at once and I watched exactly one, so don't take this as a review, eh, it's just the impressions of a guy who loves Blade Runner and that, boh, never really felt like the show was talking to him
 
