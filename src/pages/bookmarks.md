@@ -60,4 +60,5 @@ perpetually work in progress...
 | [**The Progressive Subway**](https://theprogressivesubway.com/) | Like AMG, but prog-focused and with also very inspiring articles |
 | [**Robert Birming**](https://robertbirming.com/) | Cosy personal blog and home of [Knowember](https://robertbirming.com/knowember/), a lovely way to discover new bloggers |
 | [**Ewan Croft**](https://ewancroft.uk/) | Personal site and blog built on the AT Protocol, by the author of [Malachite](https://malachite.croft.click/) |
-| [**David Revoy**](https://www.davidrevoy.com/) | French artist behind _Pepper&Carrot_ and many lovely fediverse mascots, all made with free software and released under Creative Commons | 
+| [**David Revoy**](https://www.davidrevoy.com/) | French artist behind _Pepper&Carrot_ and many lovely fediverse mascots, all made with free software and released under Creative Commons |
+| [**Davide Aversa**](https://davideaversa.it/) | Davide's beautiful website: clearly a kindred spirit, between game design, writing and Hellenic stories running parallel to mine (or something like that) |
