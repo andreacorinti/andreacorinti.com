@@ -41,6 +41,7 @@ perpetually work in progress...
 | [**11ty**](https://www.11ty.io) | Wonderful static site generator that I've used to make this site |
 | [**Internet Archive**](https://archive.org/) | My home. |
 | [**Henry Jenkins**](https://henryjenkins.org/) | Blog of the Provost Professor of Communication, Journalism, Cinematic Arts and Education at the University of Southern California that wrote _Convergence Culture_|
+| [**Davide Aversa**](https://davideaversa.it/) | Davide's beautiful website: clearly a kindred spirit, between game design, writing and Hellenic stories running parallel to mine (or something like that) |
 |[**MDN web docs**](https://developer.mozilla.org/)|Mozilla is awesome!|
 | [**The Cutting Room Floor**](https://tcrf.net/) | The world's Debug Room, and game hackers paradise |
 | [**EFF**](https://www.eff.org/) |  The leading nonprofit defending digital privacy, free speech, and innovation. |
@@ -61,4 +62,3 @@ perpetually work in progress...
 | [**Robert Birming**](https://robertbirming.com/) | Cosy personal blog and home of [Knowember](https://robertbirming.com/knowember/), a lovely way to discover new bloggers |
 | [**Ewan Croft**](https://ewancroft.uk/) | Personal site and blog built on the AT Protocol, by the author of [Malachite](https://malachite.croft.click/) |
 | [**David Revoy**](https://www.davidrevoy.com/) | French artist behind _Pepper&Carrot_ and many lovely fediverse mascots, all made with free software and released under Creative Commons |
-| [**Davide Aversa**](https://davideaversa.it/) | Davide's beautiful website: clearly a kindred spirit, between game design, writing and Hellenic stories running parallel to mine (or something like that) |
