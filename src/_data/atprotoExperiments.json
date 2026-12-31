@@ -1,5 +1,24 @@
 [
   {
+    "slug": "scrobble-atlas",
+    "name": "Scrobble Atlas",
+    "date": "2026-12-31",
+    "status": { "it": "Online", "en": "Live" },
+    "description": {
+      "it": "Mappe e grafici della musica che ascolti con teal.fm e Rocksky: scrivi un handle e vedi da dove vengono gli artisti, l'arcipelago dei generi, gli ascolti negli anni e chi ha gusti simili ai tuoi. Niente login, i dati arrivano dal PDS direttamente nel browser.",
+      "en": "Maps and charts of the music you scrobble with teal.fm and Rocksky: type a handle and see where the artists come from, an archipelago of genres, your listening through the years and who has similar taste. No login, the plays go straight from the PDS to your browser."
+    },
+    "image": "/img/esperimenti-atproto/scrobble-atlas.jpg",
+    "imageAlt": {
+      "it": "La pagina iniziale di Scrobble Atlas: il titolo «See where your music comes from» accanto a un mappamondo azzurro con Europa e Africa.",
+      "en": "The Scrobble Atlas home page: the headline \"See where your music comes from\" next to a blue globe showing Europe and Africa."
+    },
+    "links": [
+      { "label": { "it": "Provalo", "en": "Try it" }, "url": "https://andreacorinti.tngl.io/tealfm-tools/" },
+      { "label": { "it": "Codice", "en": "Source" }, "url": "https://tangled.org/andreacorinti.com/atproto-playground/tree/main/tealfm-tools" }
+    ]
+  },
+  {
     "slug": "sky-tiers",
     "name": "Sky Tiers",
     "date": "2026-12-21",
