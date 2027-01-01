@@ -81,6 +81,8 @@ With this many scrobbles, the import will keep going for several days: as I writ
 
 December 31, 2026, just in time to close the year: the import is over! So much for a dozen days, between one stage and the other it took almost a month, but now everything is on teal.fm, from my very first scrobble on March 4, 2010 (_The Curse of Fëanor_ by Blind Guardian, and I'd say it could have gone much worse!) up to today's ones: **141,721 plays**, including the new ones that Rocksky kept mirroring in the meantime.
 
+In the end, by the way, I didn't use only the command line: I did a mix between the local Malachite and [the web one](https://malachite.croft.click/), depending on the moment.
+
 ## Mirrored scrobbles (aka: Last.fm plus teal.fm)
 
 The idea was simple: keep sending my plays to Last.fm and, at the same time, to teal.fm too. In practice it turned into a little side quest.

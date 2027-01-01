@@ -77,6 +77,8 @@ Con tutti questi scrobble, quindi, l'importazione andrà avanti per diversi gior
 
 31 dicembre 2026, giusto in tempo per chiudere l'anno: l'importazione è finita! Altro che dozzina di giorni, tra una tappa e l'altra c'è voluto quasi un mese, ma adesso su teal.fm c'è tutto, dal primo scrobble del 4 marzo 2010 (_The Curse of Fëanor_ dei Blind Guardian, e direi che poteva andarmi molto peggio!) fino a quelli di oggi: **141.721 ascolti**, compresi quelli nuovi che nel frattempo ha continuato a copiare Rocksky.
 
+Alla fine, tra l'altro, non ho usato solo la riga di comando: ho fatto un mix tra il Malachite in locale e [quello web](https://malachite.croft.click/), a seconda del momento.
+
 ## Scrobble in mirror (ovvero: Last.fm più teal.fm)
 
 L'idea era semplice: continuare a mandare gli ascolti a Last.fm e, in contemporanea, pure a teal.fm. Nella pratica è stato un piccolo giro dell'oca.
