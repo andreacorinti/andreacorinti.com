@@ -218,3 +218,5 @@ Quello che servirebbe davvero è che politica, società e sviluppatori europei m
 Capisco che sia complicato: la massa sta altrove, e in quell'altrove le aziende hanno investito un sacco di soldi, quindi giocoforza guardano ai ritorni.
 
 La politica però dovrebbe ragionare in modo diverso. Se un politico preferisce postare su Instagram o X perché "gli conviene di più", e se ne frega del cortocircuito etico che la cosa comporta, fatevi una domanda.
+
+<mastodon-comments host="dopolavo.ro" user="xab" tootId="117891867117111912"></mastodon-comments>
