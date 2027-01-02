@@ -270,4 +270,6 @@ E fa specie, davvero, che non se ne rendano conto non solo tante persone e tanti
 
 fino al giorno in cui l'algoritmo cambia umore, o la pagina viene sospesa per sbaglio, e a quel punto tocca ricominciare da zero.
 
+_Il seguito, con soldi e bilanci: [Chi c'è dietro Eurosky e Mastodon](/posts/chi-ce-dietro-eurosky-mastodon/)_
+
 <mastodon-comments host="mastodon.social" user="Xabacadabra" tootId="117728015746363143"></mastodon-comments>

@@ -34,6 +34,21 @@
     padding-right: 10px; 
     white-space: nowrap;
   }
+
+  // senza, la didascalia si stringe e va a capo a ogni parola
+  .tabella-confronto caption {
+    display: block;
+  }
+
+  // etichetta sopra al testo, non accanto: il padding di td più in basso
+  // annulla il 50% qui sopra e i due si sovrapporrebbero
+  .tabella-confronto td::before {
+    display: block;
+    position: static;
+    width: auto;
+    font-weight: bold;
+    content: attr(data-label);
+  }
 }
 
 table {
